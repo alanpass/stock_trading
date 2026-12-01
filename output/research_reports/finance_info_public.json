@@ -2,9 +2,9 @@
   "schema_version": 1,
   "report_type": "finance_info_public",
   "report_date": "2026-12-01",
-  "updated_at": "2026-12-01T17:52:00+08:00",
-  "finished_at": "2026-12-01T17:52:46+08:00",
-  "published_at": "2026-12-01T17:52:46+08:00",
+  "updated_at": "2026-12-01T17:55:57+08:00",
+  "finished_at": "2026-12-01T17:58:42+08:00",
+  "published_at": "2026-12-01T17:58:42+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -18,7 +18,7 @@
   "news_count": 371,
   "earnings_count": 11,
   "news_digest": {
-    "generated_at": "2026-12-01T17:52:00+08:00",
+    "generated_at": "2026-12-01T17:55:57+08:00",
     "headline": "最近 2 天共整理 371 則財經新聞：利多 179、利空 65、中性 67、混合 60；討論度最高的產業：AI／伺服器、半導體、國際股市。",
     "stats": {
       "total": 371,
@@ -238,14 +238,14 @@
       },
       {
         "sector": "國際股市",
-        "count": 91,
+        "count": 92,
         "利多": 51,
         "利空": 15,
         "tone": "偏多"
       },
       {
         "sector": "總體經濟",
-        "count": 78,
+        "count": 79,
         "利多": 37,
         "利空": 18,
         "tone": "偏多"
@@ -259,7 +259,7 @@
       },
       {
         "sector": "地緣／政策",
-        "count": 52,
+        "count": 53,
         "利多": 6,
         "利空": 20,
         "tone": "偏空"
@@ -301,7 +301,7 @@
     }
   },
   "earnings_digest": {
-    "generated_at": "2026-12-01T17:52:00+08:00",
+    "generated_at": "2026-12-01T17:55:57+08:00",
     "days": 5,
     "total": 11,
     "利多": 6,
@@ -544,9 +544,9 @@
       "future": 14
     },
     "source_method": "api",
-    "reused_from_previous_run": 15,
+    "reused_from_previous_run": 52,
     "window_start": "2026-11-30T00:00:00+08:00",
-    "window_end": "2026-12-01T17:52:45.319011+08:00"
+    "window_end": "2026-12-01T17:58:41.479143+08:00"
   },
   "agent_stats": {
     "input": 371,
@@ -4029,7 +4029,7 @@
       "article_id": "6676307",
       "title": "鉅亨速報 - Factset 最新調查：超微電腦SMCI-US的目標價調降至43.5元，幅度約3.33%",
       "url": "https://news.cnyes.com/news/id/6676307",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-01 02:15:20",
       "published_ts": "2026-12-01T02:15:20+08:00",
       "ai_points": [
@@ -5411,7 +5411,7 @@
       "article_id": "6676938",
       "title": "台股爆量小漲、投信加碼238億 三大法人同站多方買超257.31億元",
       "url": "https://news.cnyes.com/news/id/6676938",
-      "category": "tw_stock",
+      "category": "台股新聞",
       "published": "2026-12-01 15:05:55",
       "published_ts": "2026-12-01T15:05:55+08:00",
       "ai_points": [
@@ -5821,7 +5821,7 @@
       "article_id": "6676335",
       "title": "鉅亨速報 - Factset 最新調查：諾基亞NOK-US的目標價調降至11.68元，幅度約6.07%",
       "url": "https://news.cnyes.com/news/id/6676335",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-01 04:15:23",
       "published_ts": "2026-12-01T04:15:23+08:00",
       "ai_points": [
@@ -6974,7 +6974,7 @@
       "article_id": "6674180",
       "title": "〈焦點股〉鼎晉肉毒桿菌素三期解盲成功 浩鼎母憑子貴亮紅燈",
       "url": "https://news.cnyes.com/news/id/6674180",
-      "category": "tw_stock",
+      "category": "台股新聞",
       "published": "2026-12-01 10:19:48",
       "published_ts": "2026-12-01T10:19:48+08:00",
       "ai_points": [
@@ -7996,7 +7996,7 @@
       "article_id": "6676516",
       "title": "盤中速報 - 櫃買市場加權指數上漲8.49點至311.58點，漲幅2.8%",
       "url": "https://news.cnyes.com/news/id/6676516",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-01 09:01:04",
       "published_ts": "2026-12-01T09:01:04+08:00",
       "ai_points": [
@@ -8038,7 +8038,7 @@
       "article_id": "6676517",
       "title": "盤中速報 - 櫃買市場加權指數上漲9.91點至313點，漲幅3.27%",
       "url": "https://news.cnyes.com/news/id/6676517",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-01 09:02:47",
       "published_ts": "2026-12-01T09:02:47+08:00",
       "ai_points": [
@@ -8860,7 +8860,7 @@
       "article_id": "6676569",
       "title": "盤中速報 - 櫃買市場加權指數上漲12.3點至315.39點，漲幅4.06%",
       "url": "https://news.cnyes.com/news/id/6676569",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-01 09:21:23",
       "published_ts": "2026-12-01T09:21:23+08:00",
       "ai_points": [
@@ -9065,7 +9065,7 @@
       "article_id": "6676483",
       "title": "金正恩昨晚攜妻乘專列啟程赴中國",
       "url": "https://news.cnyes.com/news/id/6676483",
-      "category": "wd_stock",
+      "category": "國際政經",
       "published": "2026-12-01 08:49:33",
       "published_ts": "2026-12-01T08:49:33+08:00",
       "ai_points": [
@@ -9166,7 +9166,7 @@
       "article_id": "6676180",
       "title": "新光人壽電子保單下載系統遭未授權存取 已啟動資安鑑識通報主管機關",
       "url": "https://news.cnyes.com/news/id/6676180",
-      "category": "tw_stock",
+      "category": "台股新聞",
       "published": "2026-11-30 22:39:48",
       "published_ts": "2026-11-30T22:39:48+08:00",
       "ai_points": [
@@ -9838,7 +9838,7 @@
       "article_id": "6676626",
       "title": "盤中速報 - 集中市場加權指數上漲829.47點至41949.02點，漲幅2.02%",
       "url": "https://news.cnyes.com/news/id/6676626",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-01 09:47:03",
       "published_ts": "2026-12-01T09:47:03+08:00",
       "ai_points": [
@@ -10788,7 +10788,7 @@
       "article_id": "6676187",
       "title": "盤中速報 - ANSYS公司(ANSS-US)大跌5.1%，報13.57美元",
       "url": "https://news.cnyes.com/news/id/6676187",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-11-30 22:45:25",
       "published_ts": "2026-11-30T22:45:25+08:00",
       "ai_points": [
@@ -10824,7 +10824,7 @@
       "article_id": "6676188",
       "title": "盤中速報 - Palo Alto Networks Inc(PANW-US)大漲5.16%，報385.68美元",
       "url": "https://news.cnyes.com/news/id/6676188",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-11-30 22:45:46",
       "published_ts": "2026-11-30T22:45:46+08:00",
       "ai_points": [
@@ -10860,7 +10860,7 @@
       "article_id": "6676189",
       "title": "盤中速報 - 連貫(COHR-US)大漲5.63%，報236.39美元",
       "url": "https://news.cnyes.com/news/id/6676189",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-11-30 22:45:48",
       "published_ts": "2026-11-30T22:45:48+08:00",
       "ai_points": [
@@ -10896,7 +10896,7 @@
       "article_id": "6676190",
       "title": "盤中速報 - 莫德納(MRNA-US)大漲7.76%，報246.38美元",
       "url": "https://news.cnyes.com/news/id/6676190",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-11-30 22:45:50",
       "published_ts": "2026-11-30T22:45:50+08:00",
       "ai_points": [
@@ -10932,7 +10932,7 @@
       "article_id": "6676191",
       "title": "盤中速報 - 美光科技(MU-US)大漲5.09%，報679.86美元",
       "url": "https://news.cnyes.com/news/id/6676191",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-11-30 22:46:08",
       "published_ts": "2026-11-30T22:46:08+08:00",
       "ai_points": [
@@ -10968,7 +10968,7 @@
       "article_id": "6676192",
       "title": "盤中速報 - 和康電訊(MTSI-US)大漲5.35%，報220.76美元",
       "url": "https://news.cnyes.com/news/id/6676192",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-11-30 22:47:12",
       "published_ts": "2026-11-30T22:47:12+08:00",
       "ai_points": [
@@ -11004,7 +11004,7 @@
       "article_id": "6676193",
       "title": "盤中速報 - 邁威爾科技(MRVL-US)大漲5.02%，報147.6美元",
       "url": "https://news.cnyes.com/news/id/6676193",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-11-30 22:48:31",
       "published_ts": "2026-11-30T22:48:31+08:00",
       "ai_points": [
@@ -11040,7 +11040,7 @@
       "article_id": "6676194",
       "title": "盤中速報 - 英特格(ENTG-US)大漲5.23%，報143.11美元",
       "url": "https://news.cnyes.com/news/id/6676194",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-11-30 22:50:20",
       "published_ts": "2026-11-30T22:50:20+08:00",
       "ai_points": [
@@ -11076,7 +11076,7 @@
       "article_id": "6676195",
       "title": "盤中速報 - 萊迪思半導體(LSCC-US)大漲5.27%，報109.08美元",
       "url": "https://news.cnyes.com/news/id/6676195",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-11-30 22:50:57",
       "published_ts": "2026-11-30T22:50:57+08:00",
       "ai_points": [
@@ -11112,7 +11112,7 @@
       "article_id": "6676196",
       "title": "盤中速報 - 博通(AVGO-US)大漲5.01%，報327.98美元",
       "url": "https://news.cnyes.com/news/id/6676196",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-11-30 22:51:31",
       "published_ts": "2026-11-30T22:51:31+08:00",
       "ai_points": [
@@ -11148,7 +11148,7 @@
       "article_id": "6676197",
       "title": "盤中速報 - Workday公司(WDAY-US)大跌5.07%，報172.71美元",
       "url": "https://news.cnyes.com/news/id/6676197",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-11-30 22:53:45",
       "published_ts": "2026-11-30T22:53:45+08:00",
       "ai_points": [
@@ -11184,7 +11184,7 @@
       "article_id": "6676201",
       "title": "盤中速報 - 泰瑞達(TER-US)大漲5.01%，報234.12美元",
       "url": "https://news.cnyes.com/news/id/6676201",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-11-30 23:00:10",
       "published_ts": "2026-11-30T23:00:10+08:00",
       "ai_points": [
@@ -11220,7 +11220,7 @@
       "article_id": "6676208",
       "title": "盤中速報 - Onto Innovation Inc.(ONTO-US)大漲5.11%，報187.53美元",
       "url": "https://news.cnyes.com/news/id/6676208",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-11-30 23:02:42",
       "published_ts": "2026-11-30T23:02:42+08:00",
       "ai_points": [
@@ -11256,7 +11256,7 @@
       "article_id": "6676223",
       "title": "盤中速報 - Zscaler公司(ZS-US)大漲5.08%，報251.65美元",
       "url": "https://news.cnyes.com/news/id/6676223",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-11-30 23:38:58",
       "published_ts": "2026-11-30T23:38:58+08:00",
       "ai_points": [
@@ -11292,7 +11292,7 @@
       "article_id": "6676225",
       "title": "盤中速報 - Crowdstrike控股(CRWD-US)大漲5.03%，報228.12美元",
       "url": "https://news.cnyes.com/news/id/6676225",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-11-30 23:42:10",
       "published_ts": "2026-11-30T23:42:10+08:00",
       "ai_points": [
@@ -11328,7 +11328,7 @@
       "article_id": "6676259",
       "title": "盤中速報 - 安可(AMKR-US)大漲5.1%，報36.08美元",
       "url": "https://news.cnyes.com/news/id/6676259",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-01 00:09:07",
       "published_ts": "2026-12-01T00:09:07+08:00",
       "ai_points": [
@@ -11364,7 +11364,7 @@
       "article_id": "6676260",
       "title": "盤中速報 - Alphabet公司(A)(GOOGL-US)大漲5.05%，報288.85美元",
       "url": "https://news.cnyes.com/news/id/6676260",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-01 00:14:45",
       "published_ts": "2026-12-01T00:14:45+08:00",
       "ai_points": [
@@ -11400,7 +11400,7 @@
       "article_id": "6676261",
       "title": "盤中速報 - Alphabet公司(C)(GOOG-US)大漲5.04%，報286.16美元",
       "url": "https://news.cnyes.com/news/id/6676261",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-01 00:14:46",
       "published_ts": "2026-12-01T00:14:46+08:00",
       "ai_points": [
@@ -11436,7 +11436,7 @@
       "article_id": "6676265",
       "title": "盤中速報 - 應用材料(AMAT-US)大漲5.02%，報338.22美元",
       "url": "https://news.cnyes.com/news/id/6676265",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-01 00:23:16",
       "published_ts": "2026-12-01T00:23:16+08:00",
       "ai_points": [
@@ -11472,7 +11472,7 @@
       "article_id": "6676271",
       "title": "盤中速報 - 科林研發(LRCX-US)大漲5.02%，報202.36美元",
       "url": "https://news.cnyes.com/news/id/6676271",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-01 00:33:37",
       "published_ts": "2026-12-01T00:33:37+08:00",
       "ai_points": [
@@ -11508,7 +11508,7 @@
       "article_id": "6676272",
       "title": "盤中速報 - Applovin Corp - Class A(APP-US)大漲5.03%，報419.28美元",
       "url": "https://news.cnyes.com/news/id/6676272",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-01 00:34:24",
       "published_ts": "2026-12-01T00:34:24+08:00",
       "ai_points": [
@@ -11544,7 +11544,7 @@
       "article_id": "6676281",
       "title": "盤中速報 - 胡椒博士集團(KDP-US)大跌5.04%，報33.67美元",
       "url": "https://news.cnyes.com/news/id/6676281",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-01 01:07:55",
       "published_ts": "2026-12-01T01:07:55+08:00",
       "ai_points": [
@@ -11580,7 +11580,7 @@
       "article_id": "6676286",
       "title": "盤中速報 - 芯源系統(MPWR-US)大漲5.07%，報1329.12美元",
       "url": "https://news.cnyes.com/news/id/6676286",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-01 01:28:41",
       "published_ts": "2026-12-01T01:28:41+08:00",
       "ai_points": [
@@ -11616,7 +11616,7 @@
       "article_id": "6676303",
       "title": "盤中速報 - 安森美半導體(ON-US)大漲5.05%，報69.59美元",
       "url": "https://news.cnyes.com/news/id/6676303",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-01 02:08:46",
       "published_ts": "2026-12-01T02:08:46+08:00",
       "ai_points": [
@@ -11652,7 +11652,7 @@
       "article_id": "6676304",
       "title": "盤中速報 - 科磊(KLAC-US)大漲5.03%，報147.95美元",
       "url": "https://news.cnyes.com/news/id/6676304",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-01 02:13:46",
       "published_ts": "2026-12-01T02:13:46+08:00",
       "ai_points": [
@@ -11688,7 +11688,7 @@
       "article_id": "6676322",
       "title": "盤中速報 - 露露檸檬(LULU-US)大跌5.09%，報102.51美元",
       "url": "https://news.cnyes.com/news/id/6676322",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-01 03:17:26",
       "published_ts": "2026-12-01T03:17:26+08:00",
       "ai_points": [
@@ -11724,7 +11724,7 @@
       "article_id": "6676327",
       "title": "盤中速報 - CDW Corp(CDW-US)大跌5.03%，報170.09美元",
       "url": "https://news.cnyes.com/news/id/6676327",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-01 03:49:17",
       "published_ts": "2026-12-01T03:49:17+08:00",
       "ai_points": [
@@ -11760,19 +11760,25 @@
       "article_id": "6676903",
       "title": "應習近平邀請 金正恩抵達北京",
       "url": "https://news.cnyes.com/news/id/6676903",
-      "category": "國際政經",
+      "category": "wd_stock",
       "published": "2026-12-01 14:20:52",
       "published_ts": "2026-12-01T14:20:52+08:00",
       "ai_points": [
-        "據《央視》1日（周二）報導，應中國國家主席習近平邀請，北韓領導人金正恩抵達北京。",
+        "美股 應習近平邀請 金正恩抵達北京 6-12-01 14:20 ‌ 據《央視》1日（周二）報導，應中國國家主席習近平邀請，北韓領導人金正恩抵達北京。",
         "據《朝中社》1日報導，金正恩前一晚乘坐專列從平壤啟程赴中國。",
-        "應習近平邀請，金正恩將對中國進行國是訪問。"
+        "‌ 應習近平邀請，金正恩將對中國進行國是訪問。"
       ],
-      "summary": "據《央視》1日（周二）報導，應中國國家主席習近平邀請，北韓領導人金正恩抵達北京。；據《朝中社》1日報導，金正恩前一晚乘坐專列從平壤啟程赴中國。；應習近平邀請，金正恩將對中國進行國是訪問。",
+      "summary": "美股 應習近平邀請 金正恩抵達北京 6-12-01 14:20 ‌ 據《央視》1日（周二）報導，應中國國家主席習近平邀請，北韓領導人金正恩抵達北京。；據《朝中社》1日報導，金正恩前一晚乘坐專列從平壤啟程赴中國。；‌ 應習近平邀請，金正恩將對中國進行國是訪問。",
       "sentiment": "中性",
-      "sectors": [],
+      "sectors": [
+        "國際股市",
+        "地緣／政策",
+        "總體經濟"
+      ],
       "stocks": [],
-      "highlights": [],
+      "highlights": [
+        "美股"
+      ],
       "why": "",
       "importance": 4.0,
       "ai_source": "rule",
