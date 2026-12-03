@@ -2,9 +2,9 @@
   "schema_version": 1,
   "report_type": "finance_info_public",
   "report_date": "2026-12-03",
-  "updated_at": "2026-12-03T18:45:42+08:00",
-  "finished_at": "2026-12-03T18:46:39+08:00",
-  "published_at": "2026-12-03T18:46:39+08:00",
+  "updated_at": "2026-12-03T18:49:41+08:00",
+  "finished_at": "2026-12-03T18:50:08+08:00",
+  "published_at": "2026-12-03T18:50:08+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -18,7 +18,7 @@
   "news_count": 481,
   "earnings_count": 21,
   "news_digest": {
-    "generated_at": "2026-12-03T18:45:42+08:00",
+    "generated_at": "2026-12-03T18:49:41+08:00",
     "headline": "最近 2 天共整理 481 則財經新聞：利多 214、利空 99、中性 109、混合 59；討論度最高的產業：AI／伺服器、半導體、國際股市。",
     "stats": {
       "total": 481,
@@ -127,17 +127,17 @@
         ]
       },
       {
-        "title": "〈富邦金法說〉總資產突破14兆元大關 韓蔚廷：股利政策不變 配發率4至5成",
-        "point": "加計FVOCI後調整後ROAA 2.50%、ROAE 29.79% 韓蔚廷稱股利政策不變…",
+        "title": "巴菲特留下的規矩會改嗎？波克夏配息與庫藏股政策成焦點",
+        "point": "巴菲特卸任後，阿貝爾接手波克夏，市場聚焦逾3500億美元現金的運用、配息與庫藏股是否調整。",
         "sentiment": "利多",
-        "url": "https://news.cnyes.com/news/id/6678348",
+        "url": "https://news.cnyes.com/news/id/6678403",
         "highlights": [
-          "1,272.4億元",
-          "2,499.8億元",
-          "29.79%",
-          "17.56元",
-          "2.50%",
-          "12.9%"
+          "3500億美元",
+          "144億美元",
+          "96億美元",
+          "20億美元",
+          "庫藏股",
+          "創新高"
         ]
       }
     ],
@@ -301,7 +301,7 @@
     }
   },
   "earnings_digest": {
-    "generated_at": "2026-12-03T18:45:42+08:00",
+    "generated_at": "2026-12-03T18:49:41+08:00",
     "days": 5,
     "total": 21,
     "利多": 6,
@@ -518,15 +518,15 @@
       "future": 30
     },
     "source_method": "api",
-    "reused_from_previous_run": 28,
+    "reused_from_previous_run": 68,
     "window_start": "2026-12-02T00:00:00+08:00",
-    "window_end": "2026-12-03T18:46:37.977648+08:00"
+    "window_end": "2026-12-03T18:50:06.523469+08:00"
   },
   "agent_stats": {
     "input": 481,
     "after_dedupe": 481,
     "ai_cached": 0,
-    "seconds": 1.0,
+    "seconds": 1.3,
     "earnings": {
       "total": 21,
       "ai_cached": 0,
@@ -785,43 +785,6 @@
       ],
       "why": "",
       "importance": 10.0,
-      "ai_source": "rule",
-      "source": "鉅亨網"
-    },
-    {
-      "article_id": "6678348",
-      "title": "〈富邦金法說〉總資產突破14兆元大關 韓蔚廷：股利政策不變 配發率4至5成",
-      "url": "https://news.cnyes.com/news/id/6678348",
-      "category": "台股新聞",
-      "published": "2026-12-02 18:49:28",
-      "published_ts": "2026-12-02T18:49:28+08:00",
-      "ai_points": [
-        "加計FVOCI後調整後ROAA 2.50%、ROAE 29.79% 韓蔚廷稱股利政策不變…",
-        "金控前9月交出亮眼成績單，稅後純益達1,272.4億元，加計FVOCI權益工具處分利益後，整體對保留盈餘影響數合計達2,499.8億元、每股17.56元…",
-        "從資產規模與獲利指標來看，截至2026年9月底，富邦金控總資產突破14兆元，達14兆61億元、年增12.9%；"
-      ],
-      "summary": "加計FVOCI後調整後ROAA 2.50%、ROAE 29.79% 韓蔚廷稱股利政策不變…；金控前9月交出亮眼成績單，稅後純益達1,272.4億元，加計FVOCI權益工具處分利益後，整體對保留盈餘影響數合計達2,499.8億元、每股17.56元…；從資產規模與獲利指標來看，截至2026年9月底，富邦金控總資產突破14兆元，達14兆61億元、年增12.9%；",
-      "sentiment": "利多",
-      "sectors": [
-        "金融"
-      ],
-      "stocks": [
-        "2881"
-      ],
-      "highlights": [
-        "1,272.4億元",
-        "2,499.8億元",
-        "29.79%",
-        "17.56元",
-        "2.50%",
-        "12.9%",
-        "61億元",
-        "14兆",
-        "富邦金",
-        "股利"
-      ],
-      "why": "",
-      "importance": 9.7,
       "ai_source": "rule",
       "source": "鉅亨網"
     },
@@ -1607,6 +1570,43 @@
         "輝達",
         "AI",
         "緯創"
+      ],
+      "why": "",
+      "importance": 8.7,
+      "ai_source": "rule",
+      "source": "鉅亨網"
+    },
+    {
+      "article_id": "6678348",
+      "title": "〈富邦金法說〉總資產突破14兆元大關 韓蔚廷：股利政策不變 配發率4至5成",
+      "url": "https://news.cnyes.com/news/id/6678348",
+      "category": "台股新聞",
+      "published": "2026-12-02 18:49:28",
+      "published_ts": "2026-12-02T18:49:28+08:00",
+      "ai_points": [
+        "加計FVOCI後調整後ROAA 2.50%、ROAE 29.79% 韓蔚廷稱股利政策不變…",
+        "金控前9月交出亮眼成績單，稅後純益達1,272.4億元，加計FVOCI權益工具處分利益後，整體對保留盈餘影響數合計達2,499.8億元、每股17.56元…",
+        "從資產規模與獲利指標來看，截至2026年9月底，富邦金控總資產突破14兆元，達14兆61億元、年增12.9%；"
+      ],
+      "summary": "加計FVOCI後調整後ROAA 2.50%、ROAE 29.79% 韓蔚廷稱股利政策不變…；金控前9月交出亮眼成績單，稅後純益達1,272.4億元，加計FVOCI權益工具處分利益後，整體對保留盈餘影響數合計達2,499.8億元、每股17.56元…；從資產規模與獲利指標來看，截至2026年9月底，富邦金控總資產突破14兆元，達14兆61億元、年增12.9%；",
+      "sentiment": "利多",
+      "sectors": [
+        "金融"
+      ],
+      "stocks": [
+        "2881"
+      ],
+      "highlights": [
+        "1,272.4億元",
+        "2,499.8億元",
+        "29.79%",
+        "17.56元",
+        "2.50%",
+        "12.9%",
+        "61億元",
+        "14兆",
+        "富邦金",
+        "股利"
       ],
       "why": "",
       "importance": 8.7,
@@ -4076,7 +4076,7 @@
       "article_id": "6678395",
       "title": "鴻海部分資訊系統遭受攻擊 已完相關資安漏洞修補",
       "url": "https://news.cnyes.com/news/id/6678395",
-      "category": "tw_stock",
+      "category": "台股新聞",
       "published": "2026-12-02 19:21:35",
       "published_ts": "2026-12-02T19:21:35+08:00",
       "ai_points": [
@@ -4324,7 +4324,7 @@
       "article_id": "6678478",
       "title": "鉅亨速報 - Factset 最新調查：台塑化(6505-TW)目標價調降至112.5元，幅度約6.25%",
       "url": "https://news.cnyes.com/news/id/6678478",
-      "category": "anue_live",
+      "category": "台股",
       "published": "2026-12-02 20:10:22",
       "published_ts": "2026-12-02T20:10:22+08:00",
       "ai_points": [
@@ -4365,7 +4365,7 @@
       "article_id": "6678483",
       "title": "鉅亨速報 - Factset 最新調查：PBF Energy Inc - Class APBF-US的目標價調降至78元，幅度約7.69%",
       "url": "https://news.cnyes.com/news/id/6678483",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 20:15:19",
       "published_ts": "2026-12-02T20:15:19+08:00",
       "ai_points": [
@@ -4395,7 +4395,7 @@
       "article_id": "6678484",
       "title": "鉅亨速報 - Factset 最新調查：Circle Internet Group, Inc. Class ACRCL-US的目標價調降至94元，幅度約4.57%",
       "url": "https://news.cnyes.com/news/id/6678484",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 20:15:21",
       "published_ts": "2026-12-02T20:15:21+08:00",
       "ai_points": [
@@ -4427,7 +4427,7 @@
       "article_id": "6678485",
       "title": "鉅亨速報 - Factset 最新調查：Credo Technology Group Holding LtdCRDO-US的目標價調降至251元，幅度約7.53%",
       "url": "https://news.cnyes.com/news/id/6678485",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 20:15:22",
       "published_ts": "2026-12-02T20:15:22+08:00",
       "ai_points": [
@@ -4456,7 +4456,7 @@
       "article_id": "6678488",
       "title": "鉅亨速報 - Factset 最新調查：羅林斯ROL-US的目標價調升至38.5元，幅度約6.94%",
       "url": "https://news.cnyes.com/news/id/6678488",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 20:15:28",
       "published_ts": "2026-12-02T20:15:28+08:00",
       "ai_points": [
@@ -4493,7 +4493,7 @@
       "article_id": "6678491",
       "title": "鉅亨速報 - Factset 最新調查：邁威爾科技MRVL-US的目標價調降至270.2元，幅度約6.83%",
       "url": "https://news.cnyes.com/news/id/6678491",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 20:15:31",
       "published_ts": "2026-12-02T20:15:31+08:00",
       "ai_points": [
@@ -4527,7 +4527,7 @@
       "article_id": "6678493",
       "title": "鉅亨速報 - Factset 最新調查：金田GFI-US的目標價調升至44.74元，幅度約3.79%",
       "url": "https://news.cnyes.com/news/id/6678493",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 20:15:32",
       "published_ts": "2026-12-02T20:15:32+08:00",
       "ai_points": [
@@ -4559,7 +4559,7 @@
       "article_id": "6678628",
       "title": "鉅亨速報 - Factset 最新調查：孩之寶HAS-US的目標價調升至133元，幅度約3.5%",
       "url": "https://news.cnyes.com/news/id/6678628",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 22:15:27",
       "published_ts": "2026-12-02T22:15:27+08:00",
       "ai_points": [
@@ -4596,7 +4596,7 @@
       "article_id": "6678763",
       "title": "鉅亨速報 - Factset 最新調查：Argen X SE - ADRARGX-US的目標價調升至1200元，幅度約6.19%",
       "url": "https://news.cnyes.com/news/id/6678763",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 04:15:22",
       "published_ts": "2026-12-03T04:15:22+08:00",
       "ai_points": [
@@ -4666,7 +4666,7 @@
       "article_id": "6678798",
       "title": "鉅亨速報 - Factset 最新調查：Trip.com Group Ltd - ADRTCOM-US的目標價調降至56.34元，幅度約5.67%",
       "url": "https://news.cnyes.com/news/id/6678798",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 06:15:23",
       "published_ts": "2026-12-03T06:15:23+08:00",
       "ai_points": [
@@ -4770,7 +4770,7 @@
       "article_id": "6678855",
       "title": "鉅亨速報 - Factset 最新調查：聚陽(1477-TW)目標價調升至260元，幅度約4%",
       "url": "https://news.cnyes.com/news/id/6678855",
-      "category": "anue_live",
+      "category": "台股",
       "published": "2026-12-03 08:11:28",
       "published_ts": "2026-12-03T08:11:28+08:00",
       "ai_points": [
@@ -5842,7 +5842,7 @@
       "article_id": "6678486",
       "title": "鉅亨速報 - Factset 最新調查：淡水河谷VALE-US的目標價調降至13.5元，幅度約3.57%",
       "url": "https://news.cnyes.com/news/id/6678486",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 20:15:23",
       "published_ts": "2026-12-02T20:15:23+08:00",
       "ai_points": [
@@ -5876,7 +5876,7 @@
       "article_id": "6678487",
       "title": "鉅亨速報 - Factset 最新調查：MongoDB公司MDB-US的目標價調降至427.5元，幅度約5%",
       "url": "https://news.cnyes.com/news/id/6678487",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 20:15:27",
       "published_ts": "2026-12-02T20:15:27+08:00",
       "ai_points": [
@@ -5908,7 +5908,7 @@
       "article_id": "6678490",
       "title": "鉅亨速報 - Factset 最新調查：Gitlab Inc - Class AGTLB-US的目標價調升至65元，幅度約17.12%",
       "url": "https://news.cnyes.com/news/id/6678490",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 20:15:30",
       "published_ts": "2026-12-02T20:15:30+08:00",
       "ai_points": [
@@ -5941,7 +5941,7 @@
       "article_id": "6678626",
       "title": "鉅亨速報 - Factset 最新調查：Summit Therapeutics IncSMMT-US的目標價調升至33元，幅度約3.13%",
       "url": "https://news.cnyes.com/news/id/6678626",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 22:15:25",
       "published_ts": "2026-12-02T22:15:25+08:00",
       "ai_points": [
@@ -5972,7 +5972,7 @@
       "article_id": "6678630",
       "title": "鉅亨速報 - Factset 最新調查：Kymera Therapeutics IncKYMR-US的目標價調升至197元，幅度約3.14%",
       "url": "https://news.cnyes.com/news/id/6678630",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 22:15:30",
       "published_ts": "2026-12-02T22:15:30+08:00",
       "ai_points": [
@@ -12290,7 +12290,7 @@
       "article_id": "6678887",
       "title": "盤中速報 - 櫃買市場加權指數下跌-6.54點至310.92點，跌幅2.06%",
       "url": "https://news.cnyes.com/news/id/6678887",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-03 09:00:07",
       "published_ts": "2026-12-03T09:00:07+08:00",
       "ai_points": [
@@ -12332,7 +12332,7 @@
       "article_id": "6678906",
       "title": "盤中速報 - 櫃買市場加權指數上漲6.41點至317.33點，漲幅2.06%",
       "url": "https://news.cnyes.com/news/id/6678906",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-03 09:12:28",
       "published_ts": "2026-12-03T09:12:28+08:00",
       "ai_points": [
@@ -12402,7 +12402,7 @@
       "article_id": "6679000",
       "title": "盤中速報 - 櫃買市場加權指數上漲9.32點至320.24點，漲幅3%",
       "url": "https://news.cnyes.com/news/id/6679000",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-03 10:12:52",
       "published_ts": "2026-12-03T10:12:52+08:00",
       "ai_points": [
@@ -12444,7 +12444,7 @@
       "article_id": "6679122",
       "title": "盤中速報 - 櫃買市場加權指數上漲12.32點至323.24點，漲幅3.96%",
       "url": "https://news.cnyes.com/news/id/6679122",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-03 12:27:44",
       "published_ts": "2026-12-03T12:27:44+08:00",
       "ai_points": [
@@ -12485,7 +12485,7 @@
       "article_id": "6679123",
       "title": "盤中速報 - 櫃買市場加權指數上漲12.48點至323.4點，漲幅4.01%",
       "url": "https://news.cnyes.com/news/id/6679123",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-03 12:28:16",
       "published_ts": "2026-12-03T12:28:16+08:00",
       "ai_points": [
@@ -12526,7 +12526,7 @@
       "article_id": "6679125",
       "title": "盤中速報 - 集中市場加權指數上漲824.07點至42076.08點，漲幅2%",
       "url": "https://news.cnyes.com/news/id/6679125",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-03 12:29:14",
       "published_ts": "2026-12-03T12:29:14+08:00",
       "ai_points": [
@@ -13207,7 +13207,7 @@
       "article_id": "6678641",
       "title": "盤中速報 - MongoDB公司(MDB-US)大跌11.12%，報298.64美元",
       "url": "https://news.cnyes.com/news/id/6678641",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 22:45:09",
       "published_ts": "2026-12-02T22:45:09+08:00",
       "ai_points": [
@@ -13243,7 +13243,7 @@
       "article_id": "6678642",
       "title": "盤中速報 - 邁威爾科技(MRVL-US)大跌5.9%，報144.61美元",
       "url": "https://news.cnyes.com/news/id/6678642",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 22:45:10",
       "published_ts": "2026-12-02T22:45:10+08:00",
       "ai_points": [
@@ -13279,7 +13279,7 @@
       "article_id": "6678644",
       "title": "盤中速報 - 和康電訊(MTSI-US)大跌5.04%，報226.14美元",
       "url": "https://news.cnyes.com/news/id/6678644",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 22:58:28",
       "published_ts": "2026-12-02T22:58:28+08:00",
       "ai_points": [
@@ -13315,7 +13315,7 @@
       "article_id": "6678650",
       "title": "盤中速報 - 莫德納(MRNA-US)大漲5.16%，報250.83美元",
       "url": "https://news.cnyes.com/news/id/6678650",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 23:00:54",
       "published_ts": "2026-12-02T23:00:54+08:00",
       "ai_points": [
@@ -13351,7 +13351,7 @@
       "article_id": "6678659",
       "title": "盤中速報 - 伊魯米納(ILMN-US)大漲5.01%，報218.78美元",
       "url": "https://news.cnyes.com/news/id/6678659",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 23:02:53",
       "published_ts": "2026-12-02T23:02:53+08:00",
       "ai_points": [
@@ -13387,7 +13387,7 @@
       "article_id": "6678665",
       "title": "盤中速報 - 思佳訊半導體(SWKS-US)大跌5.1%，報80.05美元",
       "url": "https://news.cnyes.com/news/id/6678665",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 23:26:58",
       "published_ts": "2026-12-02T23:26:58+08:00",
       "ai_points": [
@@ -13423,7 +13423,7 @@
       "article_id": "6678669",
       "title": "盤中速報 - 安可(AMKR-US)大跌5.21%，報35.03美元",
       "url": "https://news.cnyes.com/news/id/6678669",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 23:31:35",
       "published_ts": "2026-12-02T23:31:35+08:00",
       "ai_points": [
@@ -13459,7 +13459,7 @@
       "article_id": "6678671",
       "title": "盤中速報 - 英特爾(INTC-US)大跌5.01%，報59.41美元",
       "url": "https://news.cnyes.com/news/id/6678671",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 23:34:07",
       "published_ts": "2026-12-02T23:34:07+08:00",
       "ai_points": [
@@ -13495,7 +13495,7 @@
       "article_id": "6678672",
       "title": "盤中速報 - 應用材料(AMAT-US)大跌5.05%，報328.1美元",
       "url": "https://news.cnyes.com/news/id/6678672",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 23:34:31",
       "published_ts": "2026-12-02T23:34:31+08:00",
       "ai_points": [
@@ -13531,7 +13531,7 @@
       "article_id": "6678673",
       "title": "盤中速報 - 科林研發(LRCX-US)大跌5.01%，報196.44美元",
       "url": "https://news.cnyes.com/news/id/6678673",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-02 23:38:56",
       "published_ts": "2026-12-02T23:38:56+08:00",
       "ai_points": [
@@ -13567,7 +13567,7 @@
       "article_id": "6678712",
       "title": "盤中速報 - 思佳訊半導體(SWKS-US)大跌7.63%，報77.91美元",
       "url": "https://news.cnyes.com/news/id/6678712",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 00:55:11",
       "published_ts": "2026-12-03T00:55:11+08:00",
       "ai_points": [
@@ -13603,7 +13603,7 @@
       "article_id": "6678713",
       "title": "盤中速報 - MongoDB公司(MDB-US)大跌16.46%，報280.69美元",
       "url": "https://news.cnyes.com/news/id/6678713",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 00:55:12",
       "published_ts": "2026-12-03T00:55:12+08:00",
       "ai_points": [
@@ -13639,7 +13639,7 @@
       "article_id": "6678714",
       "title": "盤中速報 - 安可(AMKR-US)大跌5.14%，報35.05美元",
       "url": "https://news.cnyes.com/news/id/6678714",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 00:55:14",
       "published_ts": "2026-12-03T00:55:14+08:00",
       "ai_points": [
@@ -13675,7 +13675,7 @@
       "article_id": "6678715",
       "title": "盤中速報 - 莫德納(MRNA-US)大漲6.81%，報254.77美元",
       "url": "https://news.cnyes.com/news/id/6678715",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 00:55:15",
       "published_ts": "2026-12-03T00:55:15+08:00",
       "ai_points": [
@@ -13711,7 +13711,7 @@
       "article_id": "6678722",
       "title": "盤中速報 - 福特汽車(F-US)大跌5.03%，報11.7美元",
       "url": "https://news.cnyes.com/news/id/6678722",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 01:17:23",
       "published_ts": "2026-12-03T01:17:23+08:00",
       "ai_points": [
@@ -13747,7 +13747,7 @@
       "article_id": "6678740",
       "title": "盤中速報 - 伊魯米納(ILMN-US)大漲5.14%，報219.05美元",
       "url": "https://news.cnyes.com/news/id/6678740",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 02:12:09",
       "published_ts": "2026-12-03T02:12:09+08:00",
       "ai_points": [
@@ -14782,7 +14782,7 @@
       "article_id": "6679020",
       "title": "尼泊爾西藏邊境山洪 3,915人失蹤 尼泊爾：全部遇難",
       "url": "https://news.cnyes.com/news/id/6679020",
-      "category": "wd_stock",
+      "category": "國際政經",
       "published": "2026-12-03 10:54:30",
       "published_ts": "2026-12-03T10:54:30+08:00",
       "ai_points": [
