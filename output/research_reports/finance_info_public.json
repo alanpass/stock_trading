@@ -2,9 +2,9 @@
   "schema_version": 1,
   "report_type": "finance_info_public",
   "report_date": "2026-12-04",
-  "updated_at": "2026-12-04T17:51:41+08:00",
-  "finished_at": "2026-12-04T17:52:29+08:00",
-  "published_at": "2026-12-04T17:52:30+08:00",
+  "updated_at": "2026-12-04T18:00:03+08:00",
+  "finished_at": "2026-12-04T18:01:36+08:00",
+  "published_at": "2026-12-04T18:01:36+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -15,17 +15,17 @@
     "23:00"
   ],
   "stale": false,
-  "news_count": 457,
-  "earnings_count": 21,
+  "news_count": 458,
+  "earnings_count": 32,
   "news_digest": {
-    "generated_at": "2026-12-04T17:51:41+08:00",
-    "headline": "最近 2 天共整理 457 則財經新聞：利多 199、利空 128、中性 92、混合 38；討論度最高的產業：AI／伺服器、半導體、國際股市。",
+    "generated_at": "2026-12-04T18:00:03+08:00",
+    "headline": "最近 2 天共整理 458 則財經新聞：利多 199、利空 128、中性 92、混合 39；討論度最高的產業：AI／伺服器、半導體、國際股市。",
     "stats": {
-      "total": 457,
+      "total": 458,
       "利多": 199,
       "利空": 128,
       "中性": 92,
-      "混合": 38
+      "混合": 39
     },
     "key_points": [
       {
@@ -245,21 +245,21 @@
       },
       {
         "sector": "金融",
-        "count": 72,
+        "count": 73,
         "利多": 20,
         "利空": 19,
         "tone": "偏多"
       },
       {
         "sector": "匯率",
-        "count": 71,
+        "count": 72,
         "利多": 16,
         "利空": 39,
         "tone": "偏空"
       },
       {
         "sector": "總體經濟",
-        "count": 67,
+        "count": 68,
         "利多": 26,
         "利空": 30,
         "tone": "偏空"
@@ -301,108 +301,120 @@
     }
   },
   "earnings_digest": {
-    "generated_at": "2026-12-04T17:51:41+08:00",
+    "generated_at": "2026-12-04T18:00:03+08:00",
     "days": 5,
-    "total": 21,
-    "利多": 6,
-    "利空": 0,
+    "total": 32,
+    "利多": 8,
+    "利空": 1,
     "中性": 0,
-    "混合": 15,
+    "混合": 23,
     "stats": {
-      "total": 21,
-      "利多": 6,
-      "利空": 0,
+      "total": 32,
+      "利多": 8,
+      "利空": 1,
       "中性": 0,
-      "混合": 15
+      "混合": 23
     },
-    "headline": "最近 5 天共 21 場法說會備忘錄：利多 6、利空 0、中性 0、混合 15；集中產業：匯率、半導體、總體經濟。",
+    "headline": "最近 5 天共 32 場法說會備忘錄：利多 8、利空 1、中性 0、混合 23；集中產業：匯率、半導體、電動車／車用。",
     "key_points": [
       {
-        "title": "7855",
-        "point": "營運摘要 和運租車 (7855) 於 2026 年 8 月 11 日上市後舉行首次法人說明會，說明 2026 年前三季營運表現與未來展望。",
+        "title": "6291",
+        "point": "營運摘要 營運亮點 ：沛亨 6291 2026Q3 單季營收與 EPS 雙雙創下近 2 年來新高 。",
         "sentiment": "利多",
-        "url": "https://blog.fugle.tw/post/earnings-call-7855-2026-12-01",
+        "url": "https://blog.fugle.tw/post/earnings-call-6291-2026-12-03",
         "highlights": [
-          "227 億元",
-          "-43 萬輛",
-          "7855",
-          "新台幣",
-          "5%",
+          "7.4 億元",
+          "+28%",
+          "6291",
+          "+5%",
+          "EPS",
           "營收"
         ]
       },
       {
-        "title": "6510",
-        "point": "營運摘要 2026Q3 營運創歷史新高 ：精測 ( 6510 ) 2026Q3 營收達 19.05 億元 ，毛利率 57.3% ，稅後 EPS 為 16.75 元 ，單季營收與獲利同步創下歷史新高。",
+        "title": "5013",
+        "point": "營運摘要 營收與獲利表現 ：強新 ( 5013 ) 2026 前三季 合併營收達 65.56 億元 ，營業毛利 10.17 億元 …",
         "sentiment": "利多",
-        "url": "https://blog.fugle.tw/post/earnings-call-6510-2026-11-30",
+        "url": "https://blog.fugle.tw/post/earnings-call-5013-2026-12-03",
         "highlights": [
-          "19.05 億元",
-          "16.75 元",
-          "57.3%",
-          "ASIC",
-          "6510",
-          "53%"
+          "65.56 億元",
+          "10.17 億元",
+          "5013",
+          "16%",
+          "13%",
+          "12%"
         ]
       },
       {
-        "title": "7734",
-        "point": "財務表現強勁 ：印能科技 ( 7734 ) 公布 2026 年前三季累計營收達新台幣 29.03 億元 ，年增 60%。",
-        "sentiment": "利多",
-        "url": "https://blog.fugle.tw/post/earnings-call-7734-2026-11-30",
+        "title": "8107",
+        "point": "營運摘要 8107 創立至今已 28 年 （創立於 1998 年），實收資本額為新台幣 7.5 億元 ，深耕車用領域十餘年，現行主力產品直接切入全球主要品牌車廠之 Tier 1 供應鏈體系。",
+        "sentiment": "利空",
+        "url": "https://blog.fugle.tw/post/earnings-call-8107-2026-12-03",
         "highlights": [
-          "29.03 億元",
-          "7734",
-          "60%",
+          "-30.88%",
+          "7.5 億元",
+          "8107",
           "新台幣",
+          "指引",
+          "車用"
+        ]
+      },
+      {
+        "title": "5516",
+        "point": "營運摘要 雙喜營造 ( 5516 ) 成立於民國 56 年（1967 年），深耕營造市場近 70 年，民國 79 年取得甲級營造廠資格，民國 88 年正式掛牌上櫃。",
+        "sentiment": "混合",
+        "url": "https://blog.fugle.tw/post/earnings-call-5516-2026-12-03",
+        "highlights": [
+          "23.04 億元",
+          "31 億元",
+          "30 億",
+          "5516",
           "營收",
           "指引"
         ]
       },
       {
-        "title": "3236",
-        "point": "營運摘要 2026Q3 營運轉虧為盈 ：千如 ( 3236 ) 2026Q3 營收較上一季成長 12.6% ，較去年同期成長 27.3% 。",
-        "sentiment": "利多",
-        "url": "https://blog.fugle.tw/post/earnings-call-3236-2026-12-01",
+        "title": "4543",
+        "point": "營運摘要 萬在( 4543 ) 成立於 1984 年，實收資本額為 6.28 億 元（627,609 仟元）。",
+        "sentiment": "混合",
+        "url": "https://blog.fugle.tw/post/earnings-call-4543-2026-12-03",
         "highlights": [
-          "12.6%",
-          "27.3%",
-          "3236",
-          "營收",
-          "指引",
-          "成長"
+          "6.28 億",
+          "8.36 億",
+          "7.92 億",
+          "8.03 億",
+          "4543",
+          "伺服器"
         ]
       },
       {
-        "title": "6425",
-        "point": "營運摘要 2026 年前三季營運穩健，第四季及 2027 年展望樂觀 ：易發 ( 6425 ) 2026 年前三季合併營收 14.6 億元 ，年增 58% ，稅後淨利 5,900 餘萬元 …",
-        "sentiment": "利多",
-        "url": "https://blog.fugle.tw/post/earnings-call-6425-2026-11-30",
+        "title": "3002",
+        "point": "營運摘要 營運概況與營收表現 ：歐格 3002 經過數年轉型，業務重心已從傳統消費性電子逐步移轉至工業電子領域。",
+        "sentiment": "混合",
+        "url": "https://blog.fugle.tw/post/earnings-call-3002-2026-12-03",
         "highlights": [
-          "14.6 億元",
-          "5.9 億元",
-          "6425",
-          "58%",
-          "半導體",
-          "營收"
-        ]
-      },
-      {
-        "title": "3131",
-        "point": "財務表現 : 2026 第三季營收 22.21 億元 ，季增 28.7%，年增 48.7%。",
-        "sentiment": "利多",
-        "url": "https://blog.fugle.tw/post/earnings-call-3131-2026-11-30",
-        "highlights": [
-          "22.21 億元",
-          "28.7%",
-          "48.7%",
-          "50%",
+          "26.6%",
+          "7.7%",
+          "3002",
+          "新台幣",
           "營收",
           "指引"
         ]
       }
     ],
     "bullish": [
+      {
+        "theme": "6291",
+        "reason": "展望與指引 財務與營運成長動能 ： 對於 2027 年營運展望抱持 審慎樂觀 態度",
+        "sectors": [],
+        "url": "https://blog.fugle.tw/post/earnings-call-6291-2026-12-03"
+      },
+      {
+        "theme": "5013",
+        "reason": "展望與指引 ： 伸線事業：台灣與中國蘇州廠等成熟市場預估 2026Q4 至 2027 年維持穩健",
+        "sectors": [],
+        "url": "https://blog.fugle.tw/post/earnings-call-5013-2026-12-03"
+      },
       {
         "theme": "7855",
         "reason": "展望與指引 2027 年展望 ： 市場預測 ：預估 2027 年台灣新車市場總量約為 42-43 萬輛 ，與 2026 …",
@@ -419,36 +431,52 @@
           "半導體"
         ],
         "url": "https://blog.fugle.tw/post/earnings-call-6510-2026-11-30"
-      },
-      {
-        "theme": "7734",
-        "reason": "展望與指引 短期展望 ：由於 OSAT 客戶要求將 2027 全年訂單提前至上半年交貨，預期 2027 年第一季及第二季…",
-        "sectors": [
-          "匯率",
-          "半導體"
-        ],
-        "url": "https://blog.fugle.tw/post/earnings-call-7734-2026-11-30"
-      },
-      {
-        "theme": "3236",
-        "reason": "展望與指引 2027 年成長預測 ： 整體營收 ：預計維持 兩位數 的穩健增長",
-        "sectors": [],
-        "url": "https://blog.fugle.tw/post/earnings-call-3236-2026-12-01"
       }
     ],
-    "bearish": [],
+    "bearish": [
+      {
+        "theme": "8107",
+        "reason": "展望與指引 短期挑戰持續 ：總體經濟放緩、泰國車貸限制及水患後續效應，對客戶拉貨動能仍存在短期壓力",
+        "sectors": [
+          "匯率",
+          "電動車／車用"
+        ],
+        "url": "https://blog.fugle.tw/post/earnings-call-8107-2026-12-03"
+      }
+    ],
     "sector_heat": [
       {
         "sector": "匯率",
-        "count": 4,
+        "count": 8,
         "利多": 2,
-        "利空": 0,
+        "利空": 1,
         "tone": "偏多"
       },
       {
         "sector": "半導體",
         "count": 3,
         "利多": 3,
+        "利空": 0,
+        "tone": "偏多"
+      },
+      {
+        "sector": "電動車／車用",
+        "count": 2,
+        "利多": 0,
+        "利空": 1,
+        "tone": "偏空"
+      },
+      {
+        "sector": "營建／資產",
+        "count": 2,
+        "利多": 0,
+        "利空": 0,
+        "tone": "中性"
+      },
+      {
+        "sector": "AI／伺服器",
+        "count": 2,
+        "利多": 1,
         "利空": 0,
         "tone": "偏多"
       },
@@ -460,14 +488,14 @@
         "tone": "中性"
       },
       {
-        "sector": "AI／伺服器",
+        "sector": "散熱／電源",
         "count": 1,
-        "利多": 1,
+        "利多": 0,
         "利空": 0,
-        "tone": "偏多"
+        "tone": "中性"
       },
       {
-        "sector": "營建／資產",
+        "sector": "網通／光通訊",
         "count": 1,
         "利多": 0,
         "利空": 0,
@@ -486,20 +514,13 @@
         "利多": 0,
         "利空": 0,
         "tone": "中性"
-      },
-      {
-        "sector": "面板／光電",
-        "count": 1,
-        "利多": 0,
-        "利空": 0,
-        "tone": "中性"
       }
     ],
     "watch_items": [],
     "risks": [
-      "放緩",
-      "風險",
-      "虧損。風險"
+      "匯兌損失。放緩。風險",
+      "成本上升。風險",
+      "需求放緩。放緩。虧損。風險"
     ],
     "generated_by": "rule",
     "llm": {
@@ -509,26 +530,26 @@
   },
   "crawl": {
     "ok": true,
-    "article_count": 459,
+    "article_count": 460,
     "per_category_count": {
-      "headline": 282,
-      "tw_stock": 167,
+      "headline": 283,
+      "tw_stock": 168,
       "wd_stock": 270,
-      "forex": 10,
+      "forex": 11,
       "future": 25
     },
     "source_method": "api",
-    "reused_from_previous_run": 17,
+    "reused_from_previous_run": 79,
     "window_start": "2026-12-03T00:00:00+08:00",
-    "window_end": "2026-12-04T17:52:28.814592+08:00"
+    "window_end": "2026-12-04T18:00:34.862759+08:00"
   },
   "agent_stats": {
-    "input": 459,
-    "after_dedupe": 457,
+    "input": 460,
+    "after_dedupe": 458,
     "ai_cached": 0,
-    "seconds": 0.7,
+    "seconds": 0.6,
     "earnings": {
-      "total": 21,
+      "total": 32,
       "ai_cached": 0,
       "seconds": 0.0
     }
@@ -2202,7 +2223,7 @@
       "article_id": "6680245",
       "title": "鉅亨速報 - Factset 最新調查：中租-KY(5871-TW)目標價調降至125元，幅度約3.85%",
       "url": "https://news.cnyes.com/news/id/6680245",
-      "category": "anue_live",
+      "category": "台股",
       "published": "2026-12-04 12:10:21",
       "published_ts": "2026-12-04T12:10:21+08:00",
       "ai_points": [
@@ -2242,7 +2263,7 @@
       "article_id": "6680246",
       "title": "鉅亨速報 - Factset 最新調查：環宇-KY(4991-TW)目標價調降至490元，幅度約10.09%",
       "url": "https://news.cnyes.com/news/id/6680246",
-      "category": "anue_live",
+      "category": "台股",
       "published": "2026-12-04 12:10:26",
       "published_ts": "2026-12-04T12:10:26+08:00",
       "ai_points": [
@@ -2740,7 +2761,7 @@
       "article_id": "6680439",
       "title": "鉅亨速報 - Factset 最新調查：華邦電(2344-TW)目標價調降至185元，幅度約11.48%",
       "url": "https://news.cnyes.com/news/id/6680439",
-      "category": "anue_live",
+      "category": "台股",
       "published": "2026-12-04 16:10:23",
       "published_ts": "2026-12-04T16:10:23+08:00",
       "ai_points": [
@@ -3920,7 +3941,7 @@
       "article_id": "6679626",
       "title": "鉅亨速報 - Factset 最新調查：賽富時CRM-US的目標價調降至260元，幅度約8.77%",
       "url": "https://news.cnyes.com/news/id/6679626",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 20:15:27",
       "published_ts": "2026-12-03T20:15:27+08:00",
       "ai_points": [
@@ -3957,7 +3978,7 @@
       "article_id": "6679627",
       "title": "鉅亨速報 - Factset 最新調查：Descartes Systems Group IncDSGX-US的目標價調升至109元，幅度約11.22%",
       "url": "https://news.cnyes.com/news/id/6679627",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 20:15:28",
       "published_ts": "2026-12-03T20:15:28+08:00",
       "ai_points": [
@@ -3993,7 +4014,7 @@
       "article_id": "6679630",
       "title": "鉅亨速報 - Factset 最新調查：Netskope, Inc. Class ANTSK-US的目標價調升至35元，幅度約40%",
       "url": "https://news.cnyes.com/news/id/6679630",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 20:15:31",
       "published_ts": "2026-12-03T20:15:31+08:00",
       "ai_points": [
@@ -4028,7 +4049,7 @@
       "article_id": "6679632",
       "title": "鉅亨速報 - Factset 最新調查：Zeta Global Holdings Corp - Class AZETA-US的目標價調升至42元，幅度約5%",
       "url": "https://news.cnyes.com/news/id/6679632",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 20:15:32",
       "published_ts": "2026-12-03T20:15:32+08:00",
       "ai_points": [
@@ -4063,7 +4084,7 @@
       "article_id": "6679634",
       "title": "鉅亨速報 - Factset 最新調查：金田GFI-US的目標價調降至45.24元，幅度約3.73%",
       "url": "https://news.cnyes.com/news/id/6679634",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 20:15:33",
       "published_ts": "2026-12-03T20:15:33+08:00",
       "ai_points": [
@@ -4129,7 +4150,7 @@
       "article_id": "6679723",
       "title": "鉅亨速報 - Factset 最新調查：萬機科技MKSI-US的目標價調升至310.5元，幅度約3.33%",
       "url": "https://news.cnyes.com/news/id/6679723",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 22:15:21",
       "published_ts": "2026-12-03T22:15:21+08:00",
       "ai_points": [
@@ -4166,7 +4187,7 @@
       "article_id": "6679724",
       "title": "鉅亨速報 - Factset 最新調查：Circle Internet Group, Inc. Class ACRCL-US的目標價調降至90元，幅度約4.26%",
       "url": "https://news.cnyes.com/news/id/6679724",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 22:15:23",
       "published_ts": "2026-12-03T22:15:23+08:00",
       "ai_points": [
@@ -4233,7 +4254,7 @@
       "article_id": "6679870",
       "title": "鉅亨速報 - Factset 最新調查：莫德納MRNA-US的目標價調升至165元，幅度約13.79%",
       "url": "https://news.cnyes.com/news/id/6679870",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 02:15:26",
       "published_ts": "2026-12-04T02:15:26+08:00",
       "ai_points": [
@@ -4302,7 +4323,7 @@
       "article_id": "6679996",
       "title": "鉅亨速報 - Factset 最新調查：環球晶(6488-TW)目標價調降至810元，幅度約6.36%",
       "url": "https://news.cnyes.com/news/id/6679996",
-      "category": "anue_live",
+      "category": "台股",
       "published": "2026-12-04 08:10:39",
       "published_ts": "2026-12-04T08:10:39+08:00",
       "ai_points": [
@@ -5371,6 +5392,42 @@
       "source": "鉅亨網"
     },
     {
+      "article_id": "6680553",
+      "title": "台灣外匯存底降至逾1年半低 央行：11月外資匯出超過1兆元史上最多",
+      "url": "https://news.cnyes.com/news/id/6680553",
+      "category": "台股新聞",
+      "published": "2026-12-04 17:55:43",
+      "published_ts": "2026-12-04T17:55:43+08:00",
+      "ai_points": [
+        "11月底外匯存底5896.38億美元，月減67.99億，連3月下滑，並創2025年4月來新低。",
+        "中央銀行今(4)日公布11月底我國外匯存底金額為5896.38億美元，較上月底減少67.99億美元，不僅連3個月下滑，並創下 2025年4月以來新低，央行外匯局長蔡炯民表示…",
+        "截至11月底，央行統計外資持有國內股票及債券按當日市價計算，連同其新台幣存款餘額共折計15,527億美元，約當外匯存底263%，均創8個月來低點。"
+      ],
+      "summary": "11月底外匯存底5896.38億美元，月減67.99億，連3月下滑，並創2025年4月來新低。；中央銀行今(4)日公布11月底我國外匯存底金額為5896.38億美元，較上月底減少67.99億美元，不僅連3個月下滑，並創下 2025年4月以來新低，央行外匯局長蔡炯民表示…；截至11月底，央行統計外資持有國內股票及債券按當日市價計算，連同其新台幣存款餘額共折計15,527億美元，約當外匯存底263%，均創8個月來低點。",
+      "sentiment": "混合",
+      "sectors": [
+        "總體經濟",
+        "匯率",
+        "金融"
+      ],
+      "stocks": [],
+      "highlights": [
+        "5896.38億美元",
+        "15,527億美元",
+        "67.99億美元",
+        "67.99億",
+        "263%",
+        "新台幣",
+        "下滑",
+        "央行",
+        "銀行"
+      ],
+      "why": "",
+      "importance": 6.7,
+      "ai_source": "rule",
+      "source": "鉅亨網"
+    },
+    {
       "article_id": "6678183",
       "title": "〈貴金屬盤後〉黃金、白銀等貴金屬反彈 美ADP就業疲軟緩解積極升息可能性",
       "url": "https://news.cnyes.com/news/id/6678183",
@@ -6179,7 +6236,7 @@
       "article_id": "6680364",
       "title": "台股跌 1,079.63 點，收 40,963.46 點，三大法人賣超 411.47 億元",
       "url": "https://news.cnyes.com/news/id/6680364",
-      "category": "tw_stock",
+      "category": "台股盤勢",
       "published": "2026-12-04 15:12:01",
       "published_ts": "2026-12-04T15:12:01+08:00",
       "ai_points": [
@@ -6583,7 +6640,7 @@
       "article_id": "6679628",
       "title": "鉅亨速報 - Factset 最新調查：亞歷山卓不動產股份ARE-US的目標價調降至44.5元，幅度約3.26%",
       "url": "https://news.cnyes.com/news/id/6679628",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 20:15:29",
       "published_ts": "2026-12-03T20:15:29+08:00",
       "ai_points": [
@@ -6618,7 +6675,7 @@
       "article_id": "6679869",
       "title": "鉅亨速報 - Factset 最新調查：蒂斯-萊特CW-US的目標價調降至570元，幅度約4.6%",
       "url": "https://news.cnyes.com/news/id/6679869",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 02:15:20",
       "published_ts": "2026-12-04T02:15:20+08:00",
       "ai_points": [
@@ -6654,7 +6711,7 @@
       "article_id": "6679909",
       "title": "鉅亨速報 - Factset 最新調查：Victoria's Secret & CompanyVSXY-US的目標價調降至100元，幅度約5.21%",
       "url": "https://news.cnyes.com/news/id/6679909",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 04:15:27",
       "published_ts": "2026-12-04T04:15:27+08:00",
       "ai_points": [
@@ -7078,36 +7135,6 @@
         "100億美元",
         "營收",
         "AI"
-      ],
-      "why": "",
-      "importance": 6.0,
-      "ai_source": "rule",
-      "source": "鉅亨網"
-    },
-    {
-      "article_id": "6680205",
-      "title": "〈房產〉演唱會經濟夯 七都巨蛋周邊房市以高雄巨蛋交易量居冠",
-      "url": "https://news.cnyes.com/news/id/6680205",
-      "category": "台灣房市",
-      "published": "2026-12-04 11:52:13",
-      "published_ts": "2026-12-04T11:52:13+08:00",
-      "ai_points": [
-        "高雄巨蛋周邊近一年住宅交易315件最多，平均每坪33.4萬元；",
-        "台北小巨蛋99.7萬元、台北大巨蛋95.9萬元居高檔。",
-        "統計觀察已啟用場館周邊房市，高雄巨蛋近一年交易量達315件，為本次統計場館中最高，而若以單價來看，台北小巨蛋則以99.7萬元居冠，台北大巨蛋周邊則以95.9萬元緊追在後。"
-      ],
-      "summary": "高雄巨蛋周邊近一年住宅交易315件最多，平均每坪33.4萬元；；台北小巨蛋99.7萬元、台北大巨蛋95.9萬元居高檔。；統計觀察已啟用場館周邊房市，高雄巨蛋近一年交易量達315件，為本次統計場館中最高，而若以單價來看，台北小巨蛋則以99.7萬元居冠，台北大巨蛋周邊則以95.9萬元緊追在後。",
-      "sentiment": "中性",
-      "sectors": [
-        "營建／資產",
-        "金融"
-      ],
-      "stocks": [],
-      "highlights": [
-        "33.4萬元",
-        "99.7萬元",
-        "95.9萬元",
-        "房市"
       ],
       "why": "",
       "importance": 6.0,
@@ -8298,7 +8325,7 @@
       "article_id": "6679908",
       "title": "鉅亨速報 - Factset 最新調查：布魯克菲爾德BN-US的目標價調降至52元，幅度約6.31%",
       "url": "https://news.cnyes.com/news/id/6679908",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 04:15:21",
       "published_ts": "2026-12-04T04:15:21+08:00",
       "ai_points": [
@@ -9385,7 +9412,7 @@
       "article_id": "6680243",
       "title": "盤中速報 - 集中市場加權指數下跌-846.07點至41197.02點，跌幅2.01%",
       "url": "https://news.cnyes.com/news/id/6680243",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-04 12:08:07",
       "published_ts": "2026-12-04T12:08:07+08:00",
       "ai_points": [
@@ -9428,7 +9455,7 @@
       "article_id": "6680253",
       "title": "盤中速報 - 櫃買市場加權指數下跌-6.5點至318.42點，跌幅2%",
       "url": "https://news.cnyes.com/news/id/6680253",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-04 12:19:41",
       "published_ts": "2026-12-04T12:19:41+08:00",
       "ai_points": [
@@ -10115,6 +10142,36 @@
         "強勁",
         "翻倍",
         "AI"
+      ],
+      "why": "",
+      "importance": 5.0,
+      "ai_source": "rule",
+      "source": "鉅亨網"
+    },
+    {
+      "article_id": "6680205",
+      "title": "〈房產〉演唱會經濟夯 七都巨蛋周邊房市以高雄巨蛋交易量居冠",
+      "url": "https://news.cnyes.com/news/id/6680205",
+      "category": "台灣房市",
+      "published": "2026-12-04 11:52:13",
+      "published_ts": "2026-12-04T11:52:13+08:00",
+      "ai_points": [
+        "高雄巨蛋周邊近一年住宅交易315件最多，平均每坪33.4萬元；",
+        "台北小巨蛋99.7萬元、台北大巨蛋95.9萬元居高檔。",
+        "統計觀察已啟用場館周邊房市，高雄巨蛋近一年交易量達315件，為本次統計場館中最高，而若以單價來看，台北小巨蛋則以99.7萬元居冠，台北大巨蛋周邊則以95.9萬元緊追在後。"
+      ],
+      "summary": "高雄巨蛋周邊近一年住宅交易315件最多，平均每坪33.4萬元；；台北小巨蛋99.7萬元、台北大巨蛋95.9萬元居高檔。；統計觀察已啟用場館周邊房市，高雄巨蛋近一年交易量達315件，為本次統計場館中最高，而若以單價來看，台北小巨蛋則以99.7萬元居冠，台北大巨蛋周邊則以95.9萬元緊追在後。",
+      "sentiment": "中性",
+      "sectors": [
+        "營建／資產",
+        "金融"
+      ],
+      "stocks": [],
+      "highlights": [
+        "33.4萬元",
+        "99.7萬元",
+        "95.9萬元",
+        "房市"
       ],
       "why": "",
       "importance": 5.0,
@@ -12322,7 +12379,7 @@
       "article_id": "6679666",
       "title": "中國航展上 「人形機器兵」首次亮相！",
       "url": "https://news.cnyes.com/news/id/6679666",
-      "category": "cn_stock",
+      "category": "大陸政經",
       "published": "2026-12-03 21:10:31",
       "published_ts": "2026-12-03T21:10:31+08:00",
       "ai_points": [
@@ -12352,7 +12409,7 @@
       "article_id": "6679739",
       "title": "盤中速報 - 賽富時(CRM-US)大跌10.84%，報171.51美元",
       "url": "https://news.cnyes.com/news/id/6679739",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 22:45:05",
       "published_ts": "2026-12-03T22:45:05+08:00",
       "ai_points": [
@@ -12388,7 +12445,7 @@
       "article_id": "6679741",
       "title": "盤中速報 - 防特網(FTNT-US)大漲7.81%，報159.39美元",
       "url": "https://news.cnyes.com/news/id/6679741",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 22:45:06",
       "published_ts": "2026-12-03T22:45:06+08:00",
       "ai_points": [
@@ -12424,7 +12481,7 @@
       "article_id": "6679740",
       "title": "盤中速報 - Zscaler公司(ZS-US)大漲9.14%，報289.16美元",
       "url": "https://news.cnyes.com/news/id/6679740",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 22:45:06",
       "published_ts": "2026-12-03T22:45:06+08:00",
       "ai_points": [
@@ -12460,7 +12517,7 @@
       "article_id": "6679742",
       "title": "盤中速報 - 百健(BIIB-US)大漲5.52%，報274美元",
       "url": "https://news.cnyes.com/news/id/6679742",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 22:45:07",
       "published_ts": "2026-12-03T22:45:07+08:00",
       "ai_points": [
@@ -12496,7 +12553,7 @@
       "article_id": "6679744",
       "title": "盤中速報 - 德康醫療(DXCM-US)大跌14.45%，報72.8美元",
       "url": "https://news.cnyes.com/news/id/6679744",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 22:45:08",
       "published_ts": "2026-12-03T22:45:08+08:00",
       "ai_points": [
@@ -12533,7 +12590,7 @@
       "article_id": "6679743",
       "title": "盤中速報 - Crowdstrike控股(CRWD-US)大漲8.97%，報260.71美元",
       "url": "https://news.cnyes.com/news/id/6679743",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 22:45:08",
       "published_ts": "2026-12-03T22:45:08+08:00",
       "ai_points": [
@@ -12569,7 +12626,7 @@
       "article_id": "6679746",
       "title": "盤中速報 - Palo Alto Networks Inc(PANW-US)大漲10.04%，報445.19美元",
       "url": "https://news.cnyes.com/news/id/6679746",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 22:45:09",
       "published_ts": "2026-12-03T22:45:09+08:00",
       "ai_points": [
@@ -12605,7 +12662,7 @@
       "article_id": "6679745",
       "title": "盤中速報 - 萊迪思半導體(LSCC-US)大漲13.6%，報138.5美元",
       "url": "https://news.cnyes.com/news/id/6679745",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 22:45:09",
       "published_ts": "2026-12-03T22:45:09+08:00",
       "ai_points": [
@@ -12641,7 +12698,7 @@
       "article_id": "6679748",
       "title": "盤中速報 - ANSYS公司(ANSS-US)大跌6.49%，報10.67美元",
       "url": "https://news.cnyes.com/news/id/6679748",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 22:45:14",
       "published_ts": "2026-12-03T22:45:14+08:00",
       "ai_points": [
@@ -12677,7 +12734,7 @@
       "article_id": "6679749",
       "title": "盤中速報 - 國際商業機器(IBM-US)大漲5.18%，報265.76美元",
       "url": "https://news.cnyes.com/news/id/6679749",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 22:45:45",
       "published_ts": "2026-12-03T22:45:45+08:00",
       "ai_points": [
@@ -12713,7 +12770,7 @@
       "article_id": "6679750",
       "title": "盤中速報 - 思科系統(CSCO-US)大漲5.02%，報106.53美元",
       "url": "https://news.cnyes.com/news/id/6679750",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 22:55:28",
       "published_ts": "2026-12-03T22:55:28+08:00",
       "ai_points": [
@@ -12749,7 +12806,7 @@
       "article_id": "6679753",
       "title": "盤中速報 - 邁威爾科技(MRVL-US)大漲5.03%，報161.67美元",
       "url": "https://news.cnyes.com/news/id/6679753",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 22:57:46",
       "published_ts": "2026-12-03T22:57:46+08:00",
       "ai_points": [
@@ -12785,7 +12842,7 @@
       "article_id": "6679759",
       "title": "盤中速報 - 莫德納(MRNA-US)大跌5.3%，報239.27美元",
       "url": "https://news.cnyes.com/news/id/6679759",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 23:03:13",
       "published_ts": "2026-12-03T23:03:13+08:00",
       "ai_points": [
@@ -12821,7 +12878,7 @@
       "article_id": "6679760",
       "title": "盤中速報 - 科派特(CPRT-US)大跌5.09%，報28.15美元",
       "url": "https://news.cnyes.com/news/id/6679760",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 23:03:31",
       "published_ts": "2026-12-03T23:03:31+08:00",
       "ai_points": [
@@ -12857,7 +12914,7 @@
       "article_id": "6679763",
       "title": "盤中速報 - Applovin Corp - Class A(APP-US)大跌5.01%，報401.19美元",
       "url": "https://news.cnyes.com/news/id/6679763",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 23:18:39",
       "published_ts": "2026-12-03T23:18:39+08:00",
       "ai_points": [
@@ -12893,7 +12950,7 @@
       "article_id": "6679765",
       "title": "盤中速報 - 帕卡(PCAR-US)大漲5.01%，報114.65美元",
       "url": "https://news.cnyes.com/news/id/6679765",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 23:25:29",
       "published_ts": "2026-12-03T23:25:29+08:00",
       "ai_points": [
@@ -12929,7 +12986,7 @@
       "article_id": "6679767",
       "title": "盤中速報 - 亞培(ABT-US)大跌5.05%，報100.72美元",
       "url": "https://news.cnyes.com/news/id/6679767",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 23:30:55",
       "published_ts": "2026-12-03T23:30:55+08:00",
       "ai_points": [
@@ -12965,7 +13022,7 @@
       "article_id": "6679772",
       "title": "盤中速報 - Workday公司(WDAY-US)大跌5.19%，報167美元",
       "url": "https://news.cnyes.com/news/id/6679772",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 23:31:50",
       "published_ts": "2026-12-03T23:31:50+08:00",
       "ai_points": [
@@ -13001,7 +13058,7 @@
       "article_id": "6679773",
       "title": "盤中速報 - 英特格(ENTG-US)大漲5.04%，報161.42美元",
       "url": "https://news.cnyes.com/news/id/6679773",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 23:33:53",
       "published_ts": "2026-12-03T23:33:53+08:00",
       "ai_points": [
@@ -13037,7 +13094,7 @@
       "article_id": "6679775",
       "title": "盤中速報 - 和康電訊(MTSI-US)大漲5.1%，報246.38美元",
       "url": "https://news.cnyes.com/news/id/6679775",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 23:35:25",
       "published_ts": "2026-12-03T23:35:25+08:00",
       "ai_points": [
@@ -13073,7 +13130,7 @@
       "article_id": "6679776",
       "title": "盤中速報 - Take-Two互動軟體(TTWO-US)大跌5.04%，報228.18美元",
       "url": "https://news.cnyes.com/news/id/6679776",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 23:37:39",
       "published_ts": "2026-12-03T23:37:39+08:00",
       "ai_points": [
@@ -13109,7 +13166,7 @@
       "article_id": "6679780",
       "title": "盤中速報 - 美光科技(MU-US)大漲5.01%，報755.53美元",
       "url": "https://news.cnyes.com/news/id/6679780",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 23:46:55",
       "published_ts": "2026-12-03T23:46:55+08:00",
       "ai_points": [
@@ -13145,7 +13202,7 @@
       "article_id": "6679781",
       "title": "盤中速報 - 科林研發(LRCX-US)大漲5.02%，報209.12美元",
       "url": "https://news.cnyes.com/news/id/6679781",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 23:47:24",
       "published_ts": "2026-12-03T23:47:24+08:00",
       "ai_points": [
@@ -13181,7 +13238,7 @@
       "article_id": "6679782",
       "title": "盤中速報 - 超捷國際(MCHP-US)大漲5.05%，報64.95美元",
       "url": "https://news.cnyes.com/news/id/6679782",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 23:49:16",
       "published_ts": "2026-12-03T23:49:16+08:00",
       "ai_points": [
@@ -13217,7 +13274,7 @@
       "article_id": "6679784",
       "title": "盤中速報 - 恩智浦半導體(NXPI-US)大漲5.1%，報276.96美元",
       "url": "https://news.cnyes.com/news/id/6679784",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 23:56:41",
       "published_ts": "2026-12-03T23:56:41+08:00",
       "ai_points": [
@@ -13253,7 +13310,7 @@
       "article_id": "6679785",
       "title": "盤中速報 - 格羅方德(GFS-US)大漲5.05%，報41.84美元",
       "url": "https://news.cnyes.com/news/id/6679785",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-03 23:58:07",
       "published_ts": "2026-12-03T23:58:07+08:00",
       "ai_points": [
@@ -13289,7 +13346,7 @@
       "article_id": "6679786",
       "title": "盤中速報 - Atlassian Corporation - Class A(TEAM-US)大跌5.2%，報137.24美元",
       "url": "https://news.cnyes.com/news/id/6679786",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 00:00:51",
       "published_ts": "2026-12-04T00:00:51+08:00",
       "ai_points": [
@@ -13325,7 +13382,7 @@
       "article_id": "6679809",
       "title": "盤中速報 - 泰瑞達(TER-US)大漲5.16%，報253.43美元",
       "url": "https://news.cnyes.com/news/id/6679809",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 00:06:22",
       "published_ts": "2026-12-04T00:06:22+08:00",
       "ai_points": [
@@ -13361,7 +13418,7 @@
       "article_id": "6679810",
       "title": "盤中速報 - 連貫(COHR-US)大漲5.01%，報273.71美元",
       "url": "https://news.cnyes.com/news/id/6679810",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 00:08:47",
       "published_ts": "2026-12-04T00:08:47+08:00",
       "ai_points": [
@@ -13397,7 +13454,7 @@
       "article_id": "6679811",
       "title": "盤中速報 - 超微半導體(AMD-US)大漲5.06%，報480.91美元",
       "url": "https://news.cnyes.com/news/id/6679811",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 00:09:06",
       "published_ts": "2026-12-04T00:09:06+08:00",
       "ai_points": [
@@ -13433,7 +13490,7 @@
       "article_id": "6679813",
       "title": "盤中速報 - 芯源系統(MPWR-US)大漲5.02%，報1440.44美元",
       "url": "https://news.cnyes.com/news/id/6679813",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 00:13:10",
       "published_ts": "2026-12-04T00:13:10+08:00",
       "ai_points": [
@@ -13469,7 +13526,7 @@
       "article_id": "6679814",
       "title": "盤中速報 - 科磊(KLAC-US)大漲5.02%，報154.34美元",
       "url": "https://news.cnyes.com/news/id/6679814",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 00:13:12",
       "published_ts": "2026-12-04T00:13:12+08:00",
       "ai_points": [
@@ -13505,7 +13562,7 @@
       "article_id": "6679818",
       "title": "盤中速報 - 安謀控股公司(ARM-US)大漲5.07%，報182.63美元",
       "url": "https://news.cnyes.com/news/id/6679818",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 00:15:54",
       "published_ts": "2026-12-04T00:15:54+08:00",
       "ai_points": [
@@ -13541,7 +13598,7 @@
       "article_id": "6679819",
       "title": "盤中速報 - Onto Innovation Inc.(ONTO-US)大漲5.05%，報204.55美元",
       "url": "https://news.cnyes.com/news/id/6679819",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 00:16:21",
       "published_ts": "2026-12-04T00:16:21+08:00",
       "ai_points": [
@@ -13577,7 +13634,7 @@
       "article_id": "6679820",
       "title": "盤中速報 - 安可(AMKR-US)大漲5.13%，報36.45美元",
       "url": "https://news.cnyes.com/news/id/6679820",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 00:18:00",
       "published_ts": "2026-12-04T00:18:00+08:00",
       "ai_points": [
@@ -13613,7 +13670,7 @@
       "article_id": "6679821",
       "title": "盤中速報 - 應用材料(AMAT-US)大漲5.19%，報348.41美元",
       "url": "https://news.cnyes.com/news/id/6679821",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 00:18:08",
       "published_ts": "2026-12-04T00:18:08+08:00",
       "ai_points": [
@@ -13649,7 +13706,7 @@
       "article_id": "6679822",
       "title": "盤中速報 - 艾司摩爾(ASML-US)大漲5.08%，報1378.07美元",
       "url": "https://news.cnyes.com/news/id/6679822",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 00:20:34",
       "published_ts": "2026-12-04T00:20:34+08:00",
       "ai_points": [
@@ -13685,7 +13742,7 @@
       "article_id": "6679823",
       "title": "盤中速報 - 英特爾(INTC-US)大漲5.03%，報63.54美元",
       "url": "https://news.cnyes.com/news/id/6679823",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 00:20:36",
       "published_ts": "2026-12-04T00:20:36+08:00",
       "ai_points": [
@@ -13721,7 +13778,7 @@
       "article_id": "6679835",
       "title": "盤中速報 - CDW Corp(CDW-US)大漲5.08%，報182.1美元",
       "url": "https://news.cnyes.com/news/id/6679835",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 00:41:28",
       "published_ts": "2026-12-04T00:41:28+08:00",
       "ai_points": [
@@ -13757,7 +13814,7 @@
       "article_id": "6679841",
       "title": "盤中速報 - 數據狗(DDOG-US)大漲5.05%，報197.49美元",
       "url": "https://news.cnyes.com/news/id/6679841",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 01:10:17",
       "published_ts": "2026-12-04T01:10:17+08:00",
       "ai_points": [
@@ -13793,7 +13850,7 @@
       "article_id": "6679844",
       "title": "盤中速報 - 埃森哲(ACN-US)大漲5%，報247.21美元",
       "url": "https://news.cnyes.com/news/id/6679844",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 01:28:57",
       "published_ts": "2026-12-04T01:28:57+08:00",
       "ai_points": [
@@ -13829,7 +13886,7 @@
       "article_id": "6679881",
       "title": "盤中速報 - 思佳訊半導體(SWKS-US)大漲5.04%，報81.2美元",
       "url": "https://news.cnyes.com/news/id/6679881",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 03:07:13",
       "published_ts": "2026-12-04T03:07:13+08:00",
       "ai_points": [
@@ -16208,6 +16265,252 @@
   ],
   "earnings": [
     {
+      "title": "【沛亨法說會重點內容備忘錄】未來展望趨勢 20261203 【沛亨法說會重點內容備忘錄】未來展望趨勢 20261203",
+      "symbol": "6291",
+      "name": "",
+      "event_date": "2026-12-03",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 營運亮點 ：沛亨 6291 2026Q3 單季營收與 EPS 雙雙創下近 2 年來新高 。",
+        "財務表現 2026Q3 財務數據 ： 合併營收： 737,044 仟元 （約 7.4 億元 ），QoQ +5% ，YoY +28% 。",
+        "展望與指引 財務與營運成長動能 ： 對於 2027 年營運展望抱持 審慎樂觀 態度。"
+      ],
+      "summary": "營運摘要 營運亮點 ：沛亨 6291 2026Q3 單季營收與 EPS 雙雙創下近 2 年來新高 。",
+      "sentiment": "利多",
+      "impact": "利多",
+      "signal": "",
+      "judgement": "",
+      "sectors": [],
+      "highlights": [
+        "7.4 億元",
+        "+28%",
+        "6291",
+        "+5%",
+        "EPS",
+        "營收",
+        "指引",
+        "新高",
+        "成長",
+        "樂觀"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-6291-2026-12-03"
+    },
+    {
+      "title": "【強新法說會重點內容備忘錄】未來展望趨勢 20261203 【強新法說會重點內容備忘錄】未來展望趨勢 20261203",
+      "symbol": "5013",
+      "name": "",
+      "event_date": "2026-12-03",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 營收與獲利表現 ：強新 ( 5013 ) 2026 前三季 合併營收達 65.56 億元 ，營業毛利 10.17 億元 …",
+        "財務表現 關鍵財務數據（2026 前三季） ： 營業收入： 65.56 億元 營業毛利： 10.17 億元 ，毛利率 16% （2025 全年為 13% ，2024 全年為 12% …",
+        "展望與指引 ： 伸線事業：台灣與中國蘇州廠等成熟市場預估 2026Q4 至 2027 年維持穩健。"
+      ],
+      "summary": "營運摘要 營收與獲利表現 ：強新 ( 5013 ) 2026 前三季 合併營收達 65.56 億元 ，營業毛利 10.17 億元 ，毛利率提升至 16% （高於 2025 全年的 13% 與 2024 全年的 12% ）。",
+      "sentiment": "利多",
+      "impact": "利多",
+      "signal": "",
+      "judgement": "",
+      "sectors": [],
+      "highlights": [
+        "65.56 億元",
+        "10.17 億元",
+        "5013",
+        "16%",
+        "13%",
+        "12%",
+        "營收",
+        "指引",
+        "獲利"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-5013-2026-12-03"
+    },
+    {
+      "title": "【大億金茂法說會重點內容備忘錄】未來展望趨勢 20261203 【大億金茂法說會重點內容備忘錄】未來展望趨勢 20261203",
+      "symbol": "8107",
+      "name": "",
+      "event_date": "2026-12-03",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 8107 創立至今已 28 年 （創立於 1998 年），實收資本額為新台幣 7.5 億元 ，深耕車用領域十餘年，現行主力產品直接切入全球主要品牌車廠之 Tier 1 供應鏈體系。",
+        "財務表現 2026 前三季財務指標 ： 營業收入：新台幣 517,803 仟元 （YoY -30.88%，2025 前三季為 749,137 仟元） 營業毛利：新台幣 87,238 仟元 …",
+        "展望與指引 短期挑戰持續 ：總體經濟放緩、泰國車貸限制及水患後續效應，對客戶拉貨動能仍存在短期壓力。"
+      ],
+      "summary": "營運摘要 8107 創立至今已 28 年 （創立於 1998 年），實收資本額為新台幣 7.5 億元 ，深耕車用領域十餘年，現行主力產品直接切入全球主要品牌車廠之 Tier 1 供應鏈體系。",
+      "sentiment": "利空",
+      "impact": "利空",
+      "signal": "",
+      "judgement": "",
+      "sectors": [
+        "匯率",
+        "電動車／車用"
+      ],
+      "highlights": [
+        "-30.88%",
+        "7.5 億元",
+        "8107",
+        "新台幣",
+        "指引",
+        "車用"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-8107-2026-12-03"
+    },
+    {
+      "title": "【雙喜法說會重點內容備忘錄】未來展望趨勢 20261203 【雙喜法說會重點內容備忘錄】未來展望趨勢 20261203",
+      "symbol": "5516",
+      "name": "",
+      "event_date": "2026-12-03",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 雙喜營造 ( 5516 ) 成立於民國 56 年（1967 年），深耕營造市場近 70 年，民國 79 年取得甲級營造廠資格，民國 88 年正式掛牌上櫃。",
+        "財務表現 關鍵財務數據概況 ： 2026 前三季 ：營建工程收入 23.04 億元 （2,303,999 仟元）。",
+        "展望與指引 營運目標 ：2026 年全年營收目標設定為 30 億至 31 億元 ，2026 前三季營收已達 23.04 億元 ，進展符合預期。"
+      ],
+      "summary": "營運摘要 雙喜營造 ( 5516 ) 成立於民國 56 年（1967 年），深耕營造市場近 70 年，民國 79 年取得甲級營造廠資格，民國 88 年正式掛牌上櫃。",
+      "sentiment": "混合",
+      "impact": "混合",
+      "signal": "",
+      "judgement": "",
+      "sectors": [
+        "營建／資產"
+      ],
+      "highlights": [
+        "23.04 億元",
+        "31 億元",
+        "30 億",
+        "5516",
+        "營收",
+        "指引",
+        "營建"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-5516-2026-12-03"
+    },
+    {
+      "title": "【萬在法說會重點內容備忘錄】未來展望趨勢 20261203 【萬在法說會重點內容備忘錄】未來展望趨勢 20261203",
+      "symbol": "4543",
+      "name": "",
+      "event_date": "2026-12-03",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 萬在( 4543 ) 成立於 1984 年，實收資本額為 6.28 億 元（627,609 仟元）。",
+        "財務表現 關鍵財務數據 ： 營業收入 ： 2023 年： 8.36 億 元（836,068 仟元） 2024 年： 7.92 億 元（792,043 仟元） 2025 年： 8.03 億 元（802,…",
+        "展望與指引 營運成長驅動力 ： 產品結構持續優化 ：受惠於北美轉單效應持續發酵，冷卻模組佔比穩健提升，搭配高毛利機電冷卻模組及 AI 伺服器散熱模組滲透率增加，產品毛利結構明顯改善。"
+      ],
+      "summary": "營運摘要 萬在( 4543 ) 成立於 1984 年，實收資本額為 6.28 億 元（627,609 仟元）。",
+      "sentiment": "混合",
+      "impact": "混合",
+      "signal": "",
+      "judgement": "",
+      "sectors": [
+        "AI／伺服器",
+        "散熱／電源"
+      ],
+      "highlights": [
+        "6.28 億",
+        "8.36 億",
+        "7.92 億",
+        "8.03 億",
+        "4543",
+        "伺服器",
+        "指引",
+        "成長",
+        "受惠",
+        "AI"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-4543-2026-12-03"
+    },
+    {
+      "title": "【歐格法說會重點內容備忘錄】未來展望趨勢 20261203 【歐格法說會重點內容備忘錄】未來展望趨勢 20261203",
+      "symbol": "3002",
+      "name": "",
+      "event_date": "2026-12-03",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 營運概況與營收表現 ：歐格 3002 經過數年轉型，業務重心已從傳統消費性電子逐步移轉至工業電子領域。",
+        "財務表現 關鍵財務數據 2026 前三季合併損益表現 ： 營業收入 ： 新台幣 676,511 仟元 （年增 26.6% ） 營業毛利 ： 新台幣 52,248 仟元 （毛利率 7.7% …",
+        "展望與指引 營收動能 ： 2026 全年營收 確定將創近五年新高。"
+      ],
+      "summary": "營運摘要 營運概況與營收表現 ：歐格 3002 經過數年轉型，業務重心已從傳統消費性電子逐步移轉至工業電子領域。",
+      "sentiment": "混合",
+      "impact": "混合",
+      "signal": "",
+      "judgement": "",
+      "sectors": [
+        "匯率"
+      ],
+      "highlights": [
+        "26.6%",
+        "7.7%",
+        "3002",
+        "新台幣",
+        "營收",
+        "指引",
+        "新高"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-3002-2026-12-03"
+    },
+    {
+      "title": "【潤泰新法說會重點內容備忘錄】未來展望趨勢 20261203 【潤泰新法說會重點內容備忘錄】未來展望趨勢 20261203",
+      "symbol": "9945",
+      "name": "",
+      "event_date": "2026-12-03",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 資本額與股本計畫 ：截至 2026 年 9 月 30 日，潤泰創新 9945 實收資本額為新台幣 284 億元 ，近期無股本變動或增資計畫。",
+        "財務表現 關鍵財務數據摘要 ： 2026 前三季合併營業收入： 324.13 億元 （2025 全年為 393.12 億元）。",
+        "展望與指引 獲利認列能見度 ： 2026Q4 預期認列松濤苑 1 戶成屋銷售及 CITYPARK 案之主要份額。"
+      ],
+      "summary": "營運摘要 資本額與股本計畫 ：截至 2026 年 9 月 30 日，潤泰創新 9945 實收資本額為新台幣 284 億元 ，近期無股本變動或增資計畫。",
+      "sentiment": "混合",
+      "impact": "混合",
+      "signal": "",
+      "judgement": "",
+      "sectors": [
+        "匯率"
+      ],
+      "highlights": [
+        "324.13 億元",
+        "393.12 億元",
+        "284 億元",
+        "9945",
+        "新台幣",
+        "增資",
+        "指引",
+        "獲利"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-9945-2026-12-03"
+    },
+    {
+      "title": "【揚智法說會重點內容備忘錄】未來展望趨勢 20261203 【揚智法說會重點內容備忘錄】未來展望趨勢 20261203",
+      "symbol": "3041",
+      "name": "",
+      "event_date": "2026-12-03",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 財務概況 ：揚智 3041 2026 年前三季 累計營收達新台幣 14.32 億元 ，年增 61%。",
+        "財務表現 關鍵財務數據（2026Q3 及 2026 前三季） ： 2026 前三季累計表現 ： 營業收入： 14.32 億元 （YoY +61% ）。",
+        "展望與指引 短期財務指引（2026Q4） ： 2026Q4 營收與毛利率水準預計將維持與 2026Q3 相近表現。"
+      ],
+      "summary": "營運摘要 財務概況 ：揚智 3041 2026 年前三季 累計營收達新台幣 14.32 億元 ，年增 61%",
+      "sentiment": "混合",
+      "impact": "混合",
+      "signal": "",
+      "judgement": "",
+      "sectors": [
+        "匯率"
+      ],
+      "highlights": [
+        "14.32 億元",
+        "+61%",
+        "3041",
+        "61%",
+        "新台幣",
+        "營收",
+        "指引"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-3041-2026-12-03"
+    },
+    {
       "title": "【和運租車法說會重點內容備忘錄】未來展望趨勢 20261201 【和運租車法說會重點內容備忘錄】未來展望趨勢 20261201",
       "symbol": "7855",
       "name": "",
@@ -16237,6 +16540,70 @@
         "成長"
       ],
       "source_url": "https://blog.fugle.tw/post/earnings-call-7855-2026-12-01"
+    },
+    {
+      "title": "【美吉吉-KY 法說會重點內容備忘錄】未來展望趨勢 20261203 【美吉吉-KY 法說會重點內容備忘錄】未來展望趨勢 20261203",
+      "symbol": "8466",
+      "name": "",
+      "event_date": "2026-12-03",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 營運現況與損益 ：美吉吉- 8466 於 2026Q3 營收為 6.56 億元 ，營業毛利率由 2025 年的 15.0% 下滑至 5.0% …",
+        "財務表現 關鍵財務數據 ： 2025 年 ：營業收入 31.63 億元 ，稅後淨損 6,232.5 萬元。",
+        "展望與指引 獲利與每股淨值改善預期 ：處分台南廠案預計於 2027 年 完成認列，可望為公司帶入約 14.07 億元 的稅後獲利，並使每股淨值推升至 54.24 元 。"
+      ],
+      "summary": "營運摘要 營運現況與損益 ：美吉吉- 8466 於 2026Q3 營收為 6.56 億元 ，營業毛利率由 2025 年的 15.0% 下滑至 5.0% ，稅後淨利率為 -14.0% （稅後淨損 9,149.3 萬元 ）。",
+      "sentiment": "混合",
+      "impact": "混合",
+      "signal": "",
+      "judgement": "",
+      "sectors": [],
+      "highlights": [
+        "6,232.5 萬元",
+        "31.63 億元",
+        "14.07 億元",
+        "6.56 億元",
+        "54.24 元",
+        "15.0%",
+        "5.0%",
+        "8466",
+        "營收",
+        "指引"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-8466-2026-12-03"
+    },
+    {
+      "title": "【康聯訊法說會重點內容備忘錄】未來展望趨勢 20261203 【康聯訊法說會重點內容備忘錄】未來展望趨勢 20261203",
+      "symbol": "3672",
+      "name": "",
+      "event_date": "2026-12-03",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 營收與獲利概況 ：康聯訊( 3672 ) 2026 前三季 合併營收為 1 億 5,564 萬元 ，較去年同期的 1 億 7,571 萬元 減少 2,007 萬元 （年減 11.4% ）。",
+        "財務表現 關鍵財務數據（2026 前三季累計） ： 營業收入 ： 1 億 5,564 萬元 （YoY -11.4% ） 營業毛利 ： 5,588 萬元 （YoY -11.1% ） 毛利率 ： 35.9…",
+        "展望與指引 財務與營運指引 ：公司目前營運仍處於虧損，後續首要目標為持續擴大營業規模、加速高毛利產品出貨與提升資產營運效率，強化獲利體質。"
+      ],
+      "summary": "營運摘要 營收與獲利概況 ：康聯訊( 3672 ) 2026 前三季 合併營收為 1 億 5,564 萬元 ，較去年同期的 1 億 7,571 萬元 減少 2,007 萬元 （年減 11.4% ）。",
+      "sentiment": "混合",
+      "impact": "混合",
+      "signal": "",
+      "judgement": "",
+      "sectors": [
+        "網通／光通訊"
+      ],
+      "highlights": [
+        "5,564 萬元",
+        "7,571 萬元",
+        "2,007 萬元",
+        "5,588 萬元",
+        "-11.4%",
+        "-11.1%",
+        "11.4%",
+        "3672",
+        "1 億",
+        "營收"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-3672-2026-12-03"
     },
     {
       "title": "【精測法說會重點內容備忘錄】未來展望趨勢 20261130 【精測法說會重點內容備忘錄】未來展望趨勢 20261130",
@@ -16363,6 +16730,39 @@
         "樂觀"
       ],
       "source_url": "https://blog.fugle.tw/post/earnings-call-6425-2026-11-30"
+    },
+    {
+      "title": "【佳凌法說會重點內容備忘錄】未來展望趨勢 20261203 【佳凌法說會重點內容備忘錄】未來展望趨勢 20261203",
+      "symbol": "4976",
+      "name": "",
+      "event_date": "2026-12-03",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 4976 2026 前三季累計營業收入淨額為 8.19 億元 （818,942 仟元），相較 2025 年同期的 7.86 億元成長 4.08%。",
+        "財務表現 2026 前三季累計財務關鍵指標 ： 營業收入淨額 ： 8.19 億元 （818,942 仟元），YoY +4.08% 。",
+        "Q&A 重點 Q1：公司過去車用產品營收佔比約 30% 至 40%，目前的佔比變化為何？"
+      ],
+      "summary": "營運摘要 4976 2026 前三季累計營業收入淨額為 8.19 億元 （818,942 仟元），相較 2025 年同期的 7.86 億元成長 4.08%",
+      "sentiment": "混合",
+      "impact": "混合",
+      "signal": "",
+      "judgement": "",
+      "sectors": [
+        "電動車／車用"
+      ],
+      "highlights": [
+        "8.19 億元",
+        "7.86 億元",
+        "+4.08%",
+        "4.08%",
+        "4976",
+        "30%",
+        "40%",
+        "營收",
+        "成長",
+        "車用"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-4976-2026-12-03"
     },
     {
       "title": "【弘塑法說會重點內容備忘錄】未來展望趨勢 20261130 【弘塑法說會重點內容備忘錄】未來展望趨勢 20261130",
