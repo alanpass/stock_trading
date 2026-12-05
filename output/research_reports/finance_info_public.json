@@ -2,9 +2,9 @@
   "schema_version": 1,
   "report_type": "finance_info_public",
   "report_date": "2026-12-05",
-  "updated_at": "2026-12-05T08:08:43+08:00",
-  "finished_at": "2026-12-05T08:09:18+08:00",
-  "published_at": "2026-12-05T08:09:18+08:00",
+  "updated_at": "2026-12-05T08:10:07+08:00",
+  "finished_at": "2026-12-05T08:10:36+08:00",
+  "published_at": "2026-12-05T08:10:36+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -15,15 +15,15 @@
     "23:00"
   ],
   "stale": false,
-  "news_count": 347,
+  "news_count": 348,
   "earnings_count": 33,
   "news_digest": {
-    "generated_at": "2026-12-05T08:08:43+08:00",
-    "headline": "最近 2 天共整理 347 則財經新聞：利多 116、利空 133、中性 58、混合 40；討論度最高的產業：半導體、AI／伺服器、國際股市。",
+    "generated_at": "2026-12-05T08:10:07+08:00",
+    "headline": "最近 2 天共整理 348 則財經新聞：利多 116、利空 134、中性 58、混合 40；討論度最高的產業：半導體、AI／伺服器、國際股市。",
     "stats": {
-      "total": 347,
+      "total": 348,
       "利多": 116,
-      "利空": 133,
+      "利空": 134,
       "中性": 58,
       "混合": 40
     },
@@ -214,16 +214,16 @@
     "sector_heat": [
       {
         "sector": "半導體",
-        "count": 151,
+        "count": 152,
         "利多": 52,
-        "利空": 59,
+        "利空": 60,
         "tone": "偏空"
       },
       {
         "sector": "AI／伺服器",
-        "count": 147,
+        "count": 148,
         "利多": 52,
-        "利空": 41,
+        "利空": 42,
         "tone": "偏多"
       },
       {
@@ -256,9 +256,9 @@
       },
       {
         "sector": "總體經濟",
-        "count": 38,
+        "count": 39,
         "利多": 7,
-        "利空": 22,
+        "利空": 23,
         "tone": "偏空"
       },
       {
@@ -291,7 +291,7 @@
     }
   },
   "earnings_digest": {
-    "generated_at": "2026-12-05T08:08:43+08:00",
+    "generated_at": "2026-12-05T08:10:07+08:00",
     "days": 5,
     "total": 33,
     "利多": 13,
@@ -544,24 +544,24 @@
   },
   "crawl": {
     "ok": true,
-    "article_count": 349,
+    "article_count": 350,
     "per_category_count": {
       "headline": 176,
       "tw_stock": 112,
-      "wd_stock": 221,
+      "wd_stock": 222,
       "forex": 7,
       "future": 20
     },
     "source_method": "api",
-    "reused_from_previous_run": 65,
+    "reused_from_previous_run": 83,
     "window_start": "2026-12-04T00:00:00+08:00",
-    "window_end": "2026-12-05T08:09:17.222276+08:00"
+    "window_end": "2026-12-05T08:10:35.474514+08:00"
   },
   "agent_stats": {
-    "input": 349,
-    "after_dedupe": 347,
+    "input": 350,
+    "after_dedupe": 348,
     "ai_cached": 20,
-    "seconds": 0.7,
+    "seconds": 0.6,
     "earnings": {
       "total": 33,
       "ai_cached": 0,
@@ -1568,6 +1568,43 @@
       "source": "鉅亨網"
     },
     {
+      "article_id": "6680011",
+      "title": "美股重點新聞摘要2026年12月05日",
+      "url": "https://news.cnyes.com/news/id/6680011",
+      "category": "美股雷達",
+      "published": "2026-12-05 08:10:06",
+      "published_ts": "2026-12-05T08:10:06+08:00",
+      "ai_points": [
+        "美11月非農就業減6,000人，華爾街質疑Fed下周升息必要性 輝達延遲提交10-Q，揭內控重大缺失並重查台灣受管制出貨 台積電亞利桑那再加碼1,000億美元…",
+        "華爾街重算劇本 連下周升息都遭質疑 美國11月非農就業人數意外減少6,000人，讓華爾街重新評估聯準會(Fed)的升息步調。",
+        "魏哲家：亞利桑那總投資擴至2650億美元 台積電 (TSM-US) 週五 (4 日) 在美國亞利桑那州鳳凰城園區舉行第五座晶圓廠動土典禮，宣布追加的 1,000 億美元投資…"
+      ],
+      "summary": "美11月非農就業減6,000人，華爾街質疑Fed下周升息必要性 輝達延遲提交10-Q，揭內控重大缺失並重查台灣受管制出貨 台積電亞利桑那再加碼1,000億美元…；華爾街重算劇本 連下周升息都遭質疑 美國11月非農就業人數意外減少6,000人，讓華爾街重新評估聯準會(Fed)的升息步調。；魏哲家：亞利桑那總投資擴至2650億美元 台積電 (TSM-US) 週五 (4 日) 在美國亞利桑那州鳳凰城園區舉行第五座晶圓廠動土典禮，宣布追加的 1,000 億美元投資…",
+      "sentiment": "利空",
+      "sectors": [
+        "總體經濟",
+        "半導體",
+        "AI／伺服器"
+      ],
+      "stocks": [],
+      "highlights": [
+        "1,000 億美元",
+        "1,000億美元",
+        "2650億美元",
+        "Fed",
+        "聯準會",
+        "台積電",
+        "升息",
+        "輝達",
+        "加碼",
+        "非農"
+      ],
+      "why": "",
+      "importance": 8.5,
+      "ai_source": "rule",
+      "source": "鉅亨網"
+    },
+    {
       "article_id": "6680366",
       "title": "基士德前三季獲利倍增EPS0.25元 深化AI智慧水務及東南亞布局",
       "url": "https://news.cnyes.com/news/id/6680366",
@@ -1898,7 +1935,7 @@
       "article_id": "6681001",
       "title": "鉅亨速報 - Factset 最新調查：Veeva系統VEEV-US的目標價調降至317.5元，幅度約3.05%",
       "url": "https://news.cnyes.com/news/id/6681001",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-05 02:15:27",
       "published_ts": "2026-12-05T02:15:27+08:00",
       "ai_points": [
@@ -1934,7 +1971,7 @@
       "article_id": "6681003",
       "title": "鉅亨速報 - Factset 最新調查：沃達丰電信公司VOD-US的目標價調升至16元，幅度約5.59%",
       "url": "https://news.cnyes.com/news/id/6681003",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-05 02:15:31",
       "published_ts": "2026-12-05T02:15:31+08:00",
       "ai_points": [
@@ -2575,7 +2612,7 @@
       "article_id": "6681002",
       "title": "鉅亨速報 - Factset 最新調查：百健BIIB-US的目標價調升至285元，幅度約3.64%",
       "url": "https://news.cnyes.com/news/id/6681002",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-05 02:15:29",
       "published_ts": "2026-12-05T02:15:29+08:00",
       "ai_points": [
@@ -2610,7 +2647,7 @@
       "article_id": "6681006",
       "title": "鉅亨速報 - Factset 最新調查：凱德維亞軟體GWRE-US的目標價調降至205元，幅度約4.65%",
       "url": "https://news.cnyes.com/news/id/6681006",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-05 02:15:34",
       "published_ts": "2026-12-05T02:15:34+08:00",
       "ai_points": [
@@ -3361,7 +3398,7 @@
       "article_id": "6681004",
       "title": "鉅亨速報 - Factset 最新調查：捷普JBL-US的目標價調降至415元，幅度約3.49%",
       "url": "https://news.cnyes.com/news/id/6681004",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-05 02:15:33",
       "published_ts": "2026-12-05T02:15:33+08:00",
       "ai_points": [
@@ -3762,42 +3799,6 @@
         "1 兆",
         "輝達",
         "川普"
-      ],
-      "why": "",
-      "importance": 6.9,
-      "ai_source": "rule",
-      "source": "鉅亨網"
-    },
-    {
-      "article_id": "6679948",
-      "title": "AI揭加密漏洞引爆資安股狂飆！Anthropic六日大漲逾47%創掛牌新高",
-      "url": "https://news.cnyes.com/news/id/6679948",
-      "category": "美股雷達",
-      "published": "2026-12-04 08:10:03",
-      "published_ts": "2026-12-04T08:10:03+08:00",
-      "ai_points": [
-        "Anthropic與科技巨頭聯合支持NSA新指引，呼籲企業採用更強大加密標準 受資安疑慮升溫帶動，Anthropic周四大漲8.3%至121.04美元…",
-        "受此消息帶動，資安類股周四大幅上漲，Palo Alto Networks(PANW-US)與Cloudflare(NET-US)股價分別上漲14.17%及13.23%…",
-        "Anthropic於11月19日以每股83美元掛牌上市，當天股價一度升至115.10美元，但直到周四才再次突破這個水準。"
-      ],
-      "summary": "Anthropic與科技巨頭聯合支持NSA新指引，呼籲企業採用更強大加密標準 受資安疑慮升溫帶動，Anthropic周四大漲8.3%至121.04美元…；受此消息帶動，資安類股周四大幅上漲，Palo Alto Networks(PANW-US)與Cloudflare(NET-US)股價分別上漲14.17%及13.23%…；Anthropic於11月19日以每股83美元掛牌上市，當天股價一度升至115.10美元，但直到周四才再次突破這個水準。",
-      "sentiment": "利多",
-      "sectors": [
-        "AI／伺服器",
-        "國際股市"
-      ],
-      "stocks": [],
-      "highlights": [
-        "121.04美元",
-        "115.10美元",
-        "14.17%",
-        "13.23%",
-        "8.3%",
-        "83美元",
-        "指引",
-        "大漲",
-        "上漲",
-        "突破"
       ],
       "why": "",
       "importance": 6.9,
@@ -5477,6 +5478,42 @@
       "source": "鉅亨網"
     },
     {
+      "article_id": "6679948",
+      "title": "AI揭加密漏洞引爆資安股狂飆！Anthropic六日大漲逾47%創掛牌新高",
+      "url": "https://news.cnyes.com/news/id/6679948",
+      "category": "美股雷達",
+      "published": "2026-12-04 08:10:03",
+      "published_ts": "2026-12-04T08:10:03+08:00",
+      "ai_points": [
+        "Anthropic與科技巨頭聯合支持NSA新指引，呼籲企業採用更強大加密標準 受資安疑慮升溫帶動，Anthropic周四大漲8.3%至121.04美元…",
+        "受此消息帶動，資安類股周四大幅上漲，Palo Alto Networks(PANW-US)與Cloudflare(NET-US)股價分別上漲14.17%及13.23%…",
+        "Anthropic於11月19日以每股83美元掛牌上市，當天股價一度升至115.10美元，但直到周四才再次突破這個水準。"
+      ],
+      "summary": "Anthropic與科技巨頭聯合支持NSA新指引，呼籲企業採用更強大加密標準 受資安疑慮升溫帶動，Anthropic周四大漲8.3%至121.04美元…；受此消息帶動，資安類股周四大幅上漲，Palo Alto Networks(PANW-US)與Cloudflare(NET-US)股價分別上漲14.17%及13.23%…；Anthropic於11月19日以每股83美元掛牌上市，當天股價一度升至115.10美元，但直到周四才再次突破這個水準。",
+      "sentiment": "利多",
+      "sectors": [
+        "AI／伺服器",
+        "國際股市"
+      ],
+      "stocks": [],
+      "highlights": [
+        "121.04美元",
+        "115.10美元",
+        "14.17%",
+        "13.23%",
+        "8.3%",
+        "83美元",
+        "指引",
+        "大漲",
+        "上漲",
+        "突破"
+      ],
+      "why": "",
+      "importance": 5.9,
+      "ai_source": "rule",
+      "source": "鉅亨網"
+    },
+    {
       "article_id": "6680576",
       "title": "台翰明年營收估雙位數成長 低軌衛星等新業務放量",
       "url": "https://news.cnyes.com/news/id/6680576",
@@ -6700,7 +6737,7 @@
       "article_id": "6680932",
       "title": "盤中速報 - 台積電ADR(TSM-US)大跌5.02%，報357.18美元",
       "url": "https://news.cnyes.com/news/id/6680932",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 23:44:18",
       "published_ts": "2026-12-04T23:44:18+08:00",
       "ai_points": [
@@ -7355,7 +7392,7 @@
       "article_id": "6681240",
       "title": "盤中速報 - 福特汽車(F-US)大漲5.04%，報11.89美元",
       "url": "https://news.cnyes.com/news/id/6681240",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-05 04:48:21",
       "published_ts": "2026-12-05T04:48:21+08:00",
       "ai_points": [
@@ -10563,7 +10600,7 @@
       "article_id": "6680913",
       "title": "盤中速報 - ANSYS公司(ANSS-US)大漲5.55%，報11.03美元",
       "url": "https://news.cnyes.com/news/id/6680913",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 23:01:58",
       "published_ts": "2026-12-04T23:01:58+08:00",
       "ai_points": [
@@ -10599,7 +10636,7 @@
       "article_id": "6680916",
       "title": "盤中速報 - 伊魯米納(ILMN-US)大跌5.27%，報206.21美元",
       "url": "https://news.cnyes.com/news/id/6680916",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 23:07:43",
       "published_ts": "2026-12-04T23:07:43+08:00",
       "ai_points": [
@@ -10635,7 +10672,7 @@
       "article_id": "6680919",
       "title": "盤中速報 - Verisk Analytics Inc(VRSK-US)大漲5.01%，報206.62美元",
       "url": "https://news.cnyes.com/news/id/6680919",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 23:19:22",
       "published_ts": "2026-12-04T23:19:22+08:00",
       "ai_points": [
@@ -10671,7 +10708,7 @@
       "article_id": "6680920",
       "title": "盤中速報 - 數據狗(DDOG-US)大跌5.19%，報180.64美元",
       "url": "https://news.cnyes.com/news/id/6680920",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 23:19:36",
       "published_ts": "2026-12-04T23:19:36+08:00",
       "ai_points": [
@@ -10707,7 +10744,7 @@
       "article_id": "6680923",
       "title": "盤中速報 - 超捷國際(MCHP-US)大跌5.05%，報63.46美元",
       "url": "https://news.cnyes.com/news/id/6680923",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 23:24:47",
       "published_ts": "2026-12-04T23:24:47+08:00",
       "ai_points": [
@@ -10743,7 +10780,7 @@
       "article_id": "6680929",
       "title": "盤中速報 - 埃森哲(ACN-US)大漲5.01%，報262.21美元",
       "url": "https://news.cnyes.com/news/id/6680929",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 23:37:42",
       "published_ts": "2026-12-04T23:37:42+08:00",
       "ai_points": [
@@ -10779,7 +10816,7 @@
       "article_id": "6680930",
       "title": "盤中速報 - 星座能源(CEG-US)大跌5.01%，報250.3美元",
       "url": "https://news.cnyes.com/news/id/6680930",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 23:39:17",
       "published_ts": "2026-12-04T23:39:17+08:00",
       "ai_points": [
@@ -10815,7 +10852,7 @@
       "article_id": "6680935",
       "title": "盤中速報 - 科斯塔集團(CSGP-US)大漲5.04%，報34.2美元",
       "url": "https://news.cnyes.com/news/id/6680935",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 23:45:51",
       "published_ts": "2026-12-04T23:45:51+08:00",
       "ai_points": [
@@ -10851,7 +10888,7 @@
       "article_id": "6680936",
       "title": "盤中速報 - 直覺(INTU-US)大漲5.16%，報286.58美元",
       "url": "https://news.cnyes.com/news/id/6680936",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 23:48:04",
       "published_ts": "2026-12-04T23:48:04+08:00",
       "ai_points": [
@@ -10887,7 +10924,7 @@
       "article_id": "6680937",
       "title": "盤中速報 - Applovin Corp - Class A(APP-US)大跌5.04%，報380.63美元",
       "url": "https://news.cnyes.com/news/id/6680937",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-04 23:50:21",
       "published_ts": "2026-12-04T23:50:21+08:00",
       "ai_points": [
@@ -10923,7 +10960,7 @@
       "article_id": "6680966",
       "title": "盤中速報 - 恩智浦半導體(NXPI-US)大跌5%，報272.47美元",
       "url": "https://news.cnyes.com/news/id/6680966",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-05 00:15:38",
       "published_ts": "2026-12-05T00:15:38+08:00",
       "ai_points": [
