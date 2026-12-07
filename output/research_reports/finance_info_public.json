@@ -2,9 +2,9 @@
   "schema_version": 1,
   "report_type": "finance_info_public",
   "report_date": "2026-12-07",
-  "updated_at": "2026-12-07T18:57:37+08:00",
-  "finished_at": "2026-12-07T18:57:57+08:00",
-  "published_at": "2026-12-07T18:57:57+08:00",
+  "updated_at": "2026-12-07T19:01:31+08:00",
+  "finished_at": "2026-12-07T19:01:48+08:00",
+  "published_at": "2026-12-07T19:01:48+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -15,16 +15,16 @@
     "23:00"
   ],
   "stale": false,
-  "news_count": 250,
+  "news_count": 252,
   "earnings_count": 22,
   "news_digest": {
-    "generated_at": "2026-12-07T18:57:37+08:00",
-    "headline": "最近 2 天共整理 250 則財經新聞：利多 62、利空 128、中性 41、混合 19；討論度最高的產業：AI／伺服器、匯率、半導體。",
+    "generated_at": "2026-12-07T19:01:31+08:00",
+    "headline": "最近 2 天共整理 252 則財經新聞：利多 63、利空 128、中性 42、混合 19；討論度最高的產業：AI／伺服器、匯率、半導體。",
     "stats": {
-      "total": 250,
-      "利多": 62,
+      "total": 252,
+      "利多": 63,
       "利空": 128,
-      "中性": 41,
+      "中性": 42,
       "混合": 19
     },
     "key_points": [
@@ -226,7 +226,7 @@
     "sector_heat": [
       {
         "sector": "AI／伺服器",
-        "count": 110,
+        "count": 111,
         "利多": 44,
         "利空": 30,
         "tone": "偏多"
@@ -303,7 +303,7 @@
     }
   },
   "earnings_digest": {
-    "generated_at": "2026-12-07T18:57:37+08:00",
+    "generated_at": "2026-12-07T19:01:31+08:00",
     "days": 5,
     "total": 22,
     "利多": 11,
@@ -572,22 +572,22 @@
   },
   "crawl": {
     "ok": true,
-    "article_count": 250,
+    "article_count": 252,
     "per_category_count": {
       "headline": 125,
-      "tw_stock": 165,
-      "wd_stock": 71,
+      "tw_stock": 166,
+      "wd_stock": 72,
       "forex": 4,
       "future": 2
     },
     "source_method": "api",
-    "reused_from_previous_run": 1,
+    "reused_from_previous_run": 11,
     "window_start": "2026-12-06T00:00:00+08:00",
-    "window_end": "2026-12-07T18:57:57.202452+08:00"
+    "window_end": "2026-12-07T19:01:47.715196+08:00"
   },
   "agent_stats": {
-    "input": 250,
-    "after_dedupe": 250,
+    "input": 252,
+    "after_dedupe": 252,
     "ai_cached": 18,
     "seconds": 0.3,
     "earnings": {
@@ -1196,7 +1196,7 @@
       "article_id": "6682845",
       "title": "望隼受惠日本客戶訂單增加 11月營收4.41億元創歷史單月高",
       "url": "https://news.cnyes.com/news/id/6682845",
-      "category": "tw_stock",
+      "category": "台股新聞",
       "published": "2026-12-07 16:05:09",
       "published_ts": "2026-12-07T16:05:09+08:00",
       "ai_points": [
@@ -1228,7 +1228,7 @@
       "article_id": "6682954",
       "title": "智邦11月營收465億元創新高 連續三月打破歷史紀錄",
       "url": "https://news.cnyes.com/news/id/6682954",
-      "category": "tw_stock",
+      "category": "台股新聞",
       "published": "2026-12-07 17:41:26",
       "published_ts": "2026-12-07T17:41:26+08:00",
       "ai_points": [
@@ -2193,6 +2193,42 @@
       "source": "鉅亨網"
     },
     {
+      "article_id": "6683266",
+      "title": "蘋果供應鏈光學廠玉晶光及大立光11月營收都較上月下滑",
+      "url": "https://news.cnyes.com/news/id/6683266",
+      "category": "台股新聞",
+      "published": "2026-12-07 18:58:24",
+      "published_ts": "2026-12-07T18:58:24+08:00",
+      "ai_points": [
+        "玉晶光11月營收21.15億元，月減0.54%、年減6.78%，主因VR模組減少及客戶部分機種延後上市。",
+        "同爲蘋果供應鏈的大立光(3008-TW)5日也公布最新營收數據，大立光2026年11月營收爲49.79億元，月減14.83%，年減6.28%…",
+        "大立光今年10月營收58.46億元，爲今年來新高，而11月營收走勢則自高點下滑14.83%，與2025年同期的月減15.68%相近，爲正常的季節性營收走勢。"
+      ],
+      "summary": "玉晶光11月營收21.15億元，月減0.54%、年減6.78%，主因VR模組減少及客戶部分機種延後上市。；同爲蘋果供應鏈的大立光(3008-TW)5日也公布最新營收數據，大立光2026年11月營收爲49.79億元，月減14.83%，年減6.28%…；大立光今年10月營收58.46億元，爲今年來新高，而11月營收走勢則自高點下滑14.83%，與2025年同期的月減15.68%相近，爲正常的季節性營收走勢。",
+      "sentiment": "利多",
+      "sectors": [],
+      "stocks": [
+        "3406",
+        "3008"
+      ],
+      "highlights": [
+        "21.15億元",
+        "49.79億元",
+        "58.46億元",
+        "14.83%",
+        "15.68%",
+        "0.54%",
+        "6.78%",
+        "6.28%",
+        "3008",
+        "營收"
+      ],
+      "why": "",
+      "importance": 7.8,
+      "ai_source": "rule",
+      "source": "鉅亨網"
+    },
+    {
       "article_id": "6681958",
       "title": "恒生科技指數大擴容！新增20檔成分股、總數增至50檔 AI半導體成投資焦點",
       "url": "https://news.cnyes.com/news/id/6681958",
@@ -2748,7 +2784,7 @@
       "article_id": "6682485",
       "title": "台股急殺逾2,000點失守4萬台積電走弱、力旺逆勢飆漲停",
       "url": "https://news.cnyes.com/news/id/6682485",
-      "category": "tw_stock",
+      "category": "台股新聞",
       "published": "2026-12-07 10:01:17",
       "published_ts": "2026-12-07T10:01:17+08:00",
       "ai_points": [
@@ -3298,7 +3334,7 @@
       "article_id": "6682510",
       "title": "鉅亨速報 - Factset 最新調查：信邦(3023-TW)目標價調降至362.5元，幅度約3.33%",
       "url": "https://news.cnyes.com/news/id/6682510",
-      "category": "anue_live",
+      "category": "台股",
       "published": "2026-12-07 10:10:31",
       "published_ts": "2026-12-07T10:10:31+08:00",
       "ai_points": [
@@ -7349,6 +7385,38 @@
       "source": "鉅亨網"
     },
     {
+      "article_id": "6682943",
+      "title": "DeepSeek橫掃OpenRouter雙榜首 中國模型Token用量仍壓美國6倍",
+      "url": "https://news.cnyes.com/news/id/6682943",
+      "category": "美股雷達",
+      "published": "2026-12-07 19:00:10",
+      "published_ts": "2026-12-07T19:00:10+08:00",
+      "ai_points": [
+        "最新數據顯示DeepSeek拿下週日(6日)為止一週的Token總量與文本請求次數雙冠 中國模型前十佔七席、合計135.43兆Token，連32週領先美國 請求次數81.6億次中…",
+        "Claude Opus 5.5週增40%至9.21兆Token衝上第五 根據大模型API聚合平台OpenRouter今(7)日公布11月30日至12月6日當週數據…",
+        "但換到「文本請求次數」維度，勝負翻轉：全週請求量81.6億次(較一年前增逾6倍)，DeepSeek以30.6%​仍居首，但OpenAI(21.4%)…"
+      ],
+      "summary": "最新數據顯示DeepSeek拿下週日(6日)為止一週的Token總量與文本請求次數雙冠 中國模型前十佔七席、合計135.43兆Token，連32週領先美國 請求次數81.6億次中…；Claude Opus 5.5週增40%至9.21兆Token衝上第五 根據大模型API聚合平台OpenRouter今(7)日公布11月30日至12月6日當週數據…；但換到「文本請求次數」維度，勝負翻轉：全週請求量81.6億次(較一年前增逾6倍)，DeepSeek以30.6%​仍居首，但OpenAI(21.4%)…",
+      "sentiment": "中性",
+      "sectors": [
+        "AI／伺服器"
+      ],
+      "stocks": [],
+      "highlights": [
+        "135.43兆",
+        "81.6億",
+        "9.21兆",
+        "30.6%",
+        "21.4%",
+        "40%",
+        "6倍"
+      ],
+      "why": "",
+      "importance": 5.0,
+      "ai_source": "rule",
+      "source": "鉅亨網"
+    },
+    {
       "article_id": "6682110",
       "title": "LS Electric美國資料中心合約上修11%交貨期限延至2027年4月底",
       "url": "https://news.cnyes.com/news/id/6682110",
@@ -7821,7 +7889,7 @@
       "article_id": "6682289",
       "title": "盤中速報 - 櫃買市場加權指數下跌-10.01點至307.89點，跌幅3.15%",
       "url": "https://news.cnyes.com/news/id/6682289",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-07 09:02:38",
       "published_ts": "2026-12-07T09:02:38+08:00",
       "ai_points": [
@@ -8140,7 +8208,7 @@
       "article_id": "6682283",
       "title": "盤中速報 - 櫃買市場加權指數下跌-7.35點至310.55點，跌幅2.31%",
       "url": "https://news.cnyes.com/news/id/6682283",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-07 09:00:54",
       "published_ts": "2026-12-07T09:00:54+08:00",
       "ai_points": [
@@ -8181,7 +8249,7 @@
       "article_id": "6682284",
       "title": "盤中速報 - 集中市場加權指數下跌-886.98點至40076.48點，跌幅2.17%",
       "url": "https://news.cnyes.com/news/id/6682284",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-07 09:00:57",
       "published_ts": "2026-12-07T09:00:57+08:00",
       "ai_points": [
@@ -8222,7 +8290,7 @@
       "article_id": "6682291",
       "title": "盤中速報 - 集中市場加權指數下跌-1244.13點至39719.33點，跌幅3.04%",
       "url": "https://news.cnyes.com/news/id/6682291",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-07 09:02:59",
       "published_ts": "2026-12-07T09:02:59+08:00",
       "ai_points": [
@@ -8264,7 +8332,7 @@
       "article_id": "6682299",
       "title": "盤中速報 - 櫃買市場加權指數下跌-13.93點至303.97點，跌幅4.38%",
       "url": "https://news.cnyes.com/news/id/6682299",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-07 09:05:35",
       "published_ts": "2026-12-07T09:05:35+08:00",
       "ai_points": [
@@ -8307,7 +8375,7 @@
       "article_id": "6682347",
       "title": "盤中速報 - 集中市場加權指數下跌-1647.61點至39315.85點，跌幅4.02%",
       "url": "https://news.cnyes.com/news/id/6682347",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-07 09:07:21",
       "published_ts": "2026-12-07T09:07:21+08:00",
       "ai_points": [
