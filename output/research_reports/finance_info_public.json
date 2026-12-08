@@ -2,9 +2,9 @@
   "schema_version": 1,
   "report_type": "finance_info_public",
   "report_date": "2026-12-08",
-  "updated_at": "2026-12-08T18:37:44+08:00",
-  "finished_at": "2026-12-08T18:38:03+08:00",
-  "published_at": "2026-12-08T18:38:03+08:00",
+  "updated_at": "2026-12-08T18:41:52+08:00",
+  "finished_at": "2026-12-08T18:42:36+08:00",
+  "published_at": "2026-12-08T18:42:38+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -18,13 +18,13 @@
   "news_count": 93,
   "earnings_count": 11,
   "news_digest": {
-    "generated_at": "2026-12-08T18:37:44+08:00",
-    "headline": "最近 2 天共整理 93 則財經新聞：利多 34、利空 4、中性 55、混合 0；討論度最高的產業：AI／伺服器、半導體、總體經濟。",
+    "generated_at": "2026-12-08T18:41:52+08:00",
+    "headline": "最近 2 天共整理 93 則財經新聞：利多 33、利空 3、中性 57、混合 0；討論度最高的產業：AI／伺服器、半導體、總體經濟。",
     "stats": {
       "total": 93,
-      "利多": 34,
-      "利空": 4,
-      "中性": 55,
+      "利多": 33,
+      "利空": 3,
+      "中性": 57,
       "混合": 0
     },
     "key_points": [
@@ -194,28 +194,19 @@
           "AI／伺服器"
         ],
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQlpfUEotZlhQUjZaQ3pGM2RRNXM0VlFDRGo0NVBvd3dBZkZfNlBKbDhSdV8wYlM1YTFKRVBweUpnajVKaXQwQXZYTU80OG15RjVHZnpVbzdUWUFPcmJzRnJJeWxkbkNlV0RnY3FpbHBCSDJzQl9ZTlk5aUF5cmw5TVRxWXdJejkwZ2lETFFhQTg?oc=5"
-      },
-      {
-        "theme": "輝達AI伺服器暫停出貨引殺機奇鋐、台達電一度跌停- 上市櫃 - 旺得富理財網",
-        "reason": "輝達AI伺服器暫停出貨引殺機奇鋐、台達電一度跌停- 上市櫃 &nbsp;",
-        "sectors": [
-          "AI／伺服器",
-          "散熱／電源"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14NFVoQWZCbW8xQnpQR0Q0RUZyQW44Vi1wMkVSWlJGSF9xOHc1dGVUbXFJMXFwc3Voa1k4RGVMNVR1cXprcnhRMXZkSm9ub0pSak4yUkRYekNZeEJHczdLbWR2VVlab1VGYnc?oc=5"
       }
     ],
     "sector_heat": [
       {
         "sector": "AI／伺服器",
         "count": 87,
-        "利多": 33,
-        "利空": 3,
+        "利多": 32,
+        "利空": 2,
         "tone": "偏多"
       },
       {
         "sector": "半導體",
-        "count": 31,
+        "count": 33,
         "利多": 10,
         "利空": 0,
         "tone": "偏多"
@@ -236,17 +227,10 @@
       },
       {
         "sector": "國際股市",
-        "count": 4,
+        "count": 3,
         "利多": 1,
         "利空": 0,
         "tone": "偏多"
-      },
-      {
-        "sector": "散熱／電源",
-        "count": 4,
-        "利多": 0,
-        "利空": 1,
-        "tone": "偏空"
       },
       {
         "sector": "先進封裝／矽光子",
@@ -256,6 +240,13 @@
         "tone": "偏多"
       },
       {
+        "sector": "散熱／電源",
+        "count": 3,
+        "利多": 0,
+        "利空": 0,
+        "tone": "中性"
+      },
+      {
         "sector": "網通／光通訊",
         "count": 2,
         "利多": 0,
@@ -263,18 +254,18 @@
         "tone": "中性"
       },
       {
-        "sector": "電動車／車用",
-        "count": 2,
-        "利多": 1,
-        "利空": 0,
-        "tone": "偏多"
-      },
-      {
         "sector": "PCB／載板",
         "count": 2,
         "利多": 0,
         "利空": 0,
         "tone": "中性"
+      },
+      {
+        "sector": "航運／航空",
+        "count": 2,
+        "利多": 1,
+        "利空": 0,
+        "tone": "偏多"
       }
     ],
     "watch_items": [],
@@ -285,7 +276,7 @@
     }
   },
   "earnings_digest": {
-    "generated_at": "2026-12-08T18:37:44+08:00",
+    "generated_at": "2026-12-08T18:41:52+08:00",
     "days": 5,
     "total": 11,
     "利多": 5,
@@ -537,18 +528,18 @@
     "source_method": "html",
     "reused_from_previous_run": 0,
     "window_start": "2026-12-07T00:00:00+08:00",
-    "window_end": "2026-12-08T18:38:01.865943+08:00",
+    "window_end": "2026-12-08T18:42:35.110330+08:00",
     "fallback_added": 90
   },
   "agent_stats": {
     "input": 93,
     "after_dedupe": 93,
     "ai_cached": 0,
-    "seconds": 0.1,
+    "seconds": 0.2,
     "earnings": {
       "total": 11,
       "ai_cached": 0,
-      "seconds": 0.0
+      "seconds": 0.1
     }
   },
   "errors_count": 7,
@@ -1152,6 +1143,34 @@
       "source": "Google News RSS（鉅亨備援）"
     },
     {
+      "article_id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLU0RaWVZpUS1jeDBaaGRNVTlPUlp",
+      "title": "中國改道歐洲走私輝達AI晶片 RTX 5090售價飆漲150％ - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLU0RaWVZpUS1jeDBaaGRNVTlPUlpCakVxV29YU0FCXzlHejVIQ3lhSHZDaEJxTU5heVNDQ2N1M3lGQ3FlX1I3TWY2V2lQTEIzaVlSbnE0aVR0Y2lLMUVj0gFkQVVfeXFMUHh4Q2VUVWpuNy0xWjd3NVZ3aElOOF9kNDZObFlRZEszcExFYUsxZDhaT3dBUDF0MUFZTnM1emtndmpoYVhaQUFCRlMwZTN0akNDckVDWWZXVXcyOFk5ZXJVdGFWeA?oc=5",
+      "category": "Google News",
+      "published": "2026-12-08",
+      "published_ts": "2026-12-08",
+      "ai_points": [
+        "中國改道歐洲走私輝達AI晶片 RTX 5090售價飆漲150％ &nbsp;"
+      ],
+      "summary": "中國改道歐洲走私輝達AI晶片 RTX 5090售價飆漲150％ &nbsp;",
+      "sentiment": "中性",
+      "sectors": [
+        "AI／伺服器",
+        "半導體"
+      ],
+      "stocks": [],
+      "highlights": [
+        "150％",
+        "輝達",
+        "AI",
+        "晶片"
+      ],
+      "why": "",
+      "importance": 4.0,
+      "ai_source": "rule",
+      "source": "Google News RSS（鉅亨備援）"
+    },
+    {
       "article_id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KM2EzNmNYOElKV3FwYUlLMUVFUTJ",
       "title": "單月狂飆5608億元創高 代工三雄AI報喜 - 旺得富理財網",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KM2EzNmNYOElKV3FwYUlLMUVFUTJNaGlVZF9DTnp1cDFYTDZHTEJ1cnRZSHBfenh5bWRwY3pRdXE2UzhxRThKc21KZ0ZubklOajFwUm1pRm5IUk96d0xKanFUY3BLa1hoZFE?oc=5",
@@ -1171,36 +1190,6 @@
         "5608億元",
         "創高",
         "AI"
-      ],
-      "why": "",
-      "importance": 4.0,
-      "ai_source": "rule",
-      "source": "Google News RSS（鉅亨備援）"
-    },
-    {
-      "article_id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40am15ZGZXZXdqQTYwQUVPMW5yWWZ",
-      "title": "雷笛克11月營收1.51億元連三月攻頂，車用與AI伺服器雙引擎推升2027年成長 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40am15ZGZXZXdqQTYwQUVPMW5yWWZQakJQbjVpMlVWUklDNlpTNTlQWUpHNktFN1E1aW1wSmpaN3EzakUtYVBIX3dFazZoSlpfS1FzakhsMTZrSjhuUm15RmFJYTBINW9MWUdWUDNkYUNneGc3UGN0UHVB?oc=5",
-      "category": "Google News",
-      "published": "2026-12-08",
-      "published_ts": "2026-12-08",
-      "ai_points": [
-        "雷笛克11月營收1.51億元連三月攻頂，車用與AI伺服器雙引擎推升2027年成長 &nbsp;"
-      ],
-      "summary": "雷笛克11月營收1.51億元連三月攻頂，車用與AI伺服器雙引擎推升2027年成長 &nbsp;",
-      "sentiment": "利多",
-      "sectors": [
-        "AI／伺服器",
-        "電動車／車用"
-      ],
-      "stocks": [],
-      "highlights": [
-        "1.51億元",
-        "伺服器",
-        "營收",
-        "成長",
-        "AI",
-        "車用"
       ],
       "why": "",
       "importance": 4.0,
@@ -1232,36 +1221,6 @@
         "示警",
         "風險",
         "AI"
-      ],
-      "why": "",
-      "importance": 3.8,
-      "ai_source": "rule",
-      "source": "Google News RSS（鉅亨備援）"
-    },
-    {
-      "article_id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14NFVoQWZCbW8xQnpQR0Q0RUZyQW4",
-      "title": "輝達AI伺服器暫停出貨引殺機奇鋐、台達電一度跌停- 上市櫃 - 旺得富理財網",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14NFVoQWZCbW8xQnpQR0Q0RUZyQW44Vi1wMkVSWlJGSF9xOHc1dGVUbXFJMXFwc3Voa1k4RGVMNVR1cXprcnhRMXZkSm9ub0pSak4yUkRYekNZeEJHczdLbWR2VVlab1VGYnc?oc=5",
-      "category": "Google News",
-      "published": "2026-12-07",
-      "published_ts": "2026-12-07",
-      "ai_points": [
-        "輝達AI伺服器暫停出貨引殺機奇鋐、台達電一度跌停- 上市櫃 &nbsp;"
-      ],
-      "summary": "輝達AI伺服器暫停出貨引殺機奇鋐、台達電一度跌停- 上市櫃 &nbsp;",
-      "sentiment": "利空",
-      "sectors": [
-        "AI／伺服器",
-        "散熱／電源"
-      ],
-      "stocks": [],
-      "highlights": [
-        "伺服器",
-        "台達電",
-        "輝達",
-        "跌停",
-        "AI",
-        "奇鋐"
       ],
       "why": "",
       "importance": 3.8,
@@ -1973,38 +1932,6 @@
       "source": "Google News RSS（鉅亨備援）"
     },
     {
-      "article_id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNU1zT2ZWRUFmZ2owTm1XX0NEQW0",
-      "title": "AI 交易退燒引爆科技股殺盤！那指、標普回檔半導體領跌、VIX卻意外平穩— 聯準會、CPI、Nvidia 10?Q 成關鍵催化劑 - 美股放大鏡",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNU1zT2ZWRUFmZ2owTm1XX0NEQW04cVJkNVJaamhYRDhwVVRhMmpxSFRqdzE1SnpGR21kaWR2eVg1Qm8xUjIzZWhoX2dPc1pZdTRJN0V2Y3ZRODRfUnZMV29Kem5SYzJTUzFNc200U0RwWDU0bjlUQ3lNdUltVmJJT3dZeUdTZmJnMFdIRndTVzhBWUxu?oc=5",
-      "category": "Google News",
-      "published": "2026-12-07",
-      "published_ts": "2026-12-07",
-      "ai_points": [
-        "AI 交易退燒引爆科技股殺盤！",
-        "那指、標普回檔半導體領跌、VIX卻意外平穩— 聯準會、CPI、Nvidia 10?",
-        "Q 成關鍵催化劑 &nbsp;"
-      ],
-      "summary": "AI 交易退燒引爆科技股殺盤！；那指、標普回檔半導體領跌、VIX卻意外平穩— 聯準會、CPI、Nvidia 10?；Q 成關鍵催化劑 &nbsp;",
-      "sentiment": "中性",
-      "sectors": [
-        "AI／伺服器",
-        "國際股市",
-        "總體經濟"
-      ],
-      "stocks": [],
-      "highlights": [
-        "NVIDIA",
-        "聯準會",
-        "CPI",
-        "AI",
-        "標普"
-      ],
-      "why": "",
-      "importance": 2.4,
-      "ai_source": "rule",
-      "source": "Google News RSS（鉅亨備援）"
-    },
-    {
       "article_id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JZWRqX0M3dTlsdVlidldVcEluMlh",
       "title": "輝達重查出貨引發 AI 伺服器股賣壓！廣達「唯一正現金流」成抗跌護身符 - 經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JZWRqX0M3dTlsdVlidldVcEluMlhkaGdWcGFXempiQzFNcGN1ckZRZnNDbHhwNV83eGRvUDNXNUcwM0ZGLVBrcC1qQTlJR1V2NDhEWjlMeW5lQdIBX0FVX3lxTFAtS2RHS2RBVmdwSndjQTBsOGtsZGRxbFdHamRuN2h5NkV1bkxYVjJnVktxSndPZDlSdTZDc2pKVTRFRHNGYWhFcVd3aHlXQWY4ZmYwUDMxMlAyMzBFSUpV?oc=5",
@@ -2026,6 +1953,38 @@
         "輝達",
         "AI",
         "廣達"
+      ],
+      "why": "",
+      "importance": 2.4,
+      "ai_source": "rule",
+      "source": "Google News RSS（鉅亨備援）"
+    },
+    {
+      "article_id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWo3QUdPekZpWU9FWkxvcHlRN2Z",
+      "title": "AI 交易退燒引爆科技股殺盤！那指、標普回檔 半導體領跌、VIX卻意外平穩 — 聯準會、CPI、Nvidia 10?Q 成關鍵催化劑 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWo3QUdPekZpWU9FWkxvcHlRN2ZEbUFSZkxqNFAyOWV6QXZCdlZhV3N6cjNLNTRXb0pzY29DVGdYbG44eDdGaE5Lck84MTVfTDA4WmU2aUlTVWFodXRQQXFxSEptazRxTEFsVEdKNDJfd1VVcFRfWWV3cUFXRXprb1hmUWJ4RWZLbTRkTDJR?oc=5",
+      "category": "Google News",
+      "published": "2026-12-07",
+      "published_ts": "2026-12-07",
+      "ai_points": [
+        "AI 交易退燒引爆科技股殺盤！",
+        "那指、標普回檔 半導體領跌、VIX卻意外平穩 — 聯準會、CPI、Nvidia 10?",
+        "Q 成關鍵催化劑 &nbsp;"
+      ],
+      "summary": "AI 交易退燒引爆科技股殺盤！；那指、標普回檔 半導體領跌、VIX卻意外平穩 — 聯準會、CPI、Nvidia 10?；Q 成關鍵催化劑 &nbsp;",
+      "sentiment": "中性",
+      "sectors": [
+        "AI／伺服器",
+        "總體經濟",
+        "半導體"
+      ],
+      "stocks": [],
+      "highlights": [
+        "NVIDIA",
+        "聯準會",
+        "CPI",
+        "半導體",
+        "AI"
       ],
       "why": "",
       "importance": 2.4,
@@ -2520,6 +2479,31 @@
         "恩智浦鎖定AI伺服器BMC市場 &nbsp;"
       ],
       "summary": "恩智浦鎖定AI伺服器BMC市場 &nbsp;",
+      "sentiment": "中性",
+      "sectors": [
+        "AI／伺服器"
+      ],
+      "stocks": [],
+      "highlights": [
+        "伺服器",
+        "AI"
+      ],
+      "why": "",
+      "importance": 2.0,
+      "ai_source": "rule",
+      "source": "Google News RSS（鉅亨備援）"
+    },
+    {
+      "article_id": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5JeFlidEExNmwybTZlQjBaZWJXODg",
+      "title": "台美防堵AI伺服器走私中國 龔明鑫：查到一律嚴懲籲勿存僥倖 - 聚財網",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5JeFlidEExNmwybTZlQjBaZWJXODgwTWZIUUtSaXUyTllvTGJCSU5HSmlCRW9rUWFka2tBdUR0UHhUZml1VUw2a3h2MS0?oc=5",
+      "category": "Google News",
+      "published": "2026-12-08",
+      "published_ts": "2026-12-08",
+      "ai_points": [
+        "台美防堵AI伺服器走私中國 龔明鑫：查到一律嚴懲籲勿存僥倖 &nbsp;"
+      ],
+      "summary": "台美防堵AI伺服器走私中國 龔明鑫：查到一律嚴懲籲勿存僥倖 &nbsp;",
       "sentiment": "中性",
       "sectors": [
         "AI／伺服器"
