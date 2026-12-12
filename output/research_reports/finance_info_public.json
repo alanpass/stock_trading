@@ -2,9 +2,9 @@
   "schema_version": 1,
   "report_type": "finance_info_public",
   "report_date": "2026-12-12",
-  "updated_at": "2026-12-12T08:22:36+08:00",
-  "finished_at": "2026-12-12T08:22:49+08:00",
-  "published_at": "2026-12-12T08:22:50+08:00",
+  "updated_at": "2026-12-12T08:25:31+08:00",
+  "finished_at": "2026-12-12T08:25:41+08:00",
+  "published_at": "2026-12-12T08:25:41+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -18,7 +18,7 @@
   "news_count": 284,
   "earnings_count": 33,
   "news_digest": {
-    "generated_at": "2026-12-12T08:22:36+08:00",
+    "generated_at": "2026-12-12T08:25:31+08:00",
     "headline": "最近 2 天共整理 284 則財經新聞：利多 60、利空 144、中性 44、混合 36；討論度最高的產業：AI／伺服器、半導體、國際股市。",
     "stats": {
       "total": 284,
@@ -294,7 +294,7 @@
     }
   },
   "earnings_digest": {
-    "generated_at": "2026-12-12T08:22:36+08:00",
+    "generated_at": "2026-12-12T08:25:31+08:00",
     "days": 5,
     "total": 33,
     "利多": 8,
@@ -573,15 +573,15 @@
       "future": 21
     },
     "source_method": "api",
-    "reused_from_previous_run": 52,
+    "reused_from_previous_run": 86,
     "window_start": "2026-12-11T00:00:00+08:00",
-    "window_end": "2026-12-12T08:22:49.091738+08:00"
+    "window_end": "2026-12-12T08:25:40.800197+08:00"
   },
   "agent_stats": {
     "input": 284,
     "after_dedupe": 284,
     "ai_cached": 39,
-    "seconds": 0.5,
+    "seconds": 0.4,
     "earnings": {
       "total": 33,
       "ai_cached": 0,
@@ -1783,7 +1783,7 @@
       "article_id": "6691390",
       "title": "鉅亨速報 - Factset 最新調查：MOLSN COORS BRTAP.A-US的目標價調降至40元，幅度約3.61%",
       "url": "https://news.cnyes.com/news/id/6691390",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-12 04:15:25",
       "published_ts": "2026-12-12T04:15:25+08:00",
       "ai_points": [
@@ -1855,7 +1855,7 @@
       "article_id": "6691429",
       "title": "鉅亨速報 - Factset 最新調查：Dick s體育用品DKS-US的目標價調降至160元，幅度約5.6%",
       "url": "https://news.cnyes.com/news/id/6691429",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-12 06:15:25",
       "published_ts": "2026-12-12T06:15:25+08:00",
       "ai_points": [
@@ -1890,7 +1890,7 @@
       "article_id": "6691463",
       "title": "鉅亨速報 - Factset 最新調查：南亞科(2408-TW)目標價調降至640元，幅度約3.03%",
       "url": "https://news.cnyes.com/news/id/6691463",
-      "category": "anue_live",
+      "category": "台股",
       "published": "2026-12-12 08:10:19",
       "published_ts": "2026-12-12T08:10:19+08:00",
       "ai_points": [
@@ -2516,43 +2516,6 @@
       "source": "鉅亨網"
     },
     {
-      "article_id": "6689957",
-      "title": "營收速報 - 鴻海(2317)11月營收1.26兆元年增率高達49.33％",
-      "url": "https://news.cnyes.com/news/id/6689957",
-      "category": "台股營收",
-      "published": "2026-12-11 08:23:02",
-      "published_ts": "2026-12-11T08:23:02+08:00",
-      "ai_points": [
-        "鴻海(2317-TW)今天公告2026年11月營收為新台幣1.26兆元，年增率49.33%，月增率-3.41%。",
-        "今年1-11月累計營收為1.02兆元，累計年增率-85.86%。",
-        "近5日籌碼 三大法人合計買賣超：-5940 張 外資買賣超：-2707 張 投信買賣超：-3073 張 自營商買賣超：-160 張 近6個月營收一覽 月份 月營收 年增率 月增率 …"
-      ],
-      "summary": "鴻海(2317-TW)今天公告2026年11月營收為新台幣1.26兆元，年增率49.33%，月增率-3.41%。；今年1-11月累計營收為1.02兆元，累計年增率-85.86%。；近5日籌碼 三大法人合計買賣超：-5940 張 外資買賣超：-2707 張 投信買賣超：-3073 張 自營商買賣超：-160 張 近6個月營收一覽 月份 月營收 年增率 月增率 …",
-      "sentiment": "利空",
-      "sectors": [
-        "匯率"
-      ],
-      "stocks": [
-        "2317"
-      ],
-      "highlights": [
-        "-85.86%",
-        "-5940 張",
-        "-2707 張",
-        "-3073 張",
-        "49.33%",
-        "-3.41%",
-        "-160 張",
-        "1.26兆",
-        "1.02兆",
-        "2317"
-      ],
-      "why": "",
-      "importance": 7.3,
-      "ai_source": "rule",
-      "source": "鉅亨網"
-    },
-    {
       "article_id": "6689956",
       "title": "Fed放鷹後日元承壓逼近低位 日本央行下周升息成最後救命稻草？",
       "url": "https://news.cnyes.com/news/id/6689956",
@@ -3024,7 +2987,7 @@
       "article_id": "6691097",
       "title": "鉅亨速報 - Factset 最新調查：微策略MSTR-US的目標價調降至209元，幅度約3.69%",
       "url": "https://news.cnyes.com/news/id/6691097",
-      "category": "頭條",
+      "category": "美股",
       "published": "2026-12-11 20:15:27",
       "published_ts": "2026-12-11T20:15:27+08:00",
       "ai_points": [
@@ -3060,7 +3023,7 @@
       "article_id": "6691098",
       "title": "鉅亨速報 - Factset 最新調查：數位世代GEN-US的目標價調升至34.5元，幅度約4.55%",
       "url": "https://news.cnyes.com/news/id/6691098",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-11 20:15:28",
       "published_ts": "2026-12-11T20:15:28+08:00",
       "ai_points": [
@@ -3096,7 +3059,7 @@
       "article_id": "6691099",
       "title": "鉅亨速報 - Factset 最新調查：Eldorado Gold Corp.EGO-US的目標價調降至42.45元，幅度約3.53%",
       "url": "https://news.cnyes.com/news/id/6691099",
-      "category": "頭條",
+      "category": "美股",
       "published": "2026-12-11 20:15:31",
       "published_ts": "2026-12-11T20:15:31+08:00",
       "ai_points": [
@@ -3133,7 +3096,7 @@
       "article_id": "6691103",
       "title": "鉅亨速報 - Factset 最新調查：Paycom軟體PAYC-US的目標價調升至285元，幅度約3.64%",
       "url": "https://news.cnyes.com/news/id/6691103",
-      "category": "頭條",
+      "category": "美股",
       "published": "2026-12-11 20:15:33",
       "published_ts": "2026-12-11T20:15:33+08:00",
       "ai_points": [
@@ -3170,7 +3133,7 @@
       "article_id": "6691105",
       "title": "鉅亨速報 - Factset 最新調查：雅保ALB-US的目標價調降至122元，幅度約4.31%",
       "url": "https://news.cnyes.com/news/id/6691105",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-11 20:15:35",
       "published_ts": "2026-12-11T20:15:35+08:00",
       "ai_points": [
@@ -3237,7 +3200,7 @@
       "article_id": "6691107",
       "title": "鉅亨速報 - Factset 最新調查：美洲電信AMX-US的目標價調升至27.29元，幅度約4.13%",
       "url": "https://news.cnyes.com/news/id/6691107",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-11 20:15:37",
       "published_ts": "2026-12-11T20:15:37+08:00",
       "ai_points": [
@@ -3273,7 +3236,7 @@
       "article_id": "6691108",
       "title": "鉅亨速報 - Factset 最新調查：普洛斯PLD-US的目標價調升至155元，幅度約3.33%",
       "url": "https://news.cnyes.com/news/id/6691108",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-11 20:15:38",
       "published_ts": "2026-12-11T20:15:38+08:00",
       "ai_points": [
@@ -3416,7 +3379,7 @@
       "article_id": "6691209",
       "title": "鉅亨速報 - Factset 最新調查：Coinbase Global Inc - Class ACOIN-US的目標價調降至165元，幅度約5.17%",
       "url": "https://news.cnyes.com/news/id/6691209",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-11 22:15:42",
       "published_ts": "2026-12-11T22:15:42+08:00",
       "ai_points": [
@@ -3487,7 +3450,7 @@
       "article_id": "6691355",
       "title": "鉅亨速報 - Factset 最新調查：Glaukos公司GKOS-US的目標價調升至270元，幅度約7.14%",
       "url": "https://news.cnyes.com/news/id/6691355",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-12 02:15:22",
       "published_ts": "2026-12-12T02:15:22+08:00",
       "ai_points": [
@@ -3522,7 +3485,7 @@
       "article_id": "6691356",
       "title": "鉅亨速報 - Factset 最新調查：SK海力士ADRSKHY-US的目標價調降至240元，幅度約4%",
       "url": "https://news.cnyes.com/news/id/6691356",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-12 02:15:27",
       "published_ts": "2026-12-12T02:15:27+08:00",
       "ai_points": [
@@ -4831,6 +4794,43 @@
       "source": "鉅亨網"
     },
     {
+      "article_id": "6689957",
+      "title": "營收速報 - 鴻海(2317)11月營收1.26兆元年增率高達49.33％",
+      "url": "https://news.cnyes.com/news/id/6689957",
+      "category": "台股營收",
+      "published": "2026-12-11 08:23:02",
+      "published_ts": "2026-12-11T08:23:02+08:00",
+      "ai_points": [
+        "鴻海(2317-TW)今天公告2026年11月營收為新台幣1.26兆元，年增率49.33%，月增率-3.41%。",
+        "今年1-11月累計營收為1.02兆元，累計年增率-85.86%。",
+        "近5日籌碼 三大法人合計買賣超：-5940 張 外資買賣超：-2707 張 投信買賣超：-3073 張 自營商買賣超：-160 張 近6個月營收一覽 月份 月營收 年增率 月增率 …"
+      ],
+      "summary": "鴻海(2317-TW)今天公告2026年11月營收為新台幣1.26兆元，年增率49.33%，月增率-3.41%。；今年1-11月累計營收為1.02兆元，累計年增率-85.86%。；近5日籌碼 三大法人合計買賣超：-5940 張 外資買賣超：-2707 張 投信買賣超：-3073 張 自營商買賣超：-160 張 近6個月營收一覽 月份 月營收 年增率 月增率 …",
+      "sentiment": "利空",
+      "sectors": [
+        "匯率"
+      ],
+      "stocks": [
+        "2317"
+      ],
+      "highlights": [
+        "-85.86%",
+        "-5940 張",
+        "-2707 張",
+        "-3073 張",
+        "49.33%",
+        "-3.41%",
+        "-160 張",
+        "1.26兆",
+        "1.02兆",
+        "2317"
+      ],
+      "why": "",
+      "importance": 6.3,
+      "ai_source": "rule",
+      "source": "鉅亨網"
+    },
+    {
       "article_id": "6690108",
       "title": "馬斯克示警AI債務危機「已到來」！新雲業者難籌資料中心建設資金",
       "url": "https://news.cnyes.com/news/id/6690108",
@@ -5173,7 +5173,7 @@
       "article_id": "6691396",
       "title": "盤中速報 - 數據狗(DDOG-US)大跌5.04%，報165.62美元",
       "url": "https://news.cnyes.com/news/id/6691396",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-12 04:31:09",
       "published_ts": "2026-12-12T04:31:09+08:00",
       "ai_points": [
@@ -5766,7 +5766,7 @@
       "article_id": "6691360",
       "title": "盤中速報 - 科磊(KLAC-US)大漲5.01%，報143.07美元",
       "url": "https://news.cnyes.com/news/id/6691360",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-12 02:29:07",
       "published_ts": "2026-12-12T02:29:07+08:00",
       "ai_points": [
@@ -6083,7 +6083,7 @@
       "article_id": "6691405",
       "title": "盤中速報 - Atlassian Corporation - Class A(TEAM-US)大跌5%，報122.07美元",
       "url": "https://news.cnyes.com/news/id/6691405",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-12 05:00:42",
       "published_ts": "2026-12-12T05:00:42+08:00",
       "ai_points": [
@@ -6120,7 +6120,7 @@
       "article_id": "6691409",
       "title": "盤中速報 - 陶氏(DOW-US)大跌5.02%，報25.66美元",
       "url": "https://news.cnyes.com/news/id/6691409",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-12 05:12:17",
       "published_ts": "2026-12-12T05:12:17+08:00",
       "ai_points": [
@@ -6953,7 +6953,7 @@
       "article_id": "6691308",
       "title": "盤中速報 - 泰瑞達(TER-US)大漲5.14%，報222.3美元",
       "url": "https://news.cnyes.com/news/id/6691308",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-12 00:36:12",
       "published_ts": "2026-12-12T00:36:12+08:00",
       "ai_points": [
@@ -6989,7 +6989,7 @@
       "article_id": "6691310",
       "title": "盤中速報 - DoorDash公司(DASH-US)大漲5.01%，報174.71美元",
       "url": "https://news.cnyes.com/news/id/6691310",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-12 00:39:34",
       "published_ts": "2026-12-12T00:39:34+08:00",
       "ai_points": [
@@ -7025,7 +7025,7 @@
       "article_id": "6691311",
       "title": "盤中速報 - 繽客控股(BKNG-US)大漲5.01%，報158.73美元",
       "url": "https://news.cnyes.com/news/id/6691311",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-12 00:39:39",
       "published_ts": "2026-12-12T00:39:39+08:00",
       "ai_points": [
@@ -7061,7 +7061,7 @@
       "article_id": "6691314",
       "title": "盤中速報 - 和康電訊(MTSI-US)大漲5.01%，報228.29美元",
       "url": "https://news.cnyes.com/news/id/6691314",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-12 00:40:50",
       "published_ts": "2026-12-12T00:40:50+08:00",
       "ai_points": [
@@ -7097,7 +7097,7 @@
       "article_id": "6691319",
       "title": "盤中速報 - 艾司摩爾(ASML-US)大漲5.04%，報1309.82美元",
       "url": "https://news.cnyes.com/news/id/6691319",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-12 00:45:10",
       "published_ts": "2026-12-12T00:45:10+08:00",
       "ai_points": [
@@ -7133,7 +7133,7 @@
       "article_id": "6691320",
       "title": "盤中速報 - 應用材料(AMAT-US)大漲5%，報311.75美元",
       "url": "https://news.cnyes.com/news/id/6691320",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-12 00:45:37",
       "published_ts": "2026-12-12T00:45:37+08:00",
       "ai_points": [
@@ -7169,7 +7169,7 @@
       "article_id": "6691321",
       "title": "盤中速報 - 芯源系統(MPWR-US)大漲5.07%，報1354.82美元",
       "url": "https://news.cnyes.com/news/id/6691321",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-12 00:46:22",
       "published_ts": "2026-12-12T00:46:22+08:00",
       "ai_points": [
@@ -7205,7 +7205,7 @@
       "article_id": "6691351",
       "title": "盤中速報 - 英特格(ENTG-US)大漲5.01%，報141.36美元",
       "url": "https://news.cnyes.com/news/id/6691351",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-12 02:05:10",
       "published_ts": "2026-12-12T02:05:10+08:00",
       "ai_points": [
@@ -8227,7 +8227,7 @@
       "article_id": "6691261",
       "title": "盤中速報 - 美光科技(MU-US)大漲5%，報745.28美元",
       "url": "https://news.cnyes.com/news/id/6691261",
-      "category": "頭條",
+      "category": "美股",
       "published": "2026-12-11 23:38:10",
       "published_ts": "2026-12-11T23:38:10+08:00",
       "ai_points": [
@@ -8264,7 +8264,7 @@
       "article_id": "6691262",
       "title": "盤中速報 - 萊迪思半導體(LSCC-US)大漲5%，報143.59美元",
       "url": "https://news.cnyes.com/news/id/6691262",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-11 23:39:07",
       "published_ts": "2026-12-11T23:39:07+08:00",
       "ai_points": [
@@ -8301,7 +8301,7 @@
       "article_id": "6691266",
       "title": "盤中速報 - 博通(AVGO-US)大漲5.05%，報338.94美元",
       "url": "https://news.cnyes.com/news/id/6691266",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-11 23:46:25",
       "published_ts": "2026-12-11T23:46:25+08:00",
       "ai_points": [
@@ -8338,7 +8338,7 @@
       "article_id": "6691267",
       "title": "盤中速報 - 露露檸檬(LULU-US)大漲5%，報98.89美元",
       "url": "https://news.cnyes.com/news/id/6691267",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-11 23:48:15",
       "published_ts": "2026-12-11T23:48:15+08:00",
       "ai_points": [
@@ -8375,7 +8375,7 @@
       "article_id": "6691294",
       "title": "盤中速報 - 防特網(FTNT-US)大漲5.01%，報179.98美元",
       "url": "https://news.cnyes.com/news/id/6691294",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-12 00:15:38",
       "published_ts": "2026-12-12T00:15:38+08:00",
       "ai_points": [
@@ -8412,7 +8412,7 @@
       "article_id": "6691295",
       "title": "盤中速報 - 拼多多控股(PDD-US)大漲5.01%，報91.84美元",
       "url": "https://news.cnyes.com/news/id/6691295",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-12 00:16:53",
       "published_ts": "2026-12-12T00:16:53+08:00",
       "ai_points": [
@@ -8449,7 +8449,7 @@
       "article_id": "6691296",
       "title": "盤中速報 - Meta平台(META-US)大漲5.03%，報681.97美元",
       "url": "https://news.cnyes.com/news/id/6691296",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-12 00:18:56",
       "published_ts": "2026-12-12T00:18:56+08:00",
       "ai_points": [
@@ -8646,7 +8646,7 @@
       "article_id": "6690010",
       "title": "韓股開盤／KOSPI一度跌逾4%三星、SK海力士重挫",
       "url": "https://news.cnyes.com/news/id/6690010",
-      "category": "wd_stock",
+      "category": "國際政經",
       "published": "2026-12-11 09:00:30",
       "published_ts": "2026-12-11T09:00:30+08:00",
       "ai_points": [
@@ -8793,7 +8793,7 @@
       "article_id": "6691265",
       "title": "盤中速報 - 連貫(COHR-US)大漲5.06%，報251.29美元",
       "url": "https://news.cnyes.com/news/id/6691265",
-      "category": "頭條",
+      "category": "美股",
       "published": "2026-12-11 23:46:24",
       "published_ts": "2026-12-11T23:46:24+08:00",
       "ai_points": [
