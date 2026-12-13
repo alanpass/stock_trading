@@ -2,9 +2,9 @@
   "schema_version": 1,
   "report_type": "finance_info_public",
   "report_date": "2026-12-13",
-  "updated_at": "2026-12-13T10:16:51+08:00",
-  "finished_at": "2026-12-13T10:16:57+08:00",
-  "published_at": "2026-12-13T10:16:57+08:00",
+  "updated_at": "2026-12-13T10:20:55+08:00",
+  "finished_at": "2026-12-13T10:21:01+08:00",
+  "published_at": "2026-12-13T10:21:02+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -18,7 +18,7 @@
   "news_count": 99,
   "earnings_count": 22,
   "news_digest": {
-    "generated_at": "2026-12-13T10:16:51+08:00",
+    "generated_at": "2026-12-13T10:20:55+08:00",
     "headline": "最近 2 天共整理 99 則財經新聞：利多 31、利空 32、中性 22、混合 14；討論度最高的產業：AI／伺服器、半導體、國際股市。",
     "stats": {
       "total": 99,
@@ -209,13 +209,14 @@
         "url": "https://news.cnyes.com/news/id/6691577"
       },
       {
-        "theme": "白宮代川普發信要求降息 Fed理事華勒：我看完就刪了",
-        "reason": "顯示Fed維持獨立且偏鷹，短期降息機會低",
+        "theme": "輝達股價距Polymarket「AI泡沫破裂」門檻僅剩4.6%！較峰值已下跌約47%",
+        "reason": "輝達收127.53美元，較10月高點跌46.7%，距Polymarket「AI泡沫破裂」門檻121.68美元僅差4.6%。",
         "sectors": [
-          "總體經濟",
+          "AI／伺服器",
+          "半導體",
           "金融"
         ],
-        "url": "https://news.cnyes.com/news/id/6691477"
+        "url": "https://news.cnyes.com/news/id/6691585"
       }
     ],
     "sector_heat": [
@@ -298,7 +299,7 @@
     }
   },
   "earnings_digest": {
-    "generated_at": "2026-12-13T10:16:51+08:00",
+    "generated_at": "2026-12-13T10:20:55+08:00",
     "days": 5,
     "total": 22,
     "利多": 6,
@@ -564,13 +565,13 @@
     "source_method": "api",
     "reused_from_previous_run": 20,
     "window_start": "2026-12-12T00:00:00+08:00",
-    "window_end": "2026-12-13T10:16:56.990635+08:00"
+    "window_end": "2026-12-13T10:21:00.317646+08:00"
   },
   "agent_stats": {
     "input": 99,
     "after_dedupe": 99,
     "ai_cached": 32,
-    "seconds": 0.3,
+    "seconds": 0.4,
     "earnings": {
       "total": 22,
       "ai_cached": 0,
@@ -863,35 +864,6 @@
       "source": "鉅亨網"
     },
     {
-      "article_id": "6691477",
-      "title": "白宮代川普發信要求降息 Fed理事華勒：我看完就刪了",
-      "url": "https://news.cnyes.com/news/id/6691477",
-      "category": "美股雷達",
-      "published": "2026-12-12 10:20:03",
-      "published_ts": "2026-12-12T10:20:03+08:00",
-      "ai_points": [
-        "Fed理事華勒稱白宮幕僚代川普寄信要求降息，他看完即刪，未影響決策",
-        "華勒指核心通膨仍在3%左右，降向2%進展有限，必須先看到通膨下降才會降息"
-      ],
-      "summary": "Fed理事華勒稱白宮幕僚代川普寄信要求降息，他看完即刪，未影響決策；華勒指核心通膨仍在3%左右，降向2%進展有限，必須先看到通膨下降才會降息",
-      "sentiment": "利空",
-      "sectors": [
-        "總體經濟",
-        "金融"
-      ],
-      "stocks": [],
-      "highlights": [
-        "華勒",
-        "看完即刪",
-        "核心通膨",
-        "3%左右"
-      ],
-      "why": "顯示Fed維持獨立且偏鷹，短期降息機會低",
-      "importance": 8.6,
-      "ai_source": "claude",
-      "source": "鉅亨網"
-    },
-    {
       "article_id": "6691585",
       "title": "輝達股價距Polymarket「AI泡沫破裂」門檻僅剩4.6%！較峰值已下跌約47%",
       "url": "https://news.cnyes.com/news/id/6691585",
@@ -1044,6 +1016,35 @@
       ],
       "why": "新雲端業者融資風險攸關AI伺服器需求能見度",
       "importance": 7.7,
+      "ai_source": "claude",
+      "source": "鉅亨網"
+    },
+    {
+      "article_id": "6691477",
+      "title": "白宮代川普發信要求降息 Fed理事華勒：我看完就刪了",
+      "url": "https://news.cnyes.com/news/id/6691477",
+      "category": "美股雷達",
+      "published": "2026-12-12 10:20:03",
+      "published_ts": "2026-12-12T10:20:03+08:00",
+      "ai_points": [
+        "Fed理事華勒稱白宮幕僚代川普寄信要求降息，他看完即刪，未影響決策",
+        "華勒指核心通膨仍在3%左右，降向2%進展有限，必須先看到通膨下降才會降息"
+      ],
+      "summary": "Fed理事華勒稱白宮幕僚代川普寄信要求降息，他看完即刪，未影響決策；華勒指核心通膨仍在3%左右，降向2%進展有限，必須先看到通膨下降才會降息",
+      "sentiment": "利空",
+      "sectors": [
+        "總體經濟",
+        "金融"
+      ],
+      "stocks": [],
+      "highlights": [
+        "華勒",
+        "看完即刪",
+        "核心通膨",
+        "3%左右"
+      ],
+      "why": "顯示Fed維持獨立且偏鷹，短期降息機會低",
+      "importance": 7.6,
       "ai_source": "claude",
       "source": "鉅亨網"
     },
