@@ -2,9 +2,9 @@
   "schema_version": 1,
   "report_type": "finance_info_public",
   "report_date": "2026-12-13",
-  "updated_at": "2026-12-13T10:20:55+08:00",
-  "finished_at": "2026-12-13T10:21:01+08:00",
-  "published_at": "2026-12-13T10:21:02+08:00",
+  "updated_at": "2026-12-13T11:00:06+08:00",
+  "finished_at": "2026-12-13T11:00:13+08:00",
+  "published_at": "2026-12-13T11:00:14+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -18,7 +18,7 @@
   "news_count": 99,
   "earnings_count": 22,
   "news_digest": {
-    "generated_at": "2026-12-13T10:20:55+08:00",
+    "generated_at": "2026-12-13T11:00:06+08:00",
     "headline": "最近 2 天共整理 99 則財經新聞：利多 31、利空 32、中性 22、混合 14；討論度最高的產業：AI／伺服器、半導體、國際股市。",
     "stats": {
       "total": 99,
@@ -68,18 +68,6 @@
           "聯準會",
           "2%",
           "升息"
-        ]
-      },
-      {
-        "title": "Fed再升息 為何美股牛市仍可望延續？",
-        "point": "Fed本週升息後美股隔天重挫1600點，但專欄作家Hulbert指1979年以來升息後3、6、12個月美股平均上漲",
-        "sentiment": "混合",
-        "url": "https://news.cnyes.com/news/id/6689878",
-        "highlights": [
-          "重挫1600點",
-          "Hulbert",
-          "平均上漲",
-          "29.5%"
         ]
       },
       {
@@ -133,6 +121,20 @@
           "90%",
           "半導體",
           "輝達"
+        ]
+      },
+      {
+        "title": "輝達股價距Polymarket「AI泡沫破裂」門檻僅剩4.6%！較峰值已下跌約47%",
+        "point": "輝達收127.53美元，較10月高點跌46.7%，距Polymarket「AI泡沫破裂」門檻121.68美元僅差4.6%。",
+        "sentiment": "利空",
+        "url": "https://news.cnyes.com/news/id/6691585",
+        "highlights": [
+          "127.53美元",
+          "121.68美元",
+          "46.7%",
+          "1.56%",
+          "4.6%",
+          "5.5%"
         ]
       }
     ],
@@ -299,7 +301,7 @@
     }
   },
   "earnings_digest": {
-    "generated_at": "2026-12-13T10:20:55+08:00",
+    "generated_at": "2026-12-13T11:00:06+08:00",
     "days": 5,
     "total": 22,
     "利多": 6,
@@ -565,13 +567,13 @@
     "source_method": "api",
     "reused_from_previous_run": 20,
     "window_start": "2026-12-12T00:00:00+08:00",
-    "window_end": "2026-12-13T10:21:00.317646+08:00"
+    "window_end": "2026-12-13T11:00:12.880294+08:00"
   },
   "agent_stats": {
     "input": 99,
     "after_dedupe": 99,
     "ai_cached": 32,
-    "seconds": 0.4,
+    "seconds": 0.3,
     "earnings": {
       "total": 22,
       "ai_cached": 0,
@@ -692,35 +694,6 @@
       "why": "",
       "importance": 9.1,
       "ai_source": "rule",
-      "source": "鉅亨網"
-    },
-    {
-      "article_id": "6689878",
-      "title": "Fed再升息 為何美股牛市仍可望延續？",
-      "url": "https://news.cnyes.com/news/id/6689878",
-      "category": "美股雷達",
-      "published": "2026-12-12 10:50:04",
-      "published_ts": "2026-12-12T10:50:04+08:00",
-      "ai_points": [
-        "Fed本週升息後美股隔天重挫1600點，但專欄作家Hulbert指1979年以來升息後3、6、12個月美股平均上漲",
-        "FactSet顯示標普500第4季獲利成長預估由27.6%上修至29.5%，經濟動能仍強"
-      ],
-      "summary": "Fed本週升息後美股隔天重挫1600點，但專欄作家Hulbert指1979年以來升息後3、6、12個月美股平均上漲；FactSet顯示標普500第4季獲利成長預估由27.6%上修至29.5%，經濟動能仍強",
-      "sentiment": "混合",
-      "sectors": [
-        "總體經濟",
-        "國際股市"
-      ],
-      "stocks": [],
-      "highlights": [
-        "重挫1600點",
-        "Hulbert",
-        "平均上漲",
-        "29.5%"
-      ],
-      "why": "提供升息與股市歷史關係的另一種觀點，平衡近期悲觀情緒",
-      "importance": 9.0,
-      "ai_source": "claude",
       "source": "鉅亨網"
     },
     {
@@ -932,32 +905,31 @@
       "source": "鉅亨網"
     },
     {
-      "article_id": "6691534",
-      "title": "OpenAI成長神話遇逆風！企業產品營收落後目標42%",
-      "url": "https://news.cnyes.com/news/id/6691534",
+      "article_id": "6689878",
+      "title": "Fed再升息 為何美股牛市仍可望延續？",
+      "url": "https://news.cnyes.com/news/id/6689878",
       "category": "美股雷達",
-      "published": "2026-12-12 10:34:00",
-      "published_ts": "2026-12-12T10:34:00+08:00",
+      "published": "2026-12-12 10:50:04",
+      "published_ts": "2026-12-12T10:50:04+08:00",
       "ai_points": [
-        "OpenAI 11月營收僅月增3%，企業產品營收進度落後內部Q4目標42%",
-        "GPT-6.2 Astra反應不佳，GitHub等三大客戶支出較前代低95%；公司已推出GPT-6.3 Astra",
-        "OpenAI已簽約約7,500億美元運算合約，營收放緩加重支應壓力"
+        "Fed本週升息後美股隔天重挫1600點，但專欄作家Hulbert指1979年以來升息後3、6、12個月美股平均上漲",
+        "FactSet顯示標普500第4季獲利成長預估由27.6%上修至29.5%，經濟動能仍強"
       ],
-      "summary": "OpenAI 11月營收僅月增3%，企業產品營收進度落後內部Q4目標42%；GPT-6.2 Astra反應不佳，GitHub等三大客戶支出較前代低95%；公司已推出GPT-6.3 Astra；OpenAI已簽約約7,500億美元運算合約，營收放緩加重支應壓力",
-      "sentiment": "利空",
+      "summary": "Fed本週升息後美股隔天重挫1600點，但專欄作家Hulbert指1979年以來升息後3、6、12個月美股平均上漲；FactSet顯示標普500第4季獲利成長預估由27.6%上修至29.5%，經濟動能仍強",
+      "sentiment": "混合",
       "sectors": [
-        "AI／伺服器",
-        "半導體"
+        "總體經濟",
+        "國際股市"
       ],
       "stocks": [],
       "highlights": [
-        "月增3%",
-        "落後內部Q4目標42%",
-        "低95%",
-        "7,500億美元"
+        "重挫1600點",
+        "Hulbert",
+        "平均上漲",
+        "29.5%"
       ],
-      "why": "AI龍頭營收放緩直接牽動算力投資與雲端需求預期",
-      "importance": 7.9,
+      "why": "提供升息與股市歷史關係的另一種觀點，平衡近期悲觀情緒",
+      "importance": 8.0,
       "ai_source": "claude",
       "source": "鉅亨網"
     },
@@ -1412,6 +1384,36 @@
         "SEC"
       ],
       "why": "輝達治理與調查風險影響AI供應鏈情緒",
+      "importance": 6.9,
+      "ai_source": "claude",
+      "source": "鉅亨網"
+    },
+    {
+      "article_id": "6691534",
+      "title": "OpenAI成長神話遇逆風！企業產品營收落後目標42%",
+      "url": "https://news.cnyes.com/news/id/6691534",
+      "category": "美股雷達",
+      "published": "2026-12-12 10:34:00",
+      "published_ts": "2026-12-12T10:34:00+08:00",
+      "ai_points": [
+        "OpenAI 11月營收僅月增3%，企業產品營收進度落後內部Q4目標42%",
+        "GPT-6.2 Astra反應不佳，GitHub等三大客戶支出較前代低95%；公司已推出GPT-6.3 Astra",
+        "OpenAI已簽約約7,500億美元運算合約，營收放緩加重支應壓力"
+      ],
+      "summary": "OpenAI 11月營收僅月增3%，企業產品營收進度落後內部Q4目標42%；GPT-6.2 Astra反應不佳，GitHub等三大客戶支出較前代低95%；公司已推出GPT-6.3 Astra；OpenAI已簽約約7,500億美元運算合約，營收放緩加重支應壓力",
+      "sentiment": "利空",
+      "sectors": [
+        "AI／伺服器",
+        "半導體"
+      ],
+      "stocks": [],
+      "highlights": [
+        "月增3%",
+        "落後內部Q4目標42%",
+        "低95%",
+        "7,500億美元"
+      ],
+      "why": "AI龍頭營收放緩直接牽動算力投資與雲端需求預期",
       "importance": 6.9,
       "ai_source": "claude",
       "source": "鉅亨網"
