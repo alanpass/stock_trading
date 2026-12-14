@@ -2,9 +2,9 @@
   "schema_version": 1,
   "report_type": "finance_info_public",
   "report_date": "2026-12-14",
-  "updated_at": "2026-12-14T18:00:04+08:00",
-  "finished_at": "2026-12-14T18:00:13+08:00",
-  "published_at": "2026-12-14T18:00:14+08:00",
+  "updated_at": "2026-12-14T18:04:50+08:00",
+  "finished_at": "2026-12-14T18:04:56+08:00",
+  "published_at": "2026-12-14T18:04:56+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -15,14 +15,14 @@
     "23:00"
   ],
   "stale": false,
-  "news_count": 121,
+  "news_count": 122,
   "earnings_count": 22,
   "news_digest": {
-    "generated_at": "2026-12-14T18:00:04+08:00",
-    "headline": "最近 2 天共整理 121 則財經新聞：利多 50、利空 27、中性 31、混合 13；討論度最高的產業：AI／伺服器、半導體、地緣／政策。",
+    "generated_at": "2026-12-14T18:04:50+08:00",
+    "headline": "最近 2 天共整理 122 則財經新聞：利多 51、利空 27、中性 31、混合 13；討論度最高的產業：AI／伺服器、半導體、地緣／政策。",
     "stats": {
-      "total": 121,
-      "利多": 50,
+      "total": 122,
+      "利多": 51,
       "利空": 27,
       "中性": 31,
       "混合": 13
@@ -304,7 +304,7 @@
     }
   },
   "earnings_digest": {
-    "generated_at": "2026-12-14T18:00:04+08:00",
+    "generated_at": "2026-12-14T18:04:50+08:00",
     "days": 5,
     "total": 22,
     "利多": 6,
@@ -559,22 +559,22 @@
   },
   "crawl": {
     "ok": true,
-    "article_count": 121,
+    "article_count": 122,
     "per_category_count": {
-      "headline": 112,
-      "tw_stock": 52,
+      "headline": 113,
+      "tw_stock": 53,
       "wd_stock": 64,
       "forex": 4,
       "future": 4
     },
     "source_method": "api",
-    "reused_from_previous_run": 0,
+    "reused_from_previous_run": 5,
     "window_start": "2026-12-13T00:00:00+08:00",
-    "window_end": "2026-12-14T18:00:12.845008+08:00"
+    "window_end": "2026-12-14T18:04:56.258323+08:00"
   },
   "agent_stats": {
-    "input": 121,
-    "after_dedupe": 121,
+    "input": 122,
+    "after_dedupe": 122,
     "ai_cached": 13,
     "seconds": 0.2,
     "earnings": {
@@ -1611,6 +1611,40 @@
       "source": "鉅亨網"
     },
     {
+      "article_id": "6692970",
+      "title": "研調：前三季全球電信營運商CPE出貨量年增3.4% 中磊出貨量年增16%",
+      "url": "https://news.cnyes.com/news/id/6692970",
+      "category": "台股新聞",
+      "published": "2026-12-14 18:00:31",
+      "published_ts": "2026-12-14T18:00:31+08:00",
+      "ai_points": [
+        "2026年前三季全球電信營運商CPE出貨年增3.4%，FTTR成主要成長動能 華為29%、中興23%居前二；",
+        "中磊出貨年增16%，市佔升至4% Nokia出貨跌27%至4%；",
+        "Counterpoint稱CPE價值正延伸至軟體與網管服務 根據全球市場研究機構Counterpoint Research最新《電信營運商CPE市場追蹤與預測報告》（Service…"
+      ],
+      "summary": "2026年前三季全球電信營運商CPE出貨年增3.4%，FTTR成主要成長動能 華為29%、中興23%居前二；；中磊出貨年增16%，市佔升至4% Nokia出貨跌27%至4%；；Counterpoint稱CPE價值正延伸至軟體與網管服務 根據全球市場研究機構Counterpoint Research最新《電信營運商CPE市場追蹤與預測報告》（Service…",
+      "sentiment": "利多",
+      "sectors": [
+        "網通／光通訊"
+      ],
+      "stocks": [
+        "5388"
+      ],
+      "highlights": [
+        "3.4%",
+        "29%",
+        "23%",
+        "16%",
+        "27%",
+        "4%",
+        "成長"
+      ],
+      "why": "",
+      "importance": 7.9,
+      "ai_source": "rule",
+      "source": "鉅亨網"
+    },
+    {
       "article_id": "6692502",
       "title": "〈焦點股〉達運光電AIoT與無人機雙引擎點火 跳空開高鎖漲停40元",
       "url": "https://news.cnyes.com/news/id/6692502",
@@ -2211,7 +2245,7 @@
       "article_id": "6692633",
       "title": "鉅亨速報 - Factset 最新調查：兆豐金(2886-TW)目標價調升至52.6元，幅度約4.78%",
       "url": "https://news.cnyes.com/news/id/6692633",
-      "category": "anue_live",
+      "category": "台股",
       "published": "2026-12-14 12:10:22",
       "published_ts": "2026-12-14T12:10:22+08:00",
       "ai_points": [
@@ -2934,7 +2968,7 @@
       "article_id": "6692350",
       "title": "鉅亨速報 - Factset 最新調查：玉山金(2884-TW)目標價調降至44元，幅度約3.3%",
       "url": "https://news.cnyes.com/news/id/6692350",
-      "category": "anue_live",
+      "category": "台股",
       "published": "2026-12-14 08:10:19",
       "published_ts": "2026-12-14T08:10:19+08:00",
       "ai_points": [
@@ -3607,7 +3641,7 @@
       "article_id": "6692750",
       "title": "台股收復3萬7關 外資終結連六賣回補249億、三大法人買超219.96億元",
       "url": "https://news.cnyes.com/news/id/6692750",
-      "category": "tw_stock",
+      "category": "台股新聞",
       "published": "2026-12-14 15:01:33",
       "published_ts": "2026-12-14T15:01:33+08:00",
       "ai_points": [
@@ -4350,7 +4384,7 @@
       "article_id": "6692346",
       "title": "習近平抵達邁阿密 川普第一時間發文：很榮幸有他到場",
       "url": "https://news.cnyes.com/news/id/6692346",
-      "category": "wd_stock",
+      "category": "國際政經",
       "published": "2026-12-14 08:58:30",
       "published_ts": "2026-12-14T08:58:30+08:00",
       "ai_points": [
@@ -4492,7 +4526,7 @@
       "article_id": "6692376",
       "title": "俄羅斯外長抵達邁阿密 專機繞飛「不友好國家」歷時21小時",
       "url": "https://news.cnyes.com/news/id/6692376",
-      "category": "wd_stock",
+      "category": "國際政經",
       "published": "2026-12-14 09:30:05",
       "published_ts": "2026-12-14T09:30:05+08:00",
       "ai_points": [
