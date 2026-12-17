@@ -2,9 +2,9 @@
   "schema_version": 1,
   "report_type": "finance_info_public",
   "report_date": "2026-12-17",
-  "updated_at": "2026-12-17T18:10:05+08:00",
-  "finished_at": "2026-12-17T18:10:28+08:00",
-  "published_at": "2026-12-17T18:10:28+08:00",
+  "updated_at": "2026-12-17T18:14:02+08:00",
+  "finished_at": "2026-12-17T18:14:23+08:00",
+  "published_at": "2026-12-17T18:14:24+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -15,16 +15,16 @@
     "23:00"
   ],
   "stale": false,
-  "news_count": 427,
+  "news_count": 429,
   "earnings_count": 22,
   "news_digest": {
-    "generated_at": "2026-12-17T18:10:05+08:00",
-    "headline": "最近 2 天共整理 427 則財經新聞：利多 176、利空 126、中性 85、混合 40；討論度最高的產業：AI／伺服器、半導體、國際股市。",
+    "generated_at": "2026-12-17T18:14:02+08:00",
+    "headline": "最近 2 天共整理 429 則財經新聞：利多 177、利空 126、中性 86、混合 40；討論度最高的產業：AI／伺服器、半導體、國際股市。",
     "stats": {
-      "total": 427,
-      "利多": 176,
+      "total": 429,
+      "利多": 177,
       "利空": 126,
-      "中性": 85,
+      "中性": 86,
       "混合": 40
     },
     "key_points": [
@@ -235,8 +235,8 @@
       },
       {
         "sector": "半導體",
-        "count": 140,
-        "利多": 71,
+        "count": 141,
+        "利多": 72,
         "利空": 26,
         "tone": "偏多"
       },
@@ -305,7 +305,7 @@
     }
   },
   "earnings_digest": {
-    "generated_at": "2026-12-17T18:10:05+08:00",
+    "generated_at": "2026-12-17T18:14:02+08:00",
     "days": 5,
     "total": 22,
     "利多": 6,
@@ -522,24 +522,24 @@
   },
   "crawl": {
     "ok": true,
-    "article_count": 428,
+    "article_count": 430,
     "per_category_count": {
-      "headline": 327,
-      "tw_stock": 166,
+      "headline": 329,
+      "tw_stock": 168,
       "wd_stock": 239,
       "forex": 14,
       "future": 34
     },
     "source_method": "api",
-    "reused_from_previous_run": 34,
+    "reused_from_previous_run": 79,
     "window_start": "2026-12-16T00:00:00+08:00",
-    "window_end": "2026-12-17T18:10:27.346467+08:00"
+    "window_end": "2026-12-17T18:14:22.585251+08:00"
   },
   "agent_stats": {
-    "input": 427,
-    "after_dedupe": 427,
+    "input": 429,
+    "after_dedupe": 429,
     "ai_cached": 0,
-    "seconds": 0.7,
+    "seconds": 0.8,
     "earnings": {
       "total": 22,
       "ai_cached": 0,
@@ -2327,47 +2327,10 @@
       "source": "鉅亨網"
     },
     {
-      "article_id": "6696515",
-      "title": "鉅亨速報 - Factset 最新調查：環宇-KY(4991-TW)目標價調降至477.5元，幅度約12.39%",
-      "url": "https://news.cnyes.com/news/id/6696515",
-      "category": "anue_live",
-      "published": "2026-12-17 12:10:24",
-      "published_ts": "2026-12-17T12:10:24+08:00",
-      "ai_points": [
-        "鉅亨速報 鉅亨速報 - Factset 最新調查：環宇-KY(4991-TW)目標價調降至477.5元，幅度約12.39% 12:10 ‌ 根據FactSet最新調查…",
-        "近5日股價下跌16.51%，相關半導體類指數近5日下跌2.9%，櫃買市場 加權指數 下跌3.71%，短期股價無明顯表現。",
-        "三分鐘看懂，千元就能存 掌握全球財經資訊 下載APP ‌ ‌ 文章標籤 台股 市場預估 目標價 更多 相關行情 ‌ 集中市場加權指數 38193.16 3.6% 環宇-KY 242…"
-      ],
-      "summary": "鉅亨速報 鉅亨速報 - Factset 最新調查：環宇-KY(4991-TW)目標價調降至477.5元，幅度約12.39% 12:10 ‌ 根據FactSet最新調查…；近5日股價下跌16.51%，相關半導體類指數近5日下跌2.9%，櫃買市場 加權指數 下跌3.71%，短期股價無明顯表現。；三分鐘看懂，千元就能存 掌握全球財經資訊 下載APP ‌ ‌ 文章標籤 台股 市場預估 目標價 更多 相關行情 ‌ 集中市場加權指數 38193.16 3.6% 環宇-KY 242…",
-      "sentiment": "利空",
-      "sectors": [
-        "半導體"
-      ],
-      "stocks": [
-        "4991"
-      ],
-      "highlights": [
-        "477.5元",
-        "12.39%",
-        "16.51%",
-        "3.71%",
-        "2.9%",
-        "3.6%",
-        "4991",
-        "半導體",
-        "調降",
-        "下跌"
-      ],
-      "why": "",
-      "importance": 8.0,
-      "ai_source": "rule",
-      "source": "鉅亨網"
-    },
-    {
       "article_id": "6696740",
       "title": "鉅亨速報 - Factset 最新調查：全新(2455-TW)目標價調降至460.5元，幅度約11.44%",
       "url": "https://news.cnyes.com/news/id/6696740",
-      "category": "anue_live",
+      "category": "台股",
       "published": "2026-12-17 16:10:21",
       "published_ts": "2026-12-17T16:10:21+08:00",
       "ai_points": [
@@ -2646,7 +2609,7 @@
       "article_id": "6696646",
       "title": "台股強彈1400點 外資反手調節96億、三大法人買超129.5億元",
       "url": "https://news.cnyes.com/news/id/6696646",
-      "category": "tw_stock",
+      "category": "台股新聞",
       "published": "2026-12-17 15:00:06",
       "published_ts": "2026-12-17T15:00:06+08:00",
       "ai_points": [
@@ -2673,6 +2636,44 @@
         "光通訊",
         "記憶體",
         "買超"
+      ],
+      "why": "",
+      "importance": 7.9,
+      "ai_source": "rule",
+      "source": "鉅亨網"
+    },
+    {
+      "article_id": "6696943",
+      "title": "三大未來攜手美琪瑪、名仁X佳龍 都爲搶占戰略金屬商機新藍海",
+      "url": "https://news.cnyes.com/news/id/6696943",
+      "category": "台股新聞",
+      "published": "2026-12-17 18:13:25",
+      "published_ts": "2026-12-17T18:13:25+08:00",
+      "ai_points": [
+        "三大未來與美琪瑪簽署鋰電池循環產業策略聯盟備忘錄，並透過股權投資深化合作，布局戰略金屬高值化循環市場。",
+        "歐盟《電池與廢電池法規》（EU 2023/1542）明訂，2031年鈷、鋰、鎳再生材料最低含量須分別達16%、6%及6%，2036年更提高至26%、12%及15%。",
+        "此次雙方透過產業與資本雙重結盟，結合三大未來的關鍵料源優勢與美琪瑪的國際認證及材料技術，共同搶占全球戰略金屬高值化市場，不僅有助提升三大未來黑粉產品的戰略價值與市場議價能力…"
+      ],
+      "summary": "三大未來與美琪瑪簽署鋰電池循環產業策略聯盟備忘錄，並透過股權投資深化合作，布局戰略金屬高值化循環市場。；歐盟《電池與廢電池法規》（EU 2023/1542）明訂，2031年鈷、鋰、鎳再生材料最低含量須分別達16%、6%及6%，2036年更提高至26%、12%及15%。；此次雙方透過產業與資本雙重結盟，結合三大未來的關鍵料源優勢與美琪瑪的國際認證及材料技術，共同搶占全球戰略金屬高值化市場，不僅有助提升三大未來黑粉產品的戰略價值與市場議價能力…",
+      "sentiment": "利多",
+      "sectors": [
+        "電動車／車用",
+        "半導體",
+        "綠能／重電"
+      ],
+      "stocks": [
+        "7761",
+        "4721",
+        "7865",
+        "9955"
+      ],
+      "highlights": [
+        "16%",
+        "26%",
+        "12%",
+        "15%",
+        "6%",
+        "電池"
       ],
       "why": "",
       "importance": 7.9,
@@ -3524,6 +3525,38 @@
       "source": "鉅亨網"
     },
     {
+      "article_id": "6684693",
+      "title": "永豐餘於華紙台東廠建置沼氣發電設施 年發電量達1200萬度",
+      "url": "https://news.cnyes.com/news/id/6684693",
+      "category": "台股新聞",
+      "published": "2026-12-17 18:11:20",
+      "published_ts": "2026-12-17T18:11:20+08:00",
+      "ai_points": [
+        "永豐餘、三越企業與華紙台東廠動土建沼氣發電設施，發展資源循環綠電。",
+        "設施裝置容量1,800kW，日處理60噸外部料源，年發電1,200萬度、減碳11,488噸。",
+        "此外，也把技術輸出至外部場域，提供跨產業的淨零解方，協助桃園龜山水資源回收中心，轉型為沼氣綠能中心，年發電量約640萬度、污泥減量60%。"
+      ],
+      "summary": "永豐餘、三越企業與華紙台東廠動土建沼氣發電設施，發展資源循環綠電。；設施裝置容量1,800kW，日處理60噸外部料源，年發電1,200萬度、減碳11,488噸。；此外，也把技術輸出至外部場域，提供跨產業的淨零解方，協助桃園龜山水資源回收中心，轉型為沼氣綠能中心，年發電量約640萬度、污泥減量60%。",
+      "sentiment": "中性",
+      "sectors": [
+        "綠能／重電"
+      ],
+      "stocks": [
+        "1907",
+        "1905"
+      ],
+      "highlights": [
+        "1,200萬",
+        "640萬",
+        "60%",
+        "綠能"
+      ],
+      "why": "",
+      "importance": 7.5,
+      "ai_source": "rule",
+      "source": "鉅亨網"
+    },
+    {
       "article_id": "6696643",
       "title": "耐特掛牌上市 半導體材料營收占比升至2成",
       "url": "https://news.cnyes.com/news/id/6696643",
@@ -4209,41 +4242,6 @@
       "source": "鉅亨網"
     },
     {
-      "article_id": "6696516",
-      "title": "鉅亨速報 - Factset 最新調查：文曄(3036-TW)目標價調降至230元，幅度約3.36%",
-      "url": "https://news.cnyes.com/news/id/6696516",
-      "category": "anue_live",
-      "published": "2026-12-17 12:10:25",
-      "published_ts": "2026-12-17T12:10:25+08:00",
-      "ai_points": [
-        "鉅亨速報 鉅亨速報 - Factset 最新調查：文曄(3036-TW)目標價調降至230元，幅度約3.36% 12:10 ‌ 根據FactSet最新調查，共6位分析師…",
-        "近5日股價上漲10.94%，相關電子通路近5日上漲2.98%，集中市場 加權指數 下跌4.57%，股價漲幅表現優於大盤。",
-        "三分鐘看懂，千元就能存 掌握全球財經資訊 下載APP ‌ ‌ 文章標籤 台股 市場預估 目標價 更多 相關行情 ‌ 集中市場加權指數 38193.16 3.6% 文曄 188.5 …"
-      ],
-      "summary": "鉅亨速報 鉅亨速報 - Factset 最新調查：文曄(3036-TW)目標價調降至230元，幅度約3.36% 12:10 ‌ 根據FactSet最新調查，共6位分析師…；近5日股價上漲10.94%，相關電子通路近5日上漲2.98%，集中市場 加權指數 下跌4.57%，股價漲幅表現優於大盤。；三分鐘看懂，千元就能存 掌握全球財經資訊 下載APP ‌ ‌ 文章標籤 台股 市場預估 目標價 更多 相關行情 ‌ 集中市場加權指數 38193.16 3.6% 文曄 188.5 …",
-      "sentiment": "利多",
-      "sectors": [],
-      "stocks": [
-        "3036"
-      ],
-      "highlights": [
-        "10.94%",
-        "3.36%",
-        "2.98%",
-        "4.57%",
-        "230元",
-        "3.6%",
-        "3036",
-        "調降",
-        "上漲",
-        "下跌"
-      ],
-      "why": "",
-      "importance": 7.2,
-      "ai_source": "rule",
-      "source": "鉅亨網"
-    },
-    {
       "article_id": "6696644",
       "title": "台股兩天狂拉3,500點，先不追!! 還有三顆地雷要陸續爆？",
       "url": "https://news.cnyes.com/news/id/6696644",
@@ -4321,7 +4319,7 @@
       "article_id": "6696739",
       "title": "鉅亨速報 - Factset 最新調查：緯創(3231-TW)目標價調降至275元，幅度約4.35%",
       "url": "https://news.cnyes.com/news/id/6696739",
-      "category": "anue_live",
+      "category": "台股",
       "published": "2026-12-17 16:10:20",
       "published_ts": "2026-12-17T16:10:20+08:00",
       "ai_points": [
@@ -4811,7 +4809,7 @@
       "article_id": "6695493",
       "title": "鉅亨速報 - Factset 最新調查：高樂氏CLX-US的目標價調升至102元，幅度約3.03%",
       "url": "https://news.cnyes.com/news/id/6695493",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 00:15:48",
       "published_ts": "2026-12-17T00:15:48+08:00",
       "ai_points": [
@@ -4843,7 +4841,7 @@
       "article_id": "6696083",
       "title": "鉅亨速報 - Factset 最新調查：百富門BF.B-US的目標價調降至28元，幅度約3.45%",
       "url": "https://news.cnyes.com/news/id/6696083",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 06:15:26",
       "published_ts": "2026-12-17T06:15:26+08:00",
       "ai_points": [
@@ -4874,7 +4872,7 @@
       "article_id": "6696138",
       "title": "鉅亨速報 - Factset 最新調查：華城(1519-TW)目標價調降至780元，幅度約4.88%",
       "url": "https://news.cnyes.com/news/id/6696138",
-      "category": "anue_live",
+      "category": "台股",
       "published": "2026-12-17 08:10:23",
       "published_ts": "2026-12-17T08:10:23+08:00",
       "ai_points": [
@@ -4909,7 +4907,7 @@
       "article_id": "6696139",
       "title": "鉅亨速報 - Factset 最新調查：全新(2455-TW)目標價調降至490元，幅度約11.31%",
       "url": "https://news.cnyes.com/news/id/6696139",
-      "category": "anue_live",
+      "category": "台股",
       "published": "2026-12-17 08:10:24",
       "published_ts": "2026-12-17T08:10:24+08:00",
       "ai_points": [
@@ -4938,6 +4936,43 @@
         "台積電",
         "關稅",
         "跌停"
+      ],
+      "why": "",
+      "importance": 7.0,
+      "ai_source": "rule",
+      "source": "鉅亨網"
+    },
+    {
+      "article_id": "6696515",
+      "title": "鉅亨速報 - Factset 最新調查：環宇-KY(4991-TW)目標價調降至477.5元，幅度約12.39%",
+      "url": "https://news.cnyes.com/news/id/6696515",
+      "category": "台股",
+      "published": "2026-12-17 12:10:24",
+      "published_ts": "2026-12-17T12:10:24+08:00",
+      "ai_points": [
+        "鉅亨速報 鉅亨速報 - Factset 最新調查：環宇-KY(4991-TW)目標價調降至477.5元，幅度約12.39% 12:10 ‌ 根據FactSet最新調查…",
+        "近5日股價下跌16.51%，相關半導體類指數近5日下跌2.9%，櫃買市場 加權指數 下跌3.71%，短期股價無明顯表現。",
+        "三分鐘看懂，千元就能存 掌握全球財經資訊 下載APP ‌ ‌ 文章標籤 台股 市場預估 目標價 更多 相關行情 ‌ 集中市場加權指數 38193.16 3.6% 環宇-KY 242…"
+      ],
+      "summary": "鉅亨速報 鉅亨速報 - Factset 最新調查：環宇-KY(4991-TW)目標價調降至477.5元，幅度約12.39% 12:10 ‌ 根據FactSet最新調查…；近5日股價下跌16.51%，相關半導體類指數近5日下跌2.9%，櫃買市場 加權指數 下跌3.71%，短期股價無明顯表現。；三分鐘看懂，千元就能存 掌握全球財經資訊 下載APP ‌ ‌ 文章標籤 台股 市場預估 目標價 更多 相關行情 ‌ 集中市場加權指數 38193.16 3.6% 環宇-KY 242…",
+      "sentiment": "利空",
+      "sectors": [
+        "半導體"
+      ],
+      "stocks": [
+        "4991"
+      ],
+      "highlights": [
+        "477.5元",
+        "12.39%",
+        "16.51%",
+        "3.71%",
+        "2.9%",
+        "3.6%",
+        "4991",
+        "半導體",
+        "調降",
+        "下跌"
       ],
       "why": "",
       "importance": 7.0,
@@ -6116,7 +6151,7 @@
       "article_id": "6695488",
       "title": "鉅亨速報 - Factset 最新調查：艾儀AEIS-US的目標價調降至376.5元，幅度約4.08%",
       "url": "https://news.cnyes.com/news/id/6695488",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 00:15:38",
       "published_ts": "2026-12-17T00:15:38+08:00",
       "ai_points": [
@@ -6147,7 +6182,7 @@
       "article_id": "6695489",
       "title": "鉅亨速報 - Factset 最新調查：Nova LtdNVMI-US的目標價調降至380元，幅度約5%",
       "url": "https://news.cnyes.com/news/id/6695489",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 00:15:41",
       "published_ts": "2026-12-17T00:15:41+08:00",
       "ai_points": [
@@ -6178,7 +6213,7 @@
       "article_id": "6695490",
       "title": "鉅亨速報 - Factset 最新調查：Avantor Inc.AVTR-US的目標價調降至16元，幅度約3.03%",
       "url": "https://news.cnyes.com/news/id/6695490",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 00:15:42",
       "published_ts": "2026-12-17T00:15:42+08:00",
       "ai_points": [
@@ -6209,7 +6244,7 @@
       "article_id": "6695491",
       "title": "鉅亨速報 - Factset 最新調查：布里克斯摩爾房地產集團BRX-US的目標價調升至34元，幅度約3.03%",
       "url": "https://news.cnyes.com/news/id/6695491",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 00:15:44",
       "published_ts": "2026-12-17T00:15:44+08:00",
       "ai_points": [
@@ -6240,7 +6275,7 @@
       "article_id": "6696019",
       "title": "鉅亨速報 - Factset 最新調查：Krystal Biotech IncKRYS-US的目標價調升至404元，幅度約3.86%",
       "url": "https://news.cnyes.com/news/id/6696019",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 04:15:29",
       "published_ts": "2026-12-17T04:15:29+08:00",
       "ai_points": [
@@ -6270,7 +6305,7 @@
       "article_id": "6696081",
       "title": "鉅亨速報 - Factset 最新調查：拉斯維加斯金沙集團LVS-US的目標價調降至48元，幅度約4%",
       "url": "https://news.cnyes.com/news/id/6696081",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 06:15:20",
       "published_ts": "2026-12-17T06:15:20+08:00",
       "ai_points": [
@@ -6302,7 +6337,7 @@
       "article_id": "6696082",
       "title": "鉅亨速報 - Factset 最新調查：奧克美斯ALKS-US的目標價調升至63.5元，幅度約4.96%",
       "url": "https://news.cnyes.com/news/id/6696082",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 06:15:23",
       "published_ts": "2026-12-17T06:15:23+08:00",
       "ai_points": [
@@ -6336,7 +6371,7 @@
       "article_id": "6696137",
       "title": "鉅亨速報 - Factset 最新調查：國巨(2327-TW)目標價調降至826元，幅度約5.06%",
       "url": "https://news.cnyes.com/news/id/6696137",
-      "category": "anue_live",
+      "category": "台股",
       "published": "2026-12-17 08:10:22",
       "published_ts": "2026-12-17T08:10:22+08:00",
       "ai_points": [
@@ -6799,42 +6834,6 @@
         "上修",
         "成長",
         "利多"
-      ],
-      "why": "",
-      "importance": 6.4,
-      "ai_source": "rule",
-      "source": "鉅亨網"
-    },
-    {
-      "article_id": "6696513",
-      "title": "告別蚊子館！公建達成率飆94.94% 國發會拚2030綠色經費達1600億",
-      "url": "https://news.cnyes.com/news/id/6696513",
-      "category": "台灣政經",
-      "published": "2026-12-17 12:13:48",
-      "published_ts": "2026-12-17T12:13:48+08:00",
-      "ai_points": [
-        "國發會指出，公共建設審議、預警及退場機制上路後，年計畫經費達成率升至94.94%。",
-        "面對2026年高達7966億元的公建列管規模，政府不僅透過四大策略強化預算治理與引進民間資金，更將擴大綠色支出，力拚2030年公共工程綠色經費突破1600億元大關。",
-        "統計顯示，重大公建年經費規模由2016年的4222億元成長近2倍，近2年皆高於7900億元，年計畫經費達成率更由實施前的平均88.21%顯著提升至94.94%…"
-      ],
-      "summary": "國發會指出，公共建設審議、預警及退場機制上路後，年計畫經費達成率升至94.94%。；面對2026年高達7966億元的公建列管規模，政府不僅透過四大策略強化預算治理與引進民間資金，更將擴大綠色支出，力拚2030年公共工程綠色經費突破1600億元大關。；統計顯示，重大公建年經費規模由2016年的4222億元成長近2倍，近2年皆高於7900億元，年計畫經費達成率更由實施前的平均88.21%顯著提升至94.94%…",
-      "sentiment": "利多",
-      "sectors": [
-        "生技醫療",
-        "綠能／重電",
-        "金融"
-      ],
-      "stocks": [],
-      "highlights": [
-        "94.94%",
-        "7966億元",
-        "1600億元",
-        "4222億元",
-        "7900億元",
-        "88.21%",
-        "2倍",
-        "成長",
-        "突破"
       ],
       "why": "",
       "importance": 6.4,
@@ -7797,6 +7796,41 @@
       "source": "鉅亨網"
     },
     {
+      "article_id": "6696516",
+      "title": "鉅亨速報 - Factset 最新調查：文曄(3036-TW)目標價調降至230元，幅度約3.36%",
+      "url": "https://news.cnyes.com/news/id/6696516",
+      "category": "台股",
+      "published": "2026-12-17 12:10:25",
+      "published_ts": "2026-12-17T12:10:25+08:00",
+      "ai_points": [
+        "鉅亨速報 鉅亨速報 - Factset 最新調查：文曄(3036-TW)目標價調降至230元，幅度約3.36% 12:10 ‌ 根據FactSet最新調查，共6位分析師…",
+        "近5日股價上漲10.94%，相關電子通路近5日上漲2.98%，集中市場 加權指數 下跌4.57%，股價漲幅表現優於大盤。",
+        "三分鐘看懂，千元就能存 掌握全球財經資訊 下載APP ‌ ‌ 文章標籤 台股 市場預估 目標價 更多 相關行情 ‌ 集中市場加權指數 38193.16 3.6% 文曄 188.5 …"
+      ],
+      "summary": "鉅亨速報 鉅亨速報 - Factset 最新調查：文曄(3036-TW)目標價調降至230元，幅度約3.36% 12:10 ‌ 根據FactSet最新調查，共6位分析師…；近5日股價上漲10.94%，相關電子通路近5日上漲2.98%，集中市場 加權指數 下跌4.57%，股價漲幅表現優於大盤。；三分鐘看懂，千元就能存 掌握全球財經資訊 下載APP ‌ ‌ 文章標籤 台股 市場預估 目標價 更多 相關行情 ‌ 集中市場加權指數 38193.16 3.6% 文曄 188.5 …",
+      "sentiment": "利多",
+      "sectors": [],
+      "stocks": [
+        "3036"
+      ],
+      "highlights": [
+        "10.94%",
+        "3.36%",
+        "2.98%",
+        "4.57%",
+        "230元",
+        "3.6%",
+        "3036",
+        "調降",
+        "上漲",
+        "下跌"
+      ],
+      "why": "",
+      "importance": 6.2,
+      "ai_source": "rule",
+      "source": "鉅亨網"
+    },
+    {
       "article_id": "6694800",
       "title": "川普最新表態：輝達確實給美國經濟帶來傷害",
       "url": "https://news.cnyes.com/news/id/6694800",
@@ -7833,7 +7867,7 @@
       "article_id": "6695494",
       "title": "鉅亨速報 - Factset 最新調查：英特爾INTC-US的目標價調降至80元，幅度約3.61%",
       "url": "https://news.cnyes.com/news/id/6695494",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 00:15:51",
       "published_ts": "2026-12-17T00:15:51+08:00",
       "ai_points": [
@@ -9030,7 +9064,7 @@
       "article_id": "6695492",
       "title": "鉅亨速報 - Factset 最新調查：Check Point軟體技術CHKP-US的目標價調升至160元，幅度約3.23%",
       "url": "https://news.cnyes.com/news/id/6695492",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 00:15:47",
       "published_ts": "2026-12-17T00:15:47+08:00",
       "ai_points": [
@@ -9916,7 +9950,7 @@
       "article_id": "6696022",
       "title": "盤中速報 - 台積電ADR(TSM-US)大漲5.01%，報333.3美元",
       "url": "https://news.cnyes.com/news/id/6696022",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 04:17:19",
       "published_ts": "2026-12-17T04:17:19+08:00",
       "ai_points": [
@@ -10136,6 +10170,42 @@
         "新高",
         "下跌",
         "房價"
+      ],
+      "why": "",
+      "importance": 5.4,
+      "ai_source": "rule",
+      "source": "鉅亨網"
+    },
+    {
+      "article_id": "6696513",
+      "title": "告別蚊子館！公建達成率飆94.94% 國發會拚2030綠色經費達1600億",
+      "url": "https://news.cnyes.com/news/id/6696513",
+      "category": "台灣政經",
+      "published": "2026-12-17 12:13:48",
+      "published_ts": "2026-12-17T12:13:48+08:00",
+      "ai_points": [
+        "國發會指出，公共建設審議、預警及退場機制上路後，年計畫經費達成率升至94.94%。",
+        "面對2026年高達7966億元的公建列管規模，政府不僅透過四大策略強化預算治理與引進民間資金，更將擴大綠色支出，力拚2030年公共工程綠色經費突破1600億元大關。",
+        "統計顯示，重大公建年經費規模由2016年的4222億元成長近2倍，近2年皆高於7900億元，年計畫經費達成率更由實施前的平均88.21%顯著提升至94.94%…"
+      ],
+      "summary": "國發會指出，公共建設審議、預警及退場機制上路後，年計畫經費達成率升至94.94%。；面對2026年高達7966億元的公建列管規模，政府不僅透過四大策略強化預算治理與引進民間資金，更將擴大綠色支出，力拚2030年公共工程綠色經費突破1600億元大關。；統計顯示，重大公建年經費規模由2016年的4222億元成長近2倍，近2年皆高於7900億元，年計畫經費達成率更由實施前的平均88.21%顯著提升至94.94%…",
+      "sentiment": "利多",
+      "sectors": [
+        "生技醫療",
+        "綠能／重電",
+        "金融"
+      ],
+      "stocks": [],
+      "highlights": [
+        "94.94%",
+        "7966億元",
+        "1600億元",
+        "4222億元",
+        "7900億元",
+        "88.21%",
+        "2倍",
+        "成長",
+        "突破"
       ],
       "why": "",
       "importance": 5.4,
@@ -11177,7 +11247,7 @@
       "article_id": "6696528",
       "title": "盤中速報 - 集中市場加權指數上漲1474.39點至38340.91點，漲幅4%",
       "url": "https://news.cnyes.com/news/id/6696528",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-17 12:34:15",
       "published_ts": "2026-12-17T12:34:15+08:00",
       "ai_points": [
@@ -11571,7 +11641,7 @@
       "article_id": "6696198",
       "title": "盤中速報 - 集中市場加權指數上漲738.44點至37604.96點，漲幅2%",
       "url": "https://news.cnyes.com/news/id/6696198",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-17 09:00:27",
       "published_ts": "2026-12-17T09:00:27+08:00",
       "ai_points": [
@@ -11613,7 +11683,7 @@
       "article_id": "6696202",
       "title": "盤中速報 - 櫃買市場加權指數上漲7.31點至298.23點，漲幅2.51%",
       "url": "https://news.cnyes.com/news/id/6696202",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-17 09:00:40",
       "published_ts": "2026-12-17T09:00:40+08:00",
       "ai_points": [
@@ -12152,7 +12222,7 @@
       "article_id": "6696023",
       "title": "盤中速報 - 英特爾(INTC-US)大漲5.08%，報53.93美元",
       "url": "https://news.cnyes.com/news/id/6696023",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 04:18:44",
       "published_ts": "2026-12-17T04:18:44+08:00",
       "ai_points": [
@@ -12188,7 +12258,7 @@
       "article_id": "6696024",
       "title": "盤中速報 - 艾司摩爾(ASML-US)大漲5.01%，報1335.69美元",
       "url": "https://news.cnyes.com/news/id/6696024",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 04:21:54",
       "published_ts": "2026-12-17T04:21:54+08:00",
       "ai_points": [
@@ -12224,7 +12294,7 @@
       "article_id": "6696036",
       "title": "盤中速報 - 格羅方德(GFS-US)大漲5.01%，報37.75美元",
       "url": "https://news.cnyes.com/news/id/6696036",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 04:51:20",
       "published_ts": "2026-12-17T04:51:20+08:00",
       "ai_points": [
@@ -12260,7 +12330,7 @@
       "article_id": "6696045",
       "title": "盤中速報 - 博通(AVGO-US)大漲5.03%，報367.55美元",
       "url": "https://news.cnyes.com/news/id/6696045",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 05:07:48",
       "published_ts": "2026-12-17T05:07:48+08:00",
       "ai_points": [
@@ -12884,7 +12954,7 @@
       "article_id": "6695922",
       "title": "盤中速報 - 伊魯米納(ILMN-US)大漲5.04%，報221.3美元",
       "url": "https://news.cnyes.com/news/id/6695922",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 01:40:26",
       "published_ts": "2026-12-17T01:40:26+08:00",
       "ai_points": [
@@ -12920,7 +12990,7 @@
       "article_id": "6695984",
       "title": "盤中速報 - 邁威爾科技(MRVL-US)大漲5.01%，報156.63美元",
       "url": "https://news.cnyes.com/news/id/6695984",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 02:58:36",
       "published_ts": "2026-12-17T02:58:36+08:00",
       "ai_points": [
@@ -12956,7 +13026,7 @@
       "article_id": "6695991",
       "title": "盤中速報 - 和康電訊(MTSI-US)大漲5.03%，報243美元",
       "url": "https://news.cnyes.com/news/id/6695991",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 03:02:33",
       "published_ts": "2026-12-17T03:02:33+08:00",
       "ai_points": [
@@ -12992,7 +13062,7 @@
       "article_id": "6695992",
       "title": "盤中速報 - 亞德諾(ADI-US)大漲5.03%，報339.46美元",
       "url": "https://news.cnyes.com/news/id/6695992",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 03:04:50",
       "published_ts": "2026-12-17T03:04:50+08:00",
       "ai_points": [
@@ -13028,7 +13098,7 @@
       "article_id": "6695994",
       "title": "盤中速報 - 恩智浦半導體(NXPI-US)大漲5.1%，報253.99美元",
       "url": "https://news.cnyes.com/news/id/6695994",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 03:04:53",
       "published_ts": "2026-12-17T03:04:53+08:00",
       "ai_points": [
@@ -13064,7 +13134,7 @@
       "article_id": "6695993",
       "title": "盤中速報 - 德州儀器(TXN-US)大漲5.02%，報272.04美元",
       "url": "https://news.cnyes.com/news/id/6695993",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 03:04:53",
       "published_ts": "2026-12-17T03:04:53+08:00",
       "ai_points": [
@@ -13100,7 +13170,7 @@
       "article_id": "6696001",
       "title": "盤中速報 - 艾默生電氣(EMR-US)大漲5.04%，報157.9美元",
       "url": "https://news.cnyes.com/news/id/6696001",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 03:21:56",
       "published_ts": "2026-12-17T03:21:56+08:00",
       "ai_points": [
@@ -13136,7 +13206,7 @@
       "article_id": "6696002",
       "title": "盤中速報 - 超捷國際(MCHP-US)大漲5.03%，報59.62美元",
       "url": "https://news.cnyes.com/news/id/6696002",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 03:25:27",
       "published_ts": "2026-12-17T03:25:27+08:00",
       "ai_points": [
@@ -13172,7 +13242,7 @@
       "article_id": "6696003",
       "title": "盤中速報 - 賽默飛世爾(TMO-US)大漲5.04%，報696.05美元",
       "url": "https://news.cnyes.com/news/id/6696003",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-17 03:25:51",
       "published_ts": "2026-12-17T03:25:51+08:00",
       "ai_points": [
@@ -13208,7 +13278,7 @@
       "article_id": "6696211",
       "title": "盤中速報 - 櫃買市場加權指數上漲8.72點至299.64點，漲幅3%",
       "url": "https://news.cnyes.com/news/id/6696211",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-17 09:02:30",
       "published_ts": "2026-12-17T09:02:30+08:00",
       "ai_points": [
@@ -13250,7 +13320,7 @@
       "article_id": "6696253",
       "title": "盤中速報 - 集中市場加權指數上漲1141.7點至38008.22點，漲幅3.1%",
       "url": "https://news.cnyes.com/news/id/6696253",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-17 09:13:01",
       "published_ts": "2026-12-17T09:13:01+08:00",
       "ai_points": [
@@ -13292,7 +13362,7 @@
       "article_id": "6696274",
       "title": "盤中速報 - 櫃買市場加權指數上漲11.63點至302.55點，漲幅4%",
       "url": "https://news.cnyes.com/news/id/6696274",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-17 09:25:21",
       "published_ts": "2026-12-17T09:25:21+08:00",
       "ai_points": [
@@ -13334,7 +13404,7 @@
       "article_id": "6696410",
       "title": "盤中速報 - 櫃買市場加權指數上漲11.04點至301.96點，漲幅3.79%",
       "url": "https://news.cnyes.com/news/id/6696410",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-17 10:53:34",
       "published_ts": "2026-12-17T10:53:34+08:00",
       "ai_points": [
@@ -13376,7 +13446,7 @@
       "article_id": "6696411",
       "title": "盤中速報 - 集中市場加權指數上漲1205.06點至38071.58點，漲幅3.27%",
       "url": "https://news.cnyes.com/news/id/6696411",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-17 10:54:10",
       "published_ts": "2026-12-17T10:54:10+08:00",
       "ai_points": [
@@ -13418,7 +13488,7 @@
       "article_id": "6696441",
       "title": "盤中速報 - 櫃買市場加權指數上漲11.88點至302.8點，漲幅4.08%",
       "url": "https://news.cnyes.com/news/id/6696441",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-17 11:18:40",
       "published_ts": "2026-12-17T11:18:40+08:00",
       "ai_points": [
@@ -13460,7 +13530,7 @@
       "article_id": "6696186",
       "title": "尼泊爾通報：8月邊境土石流災害已造成4,627人死亡",
       "url": "https://news.cnyes.com/news/id/6696186",
-      "category": "wd_stock",
+      "category": "國際政經",
       "published": "2026-12-17 12:25:26",
       "published_ts": "2026-12-17T12:25:26+08:00",
       "ai_points": [
@@ -14550,7 +14620,7 @@
       "article_id": "6696033",
       "title": "最弱垃圾債先爆了！CCC利差衝1150基點 創3年最寬、衰退警訊亮起",
       "url": "https://news.cnyes.com/news/id/6696033",
-      "category": "wd_stock",
+      "category": "國際政經",
       "published": "2026-12-17 05:50:02",
       "published_ts": "2026-12-17T05:50:02+08:00",
       "ai_points": [
