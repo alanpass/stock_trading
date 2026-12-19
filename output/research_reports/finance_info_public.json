@@ -2,9 +2,9 @@
   "schema_version": 1,
   "report_type": "finance_info_public",
   "report_date": "2026-12-19",
-  "updated_at": "2026-12-19T11:08:23+08:00",
-  "finished_at": "2026-12-19T11:08:38+08:00",
-  "published_at": "2026-12-19T11:08:39+08:00",
+  "updated_at": "2026-12-19T11:12:18+08:00",
+  "finished_at": "2026-12-19T11:12:28+08:00",
+  "published_at": "2026-12-19T11:12:28+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -18,7 +18,7 @@
   "news_count": 280,
   "earnings_count": 34,
   "news_digest": {
-    "generated_at": "2026-12-19T11:08:23+08:00",
+    "generated_at": "2026-12-19T11:12:18+08:00",
     "headline": "最近 2 天共整理 280 則財經新聞：利多 109、利空 58、中性 73、混合 40；討論度最高的產業：AI／伺服器、半導體、國際股市。",
     "stats": {
       "total": 280,
@@ -313,7 +313,7 @@
     "agent_generated_at": "2026-12-18T23:54:55+08:00"
   },
   "earnings_digest": {
-    "generated_at": "2026-12-19T11:08:23+08:00",
+    "generated_at": "2026-12-19T11:12:18+08:00",
     "days": 5,
     "total": 34,
     "利多": 13,
@@ -570,19 +570,19 @@
       "future": 27
     },
     "source_method": "api",
-    "reused_from_previous_run": 27,
+    "reused_from_previous_run": 41,
     "window_start": "2026-12-18T00:00:00+08:00",
-    "window_end": "2026-12-19T11:08:37.864100+08:00"
+    "window_end": "2026-12-19T11:12:27.621225+08:00"
   },
   "agent_stats": {
     "input": 280,
     "after_dedupe": 280,
     "ai_cached": 47,
-    "seconds": 0.6,
+    "seconds": 0.4,
     "earnings": {
       "total": 34,
       "ai_cached": 0,
-      "seconds": 0.1
+      "seconds": 0.0
     }
   },
   "errors_count": 0,
@@ -2799,7 +2799,7 @@
       "article_id": "6698979",
       "title": "鉅亨速報 - Factset 最新調查：Skydance Corporation Class BSKYD-US的目標價調降至8元，幅度約3.03%",
       "url": "https://news.cnyes.com/news/id/6698979",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-19 06:15:31",
       "published_ts": "2026-12-19T06:15:31+08:00",
       "ai_points": [
@@ -2994,7 +2994,7 @@
       "article_id": "6698897",
       "title": "鉅亨速報 - Factset 最新調查：Healthpeak Properties IncDOC-US的目標價調降至22元，幅度約4.35%",
       "url": "https://news.cnyes.com/news/id/6698897",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-19 02:15:23",
       "published_ts": "2026-12-19T02:15:23+08:00",
       "ai_points": [
@@ -4892,7 +4892,7 @@
       "article_id": "6698928",
       "title": "鉅亨速報 - Factset 最新調查：BBB Foods, Inc. Class ATBBB-US的目標價調升至72.66元，幅度約4.1%",
       "url": "https://news.cnyes.com/news/id/6698928",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-19 04:15:29",
       "published_ts": "2026-12-19T04:15:29+08:00",
       "ai_points": [
@@ -5251,7 +5251,7 @@
       "article_id": "6698848",
       "title": "鉅亨速報 - Factset 最新調查：美光科技MU-US的目標價調降至1300元，幅度約13.33%",
       "url": "https://news.cnyes.com/news/id/6698848",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-19 00:15:31",
       "published_ts": "2026-12-19T00:15:31+08:00",
       "ai_points": [
@@ -8154,7 +8154,7 @@
       "article_id": "6698776",
       "title": "盤中速報 - Applovin Corp - Class A(APP-US)大漲5%，報472.6美元",
       "url": "https://news.cnyes.com/news/id/6698776",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-18 23:01:38",
       "published_ts": "2026-12-18T23:01:38+08:00",
       "ai_points": [
@@ -8190,7 +8190,7 @@
       "article_id": "6698782",
       "title": "盤中速報 - 泰瑞達(TER-US)大跌5.04%，報242.33美元",
       "url": "https://news.cnyes.com/news/id/6698782",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-18 23:18:42",
       "published_ts": "2026-12-18T23:18:42+08:00",
       "ai_points": [
@@ -8226,7 +8226,7 @@
       "article_id": "6698786",
       "title": "盤中速報 - 科林研發(LRCX-US)大跌5.07%，報189.52美元",
       "url": "https://news.cnyes.com/news/id/6698786",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-18 23:25:50",
       "published_ts": "2026-12-18T23:25:50+08:00",
       "ai_points": [
@@ -8262,7 +8262,7 @@
       "article_id": "6698806",
       "title": "盤中速報 - 交易台(TTD-US)大漲5.01%，報15.41美元",
       "url": "https://news.cnyes.com/news/id/6698806",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-18 23:38:16",
       "published_ts": "2026-12-18T23:38:16+08:00",
       "ai_points": [
@@ -8298,7 +8298,7 @@
       "article_id": "6698807",
       "title": "盤中速報 - 特許通訊(CHTR-US)大漲5.11%，報181.98美元",
       "url": "https://news.cnyes.com/news/id/6698807",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-18 23:38:32",
       "published_ts": "2026-12-18T23:38:32+08:00",
       "ai_points": [
@@ -8334,7 +8334,7 @@
       "article_id": "6698845",
       "title": "盤中速報 - 埃森哲(ACN-US)大漲5%，報224.68美元",
       "url": "https://news.cnyes.com/news/id/6698845",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-19 00:06:16",
       "published_ts": "2026-12-19T00:06:16+08:00",
       "ai_points": [
@@ -8370,7 +8370,7 @@
       "article_id": "6698859",
       "title": "盤中速報 - 思科系統(CSCO-US)大漲5.01%，報131.49美元",
       "url": "https://news.cnyes.com/news/id/6698859",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-19 00:36:21",
       "published_ts": "2026-12-19T00:36:21+08:00",
       "ai_points": [
@@ -8406,7 +8406,7 @@
       "article_id": "6698860",
       "title": "盤中速報 - CDW Corp(CDW-US)大漲5.06%，報189.42美元",
       "url": "https://news.cnyes.com/news/id/6698860",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-19 00:39:40",
       "published_ts": "2026-12-19T00:39:40+08:00",
       "ai_points": [
@@ -8442,7 +8442,7 @@
       "article_id": "6698870",
       "title": "盤中速報 - 康卡斯特(CMCSA-US)大漲5.01%，報26.82美元",
       "url": "https://news.cnyes.com/news/id/6698870",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-19 01:01:52",
       "published_ts": "2026-12-19T01:01:52+08:00",
       "ai_points": [
@@ -8478,7 +8478,7 @@
       "article_id": "6698930",
       "title": "盤中速報 - T-Mobile US Inc(TMUS-US)大漲5.01%，報164.32美元",
       "url": "https://news.cnyes.com/news/id/6698930",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-19 04:18:51",
       "published_ts": "2026-12-19T04:18:51+08:00",
       "ai_points": [
