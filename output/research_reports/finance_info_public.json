@@ -2,9 +2,9 @@
   "schema_version": 1,
   "report_type": "finance_info_public",
   "report_date": "2026-12-20",
-  "updated_at": "2026-12-20T10:33:42+08:00",
-  "finished_at": "2026-12-20T10:33:47+08:00",
-  "published_at": "2026-12-20T10:33:48+08:00",
+  "updated_at": "2026-12-20T11:00:03+08:00",
+  "finished_at": "2026-12-20T11:00:08+08:00",
+  "published_at": "2026-12-20T11:00:09+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -18,7 +18,7 @@
   "news_count": 94,
   "earnings_count": 23,
   "news_digest": {
-    "generated_at": "2026-12-20T10:33:42+08:00",
+    "generated_at": "2026-12-20T11:00:03+08:00",
     "headline": "最近 2 天共整理 94 則財經新聞：利多 36、利空 29、中性 15、混合 14；討論度最高的產業：AI／伺服器、半導體、地緣／政策。",
     "stats": {
       "total": 94,
@@ -303,7 +303,7 @@
     }
   },
   "earnings_digest": {
-    "generated_at": "2026-12-20T10:33:42+08:00",
+    "generated_at": "2026-12-20T11:00:03+08:00",
     "days": 5,
     "total": 23,
     "利多": 8,
@@ -552,7 +552,7 @@
     "source_method": "api",
     "reused_from_previous_run": 9,
     "window_start": "2026-12-19T00:00:00+08:00",
-    "window_end": "2026-12-20T10:33:47.327231+08:00"
+    "window_end": "2026-12-20T11:00:08.607494+08:00"
   },
   "agent_stats": {
     "input": 94,
@@ -1484,42 +1484,6 @@
       "source": "鉅亨網"
     },
     {
-      "article_id": "6698962",
-      "title": "AI代理帶來新資安風險！Palo Alto與Okta今年分別大漲170%和160% 能否挺過下一波AI賣壓？",
-      "url": "https://news.cnyes.com/news/id/6698962",
-      "category": "美股雷達",
-      "published": "2026-12-19 10:40:06",
-      "published_ts": "2026-12-19T10:40:06+08:00",
-      "ai_points": [
-        "Palo Alto Networks(PANW-US)也漲逾4%，微軟(MSFT-US)收高2.95%至每股452.15美元。",
-        "Palo Alto與Okta今年分別大漲170%和160% 資安股今年已交出亮眼表現，Palo Alto Networks和Okta今年來分別上漲170%及160%…",
-        "花旗重申對微軟的「買進」評等，但將目標價從680美元下修至650美元，部分原因是近期Microsoft Office服務中斷後，分析師調整了預估。"
-      ],
-      "summary": "Palo Alto Networks(PANW-US)也漲逾4%，微軟(MSFT-US)收高2.95%至每股452.15美元。；Palo Alto與Okta今年分別大漲170%和160% 資安股今年已交出亮眼表現，Palo Alto Networks和Okta今年來分別上漲170%及160%…；花旗重申對微軟的「買進」評等，但將目標價從680美元下修至650美元，部分原因是近期Microsoft Office服務中斷後，分析師調整了預估。",
-      "sentiment": "混合",
-      "sectors": [
-        "AI／伺服器",
-        "國際股市"
-      ],
-      "stocks": [],
-      "highlights": [
-        "452.15美元",
-        "2.95%",
-        "680美元",
-        "650美元",
-        "170%",
-        "160%",
-        "4%",
-        "下修",
-        "大漲",
-        "上漲"
-      ],
-      "why": "",
-      "importance": 6.9,
-      "ai_source": "rule",
-      "source": "鉅亨網"
-    },
-    {
       "article_id": "6699100",
       "title": "AI股占散戶組合34% 年輕人最敢押！42檔AI股占標普500市值48% 買指數基金也躲不掉！",
       "url": "https://news.cnyes.com/news/id/6699100",
@@ -2192,6 +2156,42 @@
       "source": "鉅亨網"
     },
     {
+      "article_id": "6698962",
+      "title": "AI代理帶來新資安風險！Palo Alto與Okta今年分別大漲170%和160% 能否挺過下一波AI賣壓？",
+      "url": "https://news.cnyes.com/news/id/6698962",
+      "category": "美股雷達",
+      "published": "2026-12-19 10:40:06",
+      "published_ts": "2026-12-19T10:40:06+08:00",
+      "ai_points": [
+        "Palo Alto Networks(PANW-US)也漲逾4%，微軟(MSFT-US)收高2.95%至每股452.15美元。",
+        "Palo Alto與Okta今年分別大漲170%和160% 資安股今年已交出亮眼表現，Palo Alto Networks和Okta今年來分別上漲170%及160%…",
+        "花旗重申對微軟的「買進」評等，但將目標價從680美元下修至650美元，部分原因是近期Microsoft Office服務中斷後，分析師調整了預估。"
+      ],
+      "summary": "Palo Alto Networks(PANW-US)也漲逾4%，微軟(MSFT-US)收高2.95%至每股452.15美元。；Palo Alto與Okta今年分別大漲170%和160% 資安股今年已交出亮眼表現，Palo Alto Networks和Okta今年來分別上漲170%及160%…；花旗重申對微軟的「買進」評等，但將目標價從680美元下修至650美元，部分原因是近期Microsoft Office服務中斷後，分析師調整了預估。",
+      "sentiment": "混合",
+      "sectors": [
+        "AI／伺服器",
+        "國際股市"
+      ],
+      "stocks": [],
+      "highlights": [
+        "452.15美元",
+        "2.95%",
+        "680美元",
+        "650美元",
+        "170%",
+        "160%",
+        "4%",
+        "下修",
+        "大漲",
+        "上漲"
+      ],
+      "why": "",
+      "importance": 5.9,
+      "ai_source": "rule",
+      "source": "鉅亨網"
+    },
+    {
       "article_id": "6699113",
       "title": "Anthropic祭出重大AI安全限制！下一代Opus封鎖大模型預訓練研究 防止AI加速打造更強AI",
       "url": "https://news.cnyes.com/news/id/6699113",
@@ -2836,34 +2836,6 @@
       "source": "鉅亨網"
     },
     {
-      "article_id": "6699053",
-      "title": "甲骨文OpenAI資料中心進度受阻！天然氣管線二度延期、2027年5月啟用",
-      "url": "https://news.cnyes.com/news/id/6699053",
-      "category": "美股雷達",
-      "published": "2026-12-19 10:50:04",
-      "published_ts": "2026-12-19T10:50:04+08:00",
-      "ai_points": [
-        "甲骨文供OpenAI使用的新墨西哥州資料中心，專用天然氣管線Green Chile延至2027年5月17日啟用。",
-        "管線第二度延期，原訂2026年8月15日啟用，工程預計2027年1月28日動工、5月10日完工。",
-        "甲骨文( ORCL-US ) 為旗下位於美國新墨西哥州、供OpenAI使用的大型資料中心興建的天然氣管線，啟用時程再度延後3個月，恐進一步影響資料中心的營運進度。"
-      ],
-      "summary": "甲骨文供OpenAI使用的新墨西哥州資料中心，專用天然氣管線Green Chile延至2027年5月17日啟用。；管線第二度延期，原訂2026年8月15日啟用，工程預計2027年1月28日動工、5月10日完工。；甲骨文( ORCL-US ) 為旗下位於美國新墨西哥州、供OpenAI使用的大型資料中心興建的天然氣管線，啟用時程再度延後3個月，恐進一步影響資料中心的營運進度。",
-      "sentiment": "中性",
-      "sectors": [
-        "AI／伺服器",
-        "原物料／能源"
-      ],
-      "stocks": [],
-      "highlights": [
-        "資料中心",
-        "天然氣"
-      ],
-      "why": "",
-      "importance": 5.0,
-      "ai_source": "rule",
-      "source": "鉅亨網"
-    },
-    {
       "article_id": "6699160",
       "title": "梁杰財葬禮逾千人送別！家屬宣布成立公益機構、15歲嫌犯獲准返家",
       "url": "https://news.cnyes.com/news/id/6699160",
@@ -3352,6 +3324,34 @@
         "16倍",
         "8倍",
         "成長"
+      ],
+      "why": "",
+      "importance": 4.0,
+      "ai_source": "rule",
+      "source": "鉅亨網"
+    },
+    {
+      "article_id": "6699053",
+      "title": "甲骨文OpenAI資料中心進度受阻！天然氣管線二度延期、2027年5月啟用",
+      "url": "https://news.cnyes.com/news/id/6699053",
+      "category": "美股雷達",
+      "published": "2026-12-19 10:50:04",
+      "published_ts": "2026-12-19T10:50:04+08:00",
+      "ai_points": [
+        "甲骨文供OpenAI使用的新墨西哥州資料中心，專用天然氣管線Green Chile延至2027年5月17日啟用。",
+        "管線第二度延期，原訂2026年8月15日啟用，工程預計2027年1月28日動工、5月10日完工。",
+        "甲骨文( ORCL-US ) 為旗下位於美國新墨西哥州、供OpenAI使用的大型資料中心興建的天然氣管線，啟用時程再度延後3個月，恐進一步影響資料中心的營運進度。"
+      ],
+      "summary": "甲骨文供OpenAI使用的新墨西哥州資料中心，專用天然氣管線Green Chile延至2027年5月17日啟用。；管線第二度延期，原訂2026年8月15日啟用，工程預計2027年1月28日動工、5月10日完工。；甲骨文( ORCL-US ) 為旗下位於美國新墨西哥州、供OpenAI使用的大型資料中心興建的天然氣管線，啟用時程再度延後3個月，恐進一步影響資料中心的營運進度。",
+      "sentiment": "中性",
+      "sectors": [
+        "AI／伺服器",
+        "原物料／能源"
+      ],
+      "stocks": [],
+      "highlights": [
+        "資料中心",
+        "天然氣"
       ],
       "why": "",
       "importance": 4.0,
