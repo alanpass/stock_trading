@@ -2,9 +2,9 @@
   "schema_version": 1,
   "report_type": "finance_info_public",
   "report_date": "2026-12-20",
-  "updated_at": "2026-12-20T10:29:48+08:00",
-  "finished_at": "2026-12-20T10:29:54+08:00",
-  "published_at": "2026-12-20T10:29:54+08:00",
+  "updated_at": "2026-12-20T10:33:42+08:00",
+  "finished_at": "2026-12-20T10:33:47+08:00",
+  "published_at": "2026-12-20T10:33:48+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -18,7 +18,7 @@
   "news_count": 94,
   "earnings_count": 23,
   "news_digest": {
-    "generated_at": "2026-12-20T10:29:48+08:00",
+    "generated_at": "2026-12-20T10:33:42+08:00",
     "headline": "最近 2 天共整理 94 則財經新聞：利多 36、利空 29、中性 15、混合 14；討論度最高的產業：AI／伺服器、半導體、地緣／政策。",
     "stats": {
       "total": 94,
@@ -303,7 +303,7 @@
     }
   },
   "earnings_digest": {
-    "generated_at": "2026-12-20T10:29:48+08:00",
+    "generated_at": "2026-12-20T10:33:42+08:00",
     "days": 5,
     "total": 23,
     "利多": 8,
@@ -552,7 +552,7 @@
     "source_method": "api",
     "reused_from_previous_run": 9,
     "window_start": "2026-12-19T00:00:00+08:00",
-    "window_end": "2026-12-20T10:29:54.264527+08:00"
+    "window_end": "2026-12-20T10:33:47.327231+08:00"
   },
   "agent_stats": {
     "input": 94,
