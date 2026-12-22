@@ -2,9 +2,9 @@
   "schema_version": 1,
   "report_type": "finance_info_public",
   "report_date": "2026-12-22",
-  "updated_at": "2026-12-22T18:00:03+08:00",
-  "finished_at": "2026-12-22T18:01:17+08:00",
-  "published_at": "2026-12-22T18:01:17+08:00",
+  "updated_at": "2026-12-22T18:04:11+08:00",
+  "finished_at": "2026-12-22T18:04:26+08:00",
+  "published_at": "2026-12-22T18:04:26+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -18,7 +18,7 @@
   "news_count": 284,
   "earnings_count": 22,
   "news_digest": {
-    "generated_at": "2026-12-22T18:00:03+08:00",
+    "generated_at": "2026-12-22T18:04:11+08:00",
     "headline": "最近 2 天共整理 284 則財經新聞：利多 117、利空 59、中性 68、混合 40；討論度最高的產業：AI／伺服器、半導體、國際股市。",
     "stats": {
       "total": 284,
@@ -299,7 +299,7 @@
     }
   },
   "earnings_digest": {
-    "generated_at": "2026-12-22T18:00:03+08:00",
+    "generated_at": "2026-12-22T18:04:11+08:00",
     "days": 5,
     "total": 22,
     "利多": 6,
@@ -550,9 +550,9 @@
       "future": 25
     },
     "source_method": "api",
-    "reused_from_previous_run": 6,
+    "reused_from_previous_run": 33,
     "window_start": "2026-12-21T00:00:00+08:00",
-    "window_end": "2026-12-22T18:00:19.056725+08:00"
+    "window_end": "2026-12-22T18:04:25.748379+08:00"
   },
   "agent_stats": {
     "input": 284,
@@ -1092,43 +1092,6 @@
       ],
       "why": "",
       "importance": 8.5,
-      "ai_source": "rule",
-      "source": "鉅亨網"
-    },
-    {
-      "article_id": "6701088",
-      "title": "美眾院壓倒性通過「縮水版」晶片禁令！更狠的還在後頭？",
-      "url": "https://news.cnyes.com/news/id/6701088",
-      "category": "美股雷達",
-      "published": "2026-12-22 12:02:44",
-      "published_ts": "2026-12-22T12:02:44+08:00",
-      "ai_points": [
-        "美國眾院331票0反對通過對中晶片出口管制法案，法案已送川普，白宮未表態否決。",
-        "輝達、ASML等半導體業者承壓 此次國會通過的法案整合《AI 監督法案》(AI Overwatch Act)…",
-        "週一美股收盤，艾司摩爾下跌 1.8%，科林研發與應用材料分別下跌約 3.1% 和 3.2%，輝達則小漲 0.16%，收每股 141.44 美元。"
-      ],
-      "summary": "美國眾院331票0反對通過對中晶片出口管制法案，法案已送川普，白宮未表態否決。；輝達、ASML等半導體業者承壓 此次國會通過的法案整合《AI 監督法案》(AI Overwatch Act)…；週一美股收盤，艾司摩爾下跌 1.8%，科林研發與應用材料分別下跌約 3.1% 和 3.2%，輝達則小漲 0.16%，收每股 141.44 美元。",
-      "sentiment": "混合",
-      "sectors": [
-        "半導體",
-        "AI／伺服器",
-        "地緣／政策"
-      ],
-      "stocks": [],
-      "highlights": [
-        "141.44 美元",
-        "0.16%",
-        "1.8%",
-        "3.1%",
-        "3.2%",
-        "出口管制",
-        "半導體",
-        "輝達",
-        "下跌",
-        "晶片"
-      ],
-      "why": "",
-      "importance": 8.3,
       "ai_source": "rule",
       "source": "鉅亨網"
     },
@@ -2520,6 +2483,43 @@
       "source": "鉅亨網"
     },
     {
+      "article_id": "6701088",
+      "title": "美眾院壓倒性通過「縮水版」晶片禁令！更狠的還在後頭？",
+      "url": "https://news.cnyes.com/news/id/6701088",
+      "category": "美股雷達",
+      "published": "2026-12-22 12:02:44",
+      "published_ts": "2026-12-22T12:02:44+08:00",
+      "ai_points": [
+        "美國眾院331票0反對通過對中晶片出口管制法案，法案已送川普，白宮未表態否決。",
+        "輝達、ASML等半導體業者承壓 此次國會通過的法案整合《AI 監督法案》(AI Overwatch Act)…",
+        "週一美股收盤，艾司摩爾下跌 1.8%，科林研發與應用材料分別下跌約 3.1% 和 3.2%，輝達則小漲 0.16%，收每股 141.44 美元。"
+      ],
+      "summary": "美國眾院331票0反對通過對中晶片出口管制法案，法案已送川普，白宮未表態否決。；輝達、ASML等半導體業者承壓 此次國會通過的法案整合《AI 監督法案》(AI Overwatch Act)…；週一美股收盤，艾司摩爾下跌 1.8%，科林研發與應用材料分別下跌約 3.1% 和 3.2%，輝達則小漲 0.16%，收每股 141.44 美元。",
+      "sentiment": "混合",
+      "sectors": [
+        "半導體",
+        "AI／伺服器",
+        "地緣／政策"
+      ],
+      "stocks": [],
+      "highlights": [
+        "141.44 美元",
+        "0.16%",
+        "1.8%",
+        "3.1%",
+        "3.2%",
+        "出口管制",
+        "半導體",
+        "輝達",
+        "下跌",
+        "晶片"
+      ],
+      "why": "",
+      "importance": 7.3,
+      "ai_source": "rule",
+      "source": "鉅亨網"
+    },
+    {
       "article_id": "6701512",
       "title": "《價值型投資 最新產業研究報告》祥碩--主機板補貨帶動回升，新晶片組等出貨",
       "url": "https://news.cnyes.com/news/id/6701512",
@@ -2814,7 +2814,7 @@
       "article_id": "6700769",
       "title": "鉅亨速報 - Factset 最新調查：Smithfield Foods, Inc.SFD-US的目標價調升至22元，幅度約4.76%",
       "url": "https://news.cnyes.com/news/id/6700769",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-21 20:15:22",
       "published_ts": "2026-12-21T20:15:22+08:00",
       "ai_points": [
@@ -2844,7 +2844,7 @@
       "article_id": "6700770",
       "title": "鉅亨速報 - Factset 最新調查：利安德巴塞爾工業公司LYB-US的目標價調降至66元，幅度約4.35%",
       "url": "https://news.cnyes.com/news/id/6700770",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-21 20:15:25",
       "published_ts": "2026-12-21T20:15:25+08:00",
       "ai_points": [
@@ -2878,7 +2878,7 @@
       "article_id": "6700773",
       "title": "鉅亨速報 - Factset 最新調查：Madison Air Solutions Corp. Class AMAIR-US的目標價調升至32元，幅度約3.23%",
       "url": "https://news.cnyes.com/news/id/6700773",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-21 20:15:33",
       "published_ts": "2026-12-21T20:15:33+08:00",
       "ai_points": [
@@ -2908,7 +2908,7 @@
       "article_id": "6700964",
       "title": "鉅亨速報 - Factset 最新調查：洛基特集團RKT-US的目標價調升至16.5元，幅度約3.13%",
       "url": "https://news.cnyes.com/news/id/6700964",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 00:15:26",
       "published_ts": "2026-12-22T00:15:26+08:00",
       "ai_points": [
@@ -2940,7 +2940,7 @@
       "article_id": "6700965",
       "title": "鉅亨速報 - Factset 最新調查：Pearson plc - ADRPSO-US的目標價調降至16.76元，幅度約3.5%",
       "url": "https://news.cnyes.com/news/id/6700965",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 00:15:28",
       "published_ts": "2026-12-22T00:15:28+08:00",
       "ai_points": [
@@ -3740,47 +3740,10 @@
       "source": "鉅亨網"
     },
     {
-      "article_id": "6700137",
-      "title": "網路泡沫時代罕見背離再現！法興警告：AI狂潮掩蓋美股真實波動 2027下半年恐迎波動高峰",
-      "url": "https://news.cnyes.com/news/id/6700137",
-      "category": "美股雷達",
-      "published": "2026-12-21 18:00:05",
-      "published_ts": "2026-12-21T18:00:05+08:00",
-      "ai_points": [
-        "目前美股個股波動率與獲利基本面脫節，科技與能源分化、相關性回升，若風險切換恐引發跨產業同步下跌。",
-        "從盤面數據來看，截至上周四(17日)，標普500指數年內尚未出現單日漲跌幅觸及或超過5%的極端行情，但單日漲跌幅介於2.5%至5%的交易日，貢獻了年內超過三分之一的市場收益率方差…",
-        "該行股票策略團隊預測，2027年全球AI相關資本支出將年增66%，規模達到約1.5兆美元，其中大型雲端運算巨頭新增資本開支的20%至30%，需依賴債務融資或股權融資來籌措資金。"
-      ],
-      "summary": "目前美股個股波動率與獲利基本面脫節，科技與能源分化、相關性回升，若風險切換恐引發跨產業同步下跌。；從盤面數據來看，截至上周四(17日)，標普500指數年內尚未出現單日漲跌幅觸及或超過5%的極端行情，但單日漲跌幅介於2.5%至5%的交易日，貢獻了年內超過三分之一的市場收益率方差…；該行股票策略團隊預測，2027年全球AI相關資本支出將年增66%，規模達到約1.5兆美元，其中大型雲端運算巨頭新增資本開支的20%至30%，需依賴債務融資或股權融資來籌措資金。",
-      "sentiment": "利空",
-      "sectors": [
-        "AI／伺服器",
-        "國際股市",
-        "總體經濟"
-      ],
-      "stocks": [],
-      "highlights": [
-        "2.5%",
-        "1.5兆",
-        "66%",
-        "20%",
-        "30%",
-        "5%",
-        "增資",
-        "獲利",
-        "回升",
-        "下跌"
-      ],
-      "why": "",
-      "importance": 6.6,
-      "ai_source": "rule",
-      "source": "鉅亨網"
-    },
-    {
       "article_id": "6700771",
       "title": "鉅亨速報 - Factset 最新調查：國際航空集團IAG-US的目標價調降至23元，幅度約4.17%",
       "url": "https://news.cnyes.com/news/id/6700771",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-21 20:15:28",
       "published_ts": "2026-12-21T20:15:28+08:00",
       "ai_points": [
@@ -3816,7 +3779,7 @@
       "article_id": "6700772",
       "title": "鉅亨速報 - Factset 最新調查：泰尼特健保THC-US的目標價調升至320元，幅度約4.58%",
       "url": "https://news.cnyes.com/news/id/6700772",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-21 20:15:30",
       "published_ts": "2026-12-21T20:15:30+08:00",
       "ai_points": [
@@ -3848,7 +3811,7 @@
       "article_id": "6700777",
       "title": "鉅亨速報 - Factset 最新調查：Oruka Therapeutics, Inc.ORKA-US的目標價調升至172.5元，幅度約4.55%",
       "url": "https://news.cnyes.com/news/id/6700777",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-21 20:15:36",
       "published_ts": "2026-12-21T20:15:36+08:00",
       "ai_points": [
@@ -3878,7 +3841,7 @@
       "article_id": "6700870",
       "title": "鉅亨速報 - Factset 最新調查：斯必克科技SPXC-US的目標價調降至200元，幅度約6.98%",
       "url": "https://news.cnyes.com/news/id/6700870",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-21 22:15:24",
       "published_ts": "2026-12-21T22:15:24+08:00",
       "ai_points": [
@@ -3910,7 +3873,7 @@
       "article_id": "6701008",
       "title": "鉅亨速報 - Factset 最新調查：達登餐廳DRI-US的目標價調升至265元，幅度約4.95%",
       "url": "https://news.cnyes.com/news/id/6701008",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 02:15:23",
       "published_ts": "2026-12-22T02:15:23+08:00",
       "ai_points": [
@@ -6086,7 +6049,7 @@
       "article_id": "6700774",
       "title": "鉅亨速報 - Factset 最新調查：Applovin Corp - Class AAPP-US的目標價調升至500元，幅度約3.09%",
       "url": "https://news.cnyes.com/news/id/6700774",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-21 20:15:34",
       "published_ts": "2026-12-21T20:15:34+08:00",
       "ai_points": [
@@ -6287,7 +6250,7 @@
       "article_id": "6700776",
       "title": "鉅亨速報 - Factset 最新調查：莫德納MRNA-US的目標價調升至170元，幅度約3.03%",
       "url": "https://news.cnyes.com/news/id/6700776",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-21 20:15:35",
       "published_ts": "2026-12-21T20:15:35+08:00",
       "ai_points": [
@@ -6607,6 +6570,43 @@
       "source": "鉅亨網"
     },
     {
+      "article_id": "6700137",
+      "title": "網路泡沫時代罕見背離再現！法興警告：AI狂潮掩蓋美股真實波動 2027下半年恐迎波動高峰",
+      "url": "https://news.cnyes.com/news/id/6700137",
+      "category": "美股雷達",
+      "published": "2026-12-21 18:00:05",
+      "published_ts": "2026-12-21T18:00:05+08:00",
+      "ai_points": [
+        "目前美股個股波動率與獲利基本面脫節，科技與能源分化、相關性回升，若風險切換恐引發跨產業同步下跌。",
+        "從盤面數據來看，截至上周四(17日)，標普500指數年內尚未出現單日漲跌幅觸及或超過5%的極端行情，但單日漲跌幅介於2.5%至5%的交易日，貢獻了年內超過三分之一的市場收益率方差…",
+        "該行股票策略團隊預測，2027年全球AI相關資本支出將年增66%，規模達到約1.5兆美元，其中大型雲端運算巨頭新增資本開支的20%至30%，需依賴債務融資或股權融資來籌措資金。"
+      ],
+      "summary": "目前美股個股波動率與獲利基本面脫節，科技與能源分化、相關性回升，若風險切換恐引發跨產業同步下跌。；從盤面數據來看，截至上周四(17日)，標普500指數年內尚未出現單日漲跌幅觸及或超過5%的極端行情，但單日漲跌幅介於2.5%至5%的交易日，貢獻了年內超過三分之一的市場收益率方差…；該行股票策略團隊預測，2027年全球AI相關資本支出將年增66%，規模達到約1.5兆美元，其中大型雲端運算巨頭新增資本開支的20%至30%，需依賴債務融資或股權融資來籌措資金。",
+      "sentiment": "利空",
+      "sectors": [
+        "AI／伺服器",
+        "國際股市",
+        "總體經濟"
+      ],
+      "stocks": [],
+      "highlights": [
+        "2.5%",
+        "1.5兆",
+        "66%",
+        "20%",
+        "30%",
+        "5%",
+        "增資",
+        "獲利",
+        "回升",
+        "下跌"
+      ],
+      "why": "",
+      "importance": 5.6,
+      "ai_source": "rule",
+      "source": "鉅亨網"
+    },
+    {
       "article_id": "6700908",
       "title": "讓AI替你炒股？Robinhood開放Grok自己下單 券商警告：最慘恐賠光本金",
       "url": "https://news.cnyes.com/news/id/6700908",
@@ -6728,7 +6728,7 @@
       "article_id": "6701523",
       "title": "賣壓沉重台股月線繳械 外資提款158億、三大法人賣超191.27億元",
       "url": "https://news.cnyes.com/news/id/6701523",
-      "category": "tw_stock",
+      "category": "台股新聞",
       "published": "2026-12-22 15:02:22",
       "published_ts": "2026-12-22T15:02:22+08:00",
       "ai_points": [
@@ -7464,7 +7464,7 @@
       "article_id": "6700681",
       "title": "特色家禽調理食品廠元進莊IPO案暫訂每股43元上櫃",
       "url": "https://news.cnyes.com/news/id/6700681",
-      "category": "tw_stock",
+      "category": "台股新聞",
       "published": "2026-12-21 18:51:15",
       "published_ts": "2026-12-21T18:51:15+08:00",
       "ai_points": [
@@ -7835,7 +7835,7 @@
       "article_id": "6701400",
       "title": "盤中速報 - 集中市場加權指數下跌-794.3點至38726.39點，跌幅2.01%",
       "url": "https://news.cnyes.com/news/id/6701400",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-22 12:14:21",
       "published_ts": "2026-12-22T12:14:21+08:00",
       "ai_points": [
@@ -8938,7 +8938,7 @@
       "article_id": "6700887",
       "title": "盤中速報 - Alphabet公司(C)(GOOG-US)大漲5.02%，報292.59美元",
       "url": "https://news.cnyes.com/news/id/6700887",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-21 22:49:19",
       "published_ts": "2026-12-21T22:49:19+08:00",
       "ai_points": [
@@ -8974,7 +8974,7 @@
       "article_id": "6700888",
       "title": "盤中速報 - Alphabet公司(A)(GOOGL-US)大漲5%，報296.62美元",
       "url": "https://news.cnyes.com/news/id/6700888",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-21 22:49:20",
       "published_ts": "2026-12-21T22:49:20+08:00",
       "ai_points": [
@@ -9010,7 +9010,7 @@
       "article_id": "6700913",
       "title": "盤中速報 - 科磊(KLAC-US)大跌5.09%，報145.04美元",
       "url": "https://news.cnyes.com/news/id/6700913",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-21 23:17:41",
       "published_ts": "2026-12-21T23:17:41+08:00",
       "ai_points": [
@@ -9046,7 +9046,7 @@
       "article_id": "6700914",
       "title": "盤中速報 - 應用材料(AMAT-US)大跌5.01%，報311.81美元",
       "url": "https://news.cnyes.com/news/id/6700914",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-21 23:18:30",
       "published_ts": "2026-12-21T23:18:30+08:00",
       "ai_points": [
@@ -9082,7 +9082,7 @@
       "article_id": "6700915",
       "title": "盤中速報 - 科林研發(LRCX-US)大跌5.01%，報187.3美元",
       "url": "https://news.cnyes.com/news/id/6700915",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-21 23:18:50",
       "published_ts": "2026-12-21T23:18:50+08:00",
       "ai_points": [
@@ -9118,7 +9118,7 @@
       "article_id": "6700916",
       "title": "盤中速報 - 安可(AMKR-US)大跌5.01%，報31.49美元",
       "url": "https://news.cnyes.com/news/id/6700916",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-21 23:20:42",
       "published_ts": "2026-12-21T23:20:42+08:00",
       "ai_points": [
@@ -9154,7 +9154,7 @@
       "article_id": "6700917",
       "title": "盤中速報 - 和康電訊(MTSI-US)大跌5.08%，報258美元",
       "url": "https://news.cnyes.com/news/id/6700917",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-21 23:21:44",
       "published_ts": "2026-12-21T23:21:44+08:00",
       "ai_points": [
@@ -9190,7 +9190,7 @@
       "article_id": "6701005",
       "title": "盤中速報 - 目標百貨(TGT-US)大跌5.01%，報158.48美元",
       "url": "https://news.cnyes.com/news/id/6701005",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 02:14:56",
       "published_ts": "2026-12-22T02:14:56+08:00",
       "ai_points": [
@@ -9226,7 +9226,7 @@
       "article_id": "6701032",
       "title": "盤中速報 - 科斯塔集團(CSGP-US)大漲5.17%，報32.04美元",
       "url": "https://news.cnyes.com/news/id/6701032",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 04:00:15",
       "published_ts": "2026-12-22T04:00:15+08:00",
       "ai_points": [
@@ -9262,7 +9262,7 @@
       "article_id": "6701047",
       "title": "盤中速報 - 福特汽車(F-US)大漲5.1%，報12.47美元",
       "url": "https://news.cnyes.com/news/id/6701047",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 04:45:14",
       "published_ts": "2026-12-22T04:45:14+08:00",
       "ai_points": [
@@ -9298,7 +9298,7 @@
       "article_id": "6701247",
       "title": "盤中速報 - 櫃買市場加權指數上漲6.28點至311.08點，漲幅2.06%",
       "url": "https://news.cnyes.com/news/id/6701247",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-22 09:46:02",
       "published_ts": "2026-12-22T09:46:02+08:00",
       "ai_points": [
@@ -9339,7 +9339,7 @@
       "article_id": "6701348",
       "title": "國巨部分雲端資料庫疑遭入侵 未發現個資外洩估營運無重大影響",
       "url": "https://news.cnyes.com/news/id/6701348",
-      "category": "tw_stock",
+      "category": "台股新聞",
       "published": "2026-12-22 11:28:29",
       "published_ts": "2026-12-22T11:28:29+08:00",
       "ai_points": [
