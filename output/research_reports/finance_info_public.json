@@ -2,9 +2,9 @@
   "schema_version": 1,
   "report_type": "finance_info_public",
   "report_date": "2026-12-23",
-  "updated_at": "2026-12-23T17:59:01+08:00",
-  "finished_at": "2026-12-23T17:59:23+08:00",
-  "published_at": "2026-12-23T17:59:24+08:00",
+  "updated_at": "2026-12-23T18:00:03+08:00",
+  "finished_at": "2026-12-23T18:01:46+08:00",
+  "published_at": "2026-12-23T18:01:46+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -16,9 +16,9 @@
   ],
   "stale": false,
   "news_count": 328,
-  "earnings_count": 11,
+  "earnings_count": 22,
   "news_digest": {
-    "generated_at": "2026-12-23T17:59:01+08:00",
+    "generated_at": "2026-12-23T18:00:03+08:00",
     "headline": "最近 2 天共整理 328 則財經新聞：利多 119、利空 108、中性 59、混合 42；討論度最高的產業：AI／伺服器、半導體、國際股市。",
     "stats": {
       "total": 328,
@@ -305,113 +305,169 @@
     }
   },
   "earnings_digest": {
-    "generated_at": "2026-12-23T17:59:01+08:00",
+    "generated_at": "2026-12-23T18:00:03+08:00",
     "days": 5,
-    "total": 11,
-    "利多": 0,
-    "利空": 0,
+    "total": 22,
+    "利多": 5,
+    "利空": 1,
     "中性": 0,
-    "混合": 11,
+    "混合": 16,
     "stats": {
-      "total": 11,
-      "利多": 0,
-      "利空": 0,
+      "total": 22,
+      "利多": 5,
+      "利空": 1,
       "中性": 0,
-      "混合": 11
+      "混合": 16
     },
-    "headline": "最近 5 天共 11 場法說會備忘錄：利多 0、利空 0、中性 0、混合 11；集中產業：AI／伺服器、半導體、原物料／能源。",
+    "headline": "最近 5 天共 22 場法說會備忘錄：利多 5、利空 1、中性 0、混合 16；集中產業：AI／伺服器、綠能／重電、總體經濟。",
     "key_points": [
       {
-        "title": "6217",
-        "point": "營運摘要 營收持續擴張 ：中探針（ 6217 ）2026 前三季累計營業收入達 34.62 億 元（ 3,461,962 仟元 ），已達 2025 全年營收（ 36.99 億 元）之 94% 水準…",
-        "sentiment": "混合",
-        "url": "https://blog.fugle.tw/post/earnings-call-6217-2026-12-21",
+        "title": "8942",
+        "point": "營運摘要 營運財務概況 ：森鉅（ 8942 ）2026 前三季合併營業收入為 21.93 億 元，營業毛利為 3.78 億 元，平均毛利率為 17.2%。",
+        "sentiment": "利多",
+        "url": "https://blog.fugle.tw/post/earnings-call-8942-2026-12-22",
         "highlights": [
-          "34.62 億",
-          "36.99 億",
-          "6217",
-          "94%",
-          "30%",
-          "營收"
-        ]
-      },
-      {
-        "title": "3379",
-        "point": "營運摘要 營運概況與營收獲利 ：彬台 ( 3379 ) 2026 年營運表現相對辛苦，主要受到 2025 年第四季專案結案高度集中、整體基期偏高所影響。",
-        "sentiment": "混合",
-        "url": "https://blog.fugle.tw/post/earnings-call-3379-2026-12-21",
-        "highlights": [
-          "5.82 億元",
-          "-45%",
-          "3379",
-          "法說",
+          "21.93 億",
+          "3.78 億",
+          "17.2%",
+          "8942",
           "營收",
           "指引"
         ]
       },
       {
-        "title": "6523",
-        "point": "營運摘要 營收與獲利表現 ：達爾膚 6523 2026 前三季累計合併營收為 7.62 億元 （761,581 千元），年減 15%。",
-        "sentiment": "混合",
-        "url": "https://blog.fugle.tw/post/earnings-call-6523-2026-12-21",
+        "title": "1710",
+        "point": "營運摘要 營運與獲利走勢 ： 1710 2026 前三季兩岸合併營收達 182.3 億元 ，歸屬東聯合併損益為 1.8 億元 ，EPS 為 0.20 元 。",
+        "sentiment": "利多",
+        "url": "https://blog.fugle.tw/post/earnings-call-1710-2026-12-22",
         "highlights": [
-          "7.62 億元",
-          "5.00 億元",
-          "-15%",
-          "+30%",
-          "營收年增",
-          "6523"
+          "182.3 億元",
+          "1.8 億元",
+          "0.20 元",
+          "1710",
+          "70%",
+          "80%"
         ]
       },
       {
-        "title": "6222",
-        "point": "營運摘要 營運現況 ：立軒( 6222 ) 轉型聚焦不動產開發核心事業。",
-        "sentiment": "混合",
-        "url": "https://blog.fugle.tw/post/earnings-call-6222-2026-12-21",
+        "title": "8349",
+        "point": "營運摘要 營收與獲利表現 ：恒耀國際 ( 8349 ) 2026Q3 合併營收達 NT$ 3,181 百萬 (QoQ +5% )，毛利率為 19.5% (QoQ -194 bp )…",
+        "sentiment": "利多",
+        "url": "https://blog.fugle.tw/post/earnings-call-8349-2026-12-22",
         "highlights": [
-          "30.1 億元",
-          "168 萬元",
-          "257 萬元",
-          "90.4%",
-          "6222",
-          "不動產"
+          "-194 bp",
+          "19.5%",
+          "5 美元",
+          "4 美元",
+          "8349",
+          "+5%"
         ]
       },
       {
-        "title": "6199",
-        "point": "營運摘要 6199 成立於 1993 年 4 月 3 日，目前股本約 6.18 億元 （ 617,600,180 元 ），董事長為李振寬。",
-        "sentiment": "混合",
-        "url": "https://blog.fugle.tw/post/earnings-call-6199-2026-12-21",
+        "title": "3018",
+        "point": "營運摘要 營運現況與財務趨勢 ：隆銘綠能（ 3018 ） 2026 前三季 合併營收為新臺幣 2.33 億元 （ 233,402 仟元 ）…",
+        "sentiment": "利空",
+        "url": "https://blog.fugle.tw/post/earnings-call-3018-2026-12-22",
         "highlights": [
-          "617,600,180 元",
-          "5,259 萬元",
-          "6.18 億元",
-          "564.29%",
-          "6199",
+          "2.33 億元",
+          "1.82 億元",
+          "-2.42 元",
+          "3018",
+          "EPS",
           "營收"
         ]
       },
       {
-        "title": "4416",
-        "point": "營運摘要 財務概況 ：三圓( 4416 ) 公布 2026 前三季 累計營運數據，合併營業收入達 30 億 2,279 萬元 ，營業毛利為 12 億 8,872 萬元 …",
+        "title": "3629",
+        "point": "營運摘要 營運成果與獲利表現 ：地心引力 ( 3629 ) 2026 前三季 合併營收為 2,908 萬元 （ 29,080 千元 ）…",
         "sentiment": "混合",
-        "url": "https://blog.fugle.tw/post/earnings-call-4416-2026-12-21",
+        "url": "https://blog.fugle.tw/post/earnings-call-3629-2026-12-22",
         "highlights": [
-          "2,279 萬元",
-          "8,872 萬元",
-          "6,603 萬元",
-          "5,676 萬元",
-          "30 億",
-          "12 億"
+          "2,908 萬元",
+          "2,721 萬元",
+          "3629",
+          "營收",
+          "指引",
+          "獲利"
+        ]
+      },
+      {
+        "title": "8096",
+        "point": "營運摘要 營運概況與獲利走勢 ： 8096 2025 年度毛利率為 3.62% 、營業利益率為 1.30% 、稅後淨利率為 0.38% 。",
+        "sentiment": "利多",
+        "url": "https://blog.fugle.tw/post/earnings-call-8096-2026-12-22",
+        "highlights": [
+          "3.62%",
+          "1.30%",
+          "0.38%",
+          "3.5%",
+          "4.0%",
+          "8096"
         ]
       }
     ],
-    "bullish": [],
-    "bearish": [],
+    "bullish": [
+      {
+        "theme": "8942",
+        "reason": "展望與指引 營運目標預測 ：隨著北美半掛車客戶拉貨動能自 2026 年 10 月逐步回暖，管理階層預期 2027 年整體…",
+        "sectors": [],
+        "url": "https://blog.fugle.tw/post/earnings-call-8942-2026-12-22"
+      },
+      {
+        "theme": "1710",
+        "reason": "展望與指引 產能開工率與檢修規劃 ： 台灣林園廠 ：開工率約 70% - 80%",
+        "sectors": [],
+        "url": "https://blog.fugle.tw/post/earnings-call-1710-2026-12-22"
+      },
+      {
+        "theme": "8349",
+        "reason": "展望與指引 越南廠營收與損益兩平目標 ： 越南廠一期單月產能設計為 2,000 噸 ，平均產品單價達 5 美元/kg (…",
+        "sectors": [],
+        "url": "https://blog.fugle.tw/post/earnings-call-8349-2026-12-22"
+      },
+      {
+        "theme": "8096",
+        "reason": "展望與指引 毛利率指引 ：預期 2027 年度全年度毛利率將落在 3.5% 至 4.0% 之間，季度波動將較 2026 …",
+        "sectors": [],
+        "url": "https://blog.fugle.tw/post/earnings-call-8096-2026-12-22"
+      }
+    ],
+    "bearish": [
+      {
+        "theme": "3018",
+        "reason": "展望與指引 營造景氣評估 ：引述台灣經濟研究院報告，2027 年度中央政府公共建設預算持續擴張，加上科技業廠房陸續進入施…",
+        "sectors": [
+          "綠能／重電",
+          "總體經濟"
+        ],
+        "url": "https://blog.fugle.tw/post/earnings-call-3018-2026-12-22"
+      }
+    ],
     "sector_heat": [
       {
         "sector": "AI／伺服器",
+        "count": 3,
+        "利多": 0,
+        "利空": 0,
+        "tone": "中性"
+      },
+      {
+        "sector": "綠能／重電",
         "count": 2,
+        "利多": 0,
+        "利空": 1,
+        "tone": "偏空"
+      },
+      {
+        "sector": "總體經濟",
+        "count": 1,
+        "利多": 0,
+        "利空": 1,
+        "tone": "偏空"
+      },
+      {
+        "sector": "記憶體",
+        "count": 1,
         "利多": 0,
         "利空": 0,
         "tone": "中性"
@@ -445,13 +501,6 @@
         "tone": "中性"
       },
       {
-        "sector": "綠能／重電",
-        "count": 1,
-        "利多": 0,
-        "利空": 0,
-        "tone": "中性"
-      },
-      {
         "sector": "匯率",
         "count": 1,
         "利多": 0,
@@ -461,9 +510,9 @@
     ],
     "watch_items": [],
     "risks": [
-      "毛利率下滑。風險",
-      "虧損。風險",
-      "降價"
+      "風險",
+      "虧損",
+      "營收減少。放緩。虧損"
     ],
     "generated_by": "rule",
     "llm": {
@@ -482,17 +531,17 @@
       "future": 29
     },
     "source_method": "api",
-    "reused_from_previous_run": 10,
+    "reused_from_previous_run": 52,
     "window_start": "2026-12-22T00:00:00+08:00",
-    "window_end": "2026-12-23T17:59:23.053771+08:00"
+    "window_end": "2026-12-23T18:00:16.548964+08:00"
   },
   "agent_stats": {
     "input": 328,
     "after_dedupe": 328,
     "ai_cached": 0,
-    "seconds": 0.6,
+    "seconds": 0.5,
     "earnings": {
-      "total": 11,
+      "total": 22,
       "ai_cached": 0,
       "seconds": 0.0
     }
@@ -1660,7 +1709,7 @@
       "article_id": "6702481",
       "title": "鉅亨速報 - Factset 最新調查：頎邦(6147-TW)目標價調升至300元，幅度約5.26%",
       "url": "https://news.cnyes.com/news/id/6702481",
-      "category": "anue_live",
+      "category": "台股",
       "published": "2026-12-23 12:10:24",
       "published_ts": "2026-12-23T12:10:24+08:00",
       "ai_points": [
@@ -2257,7 +2306,7 @@
       "article_id": "6702600",
       "title": "鉅亨速報 - Factset 最新調查：信驊(5274-TW)目標價調降至19200元，幅度約4%",
       "url": "https://news.cnyes.com/news/id/6702600",
-      "category": "anue_live",
+      "category": "台股",
       "published": "2026-12-23 14:10:25",
       "published_ts": "2026-12-23T14:10:25+08:00",
       "ai_points": [
@@ -3303,7 +3352,7 @@
       "article_id": "6701791",
       "title": "鉅亨速報 - Factset 最新調查：Leonardo DRS Inc.DRS-US的目標價調降至51元，幅度約3.77%",
       "url": "https://news.cnyes.com/news/id/6701791",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 20:18:16",
       "published_ts": "2026-12-22T20:18:16+08:00",
       "ai_points": [
@@ -3338,7 +3387,7 @@
       "article_id": "6701795",
       "title": "鉅亨速報 - Factset 最新調查：PETROLEO BRASIPBR.A-US的目標價調降至21.2元，幅度約3.42%",
       "url": "https://news.cnyes.com/news/id/6701795",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 20:18:21",
       "published_ts": "2026-12-22T20:18:21+08:00",
       "ai_points": [
@@ -4215,7 +4264,7 @@
       "article_id": "6701789",
       "title": "鉅亨速報 - Factset 最新調查：黑莓BB-US的目標價調升至11.25元，幅度約18.42%",
       "url": "https://news.cnyes.com/news/id/6701789",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 20:18:12",
       "published_ts": "2026-12-22T20:18:12+08:00",
       "ai_points": [
@@ -4254,7 +4303,7 @@
       "article_id": "6701790",
       "title": "鉅亨速報 - Factset 最新調查：Rocket Lab USA IncRKLB-US的目標價調升至100元，幅度約5.26%",
       "url": "https://news.cnyes.com/news/id/6701790",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 20:18:14",
       "published_ts": "2026-12-22T20:18:14+08:00",
       "ai_points": [
@@ -5286,7 +5335,7 @@
       "article_id": "6701788",
       "title": "鉅亨速報 - Factset 最新調查：拉斯維加斯金沙集團LVS-US的目標價調降至45.4元，幅度約3.4%",
       "url": "https://news.cnyes.com/news/id/6701788",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 20:18:11",
       "published_ts": "2026-12-22T20:18:11+08:00",
       "ai_points": [
@@ -5320,7 +5369,7 @@
       "article_id": "6701793",
       "title": "鉅亨速報 - Factset 最新調查：CoreWeave, Inc. Class ACRWV-US的目標價調降至87.5元，幅度約3.85%",
       "url": "https://news.cnyes.com/news/id/6701793",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 20:18:17",
       "published_ts": "2026-12-22T20:18:17+08:00",
       "ai_points": [
@@ -6271,7 +6320,7 @@
       "article_id": "6701926",
       "title": "盤中速報 - 輝達(NVDA-US)大跌5.21%，報134.08美元",
       "url": "https://news.cnyes.com/news/id/6701926",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:45:20",
       "published_ts": "2026-12-22T22:45:20+08:00",
       "ai_points": [
@@ -6377,7 +6426,7 @@
       "article_id": "6702162",
       "title": "鉅亨速報 - Factset 最新調查：兆豐金(2886-TW)目標價調降至50.2元，幅度約4.56%",
       "url": "https://news.cnyes.com/news/id/6702162",
-      "category": "anue_live",
+      "category": "台股",
       "published": "2026-12-23 08:10:23",
       "published_ts": "2026-12-23T08:10:23+08:00",
       "ai_points": [
@@ -6950,7 +6999,7 @@
       "article_id": "6702636",
       "title": "台股慘瀉逾千點 外資反手做多103億、三大法人賣超32.04億元",
       "url": "https://news.cnyes.com/news/id/6702636",
-      "category": "tw_stock",
+      "category": "台股新聞",
       "published": "2026-12-23 15:04:35",
       "published_ts": "2026-12-23T15:04:35+08:00",
       "ai_points": [
@@ -8455,7 +8504,7 @@
       "article_id": "6701929",
       "title": "盤中速報 - 艾司摩爾(ASML-US)大跌5.03%，報1337.69美元",
       "url": "https://news.cnyes.com/news/id/6701929",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:46:04",
       "published_ts": "2026-12-22T22:46:04+08:00",
       "ai_points": [
@@ -9673,7 +9722,7 @@
       "article_id": "6701911",
       "title": "盤中速報 - 應用材料(AMAT-US)大跌6.32%，報297.68美元",
       "url": "https://news.cnyes.com/news/id/6701911",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:45:03",
       "published_ts": "2026-12-22T22:45:03+08:00",
       "ai_points": [
@@ -9709,7 +9758,7 @@
       "article_id": "6701912",
       "title": "盤中速報 - 安謀控股公司(ARM-US)大跌5.55%，報186.25美元",
       "url": "https://news.cnyes.com/news/id/6701912",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:45:04",
       "published_ts": "2026-12-22T22:45:04+08:00",
       "ai_points": [
@@ -9745,7 +9794,7 @@
       "article_id": "6701914",
       "title": "盤中速報 - 科磊(KLAC-US)大跌5.58%，報138.84美元",
       "url": "https://news.cnyes.com/news/id/6701914",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:45:05",
       "published_ts": "2026-12-22T22:45:05+08:00",
       "ai_points": [
@@ -9781,7 +9830,7 @@
       "article_id": "6701913",
       "title": "盤中速報 - 美光科技(MU-US)大跌5.3%，報757.61美元",
       "url": "https://news.cnyes.com/news/id/6701913",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:45:05",
       "published_ts": "2026-12-22T22:45:05+08:00",
       "ai_points": [
@@ -9817,7 +9866,7 @@
       "article_id": "6701916",
       "title": "盤中速報 - 泰瑞達(TER-US)大跌6.84%，報227.6美元",
       "url": "https://news.cnyes.com/news/id/6701916",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:45:06",
       "published_ts": "2026-12-22T22:45:06+08:00",
       "ai_points": [
@@ -9853,7 +9902,7 @@
       "article_id": "6701915",
       "title": "盤中速報 - 邁威爾科技(MRVL-US)大跌6.05%，報164.32美元",
       "url": "https://news.cnyes.com/news/id/6701915",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:45:06",
       "published_ts": "2026-12-22T22:45:06+08:00",
       "ai_points": [
@@ -9889,7 +9938,7 @@
       "article_id": "6701918",
       "title": "盤中速報 - 超微半導體(AMD-US)大跌5.14%，報479美元",
       "url": "https://news.cnyes.com/news/id/6701918",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:45:07",
       "published_ts": "2026-12-22T22:45:07+08:00",
       "ai_points": [
@@ -9925,7 +9974,7 @@
       "article_id": "6701917",
       "title": "盤中速報 - 和康電訊(MTSI-US)大跌6.18%，報249.28美元",
       "url": "https://news.cnyes.com/news/id/6701917",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:45:07",
       "published_ts": "2026-12-22T22:45:07+08:00",
       "ai_points": [
@@ -9961,7 +10010,7 @@
       "article_id": "6701919",
       "title": "盤中速報 - 科林研發(LRCX-US)大跌6.72%，報178.29美元",
       "url": "https://news.cnyes.com/news/id/6701919",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:45:08",
       "published_ts": "2026-12-22T22:45:08+08:00",
       "ai_points": [
@@ -9997,7 +10046,7 @@
       "article_id": "6701920",
       "title": "盤中速報 - 英特格(ENTG-US)大跌6.63%，報146.44美元",
       "url": "https://news.cnyes.com/news/id/6701920",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:45:10",
       "published_ts": "2026-12-22T22:45:10+08:00",
       "ai_points": [
@@ -10033,7 +10082,7 @@
       "article_id": "6701921",
       "title": "盤中速報 - 連貫(COHR-US)大跌10%，報256.09美元",
       "url": "https://news.cnyes.com/news/id/6701921",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:45:11",
       "published_ts": "2026-12-22T22:45:11+08:00",
       "ai_points": [
@@ -10069,7 +10118,7 @@
       "article_id": "6701923",
       "title": "盤中速報 - 芯源系統(MPWR-US)大跌5.38%，報1450.09美元",
       "url": "https://news.cnyes.com/news/id/6701923",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:45:13",
       "published_ts": "2026-12-22T22:45:13+08:00",
       "ai_points": [
@@ -10105,7 +10154,7 @@
       "article_id": "6701922",
       "title": "盤中速報 - 安可(AMKR-US)大跌5.72%，報30.56美元",
       "url": "https://news.cnyes.com/news/id/6701922",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:45:13",
       "published_ts": "2026-12-22T22:45:13+08:00",
       "ai_points": [
@@ -10141,7 +10190,7 @@
       "article_id": "6701924",
       "title": "盤中速報 - Onto Innovation Inc.(ONTO-US)大跌5.85%，報173.09美元",
       "url": "https://news.cnyes.com/news/id/6701924",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:45:14",
       "published_ts": "2026-12-22T22:45:14+08:00",
       "ai_points": [
@@ -10177,7 +10226,7 @@
       "article_id": "6701925",
       "title": "盤中速報 - Paychex公司(PAYX-US)大漲5.71%，報113.59美元",
       "url": "https://news.cnyes.com/news/id/6701925",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:45:18",
       "published_ts": "2026-12-22T22:45:18+08:00",
       "ai_points": [
@@ -10213,7 +10262,7 @@
       "article_id": "6701927",
       "title": "盤中速報 - 安森美半導體(ON-US)大跌5.05%，報67.48美元",
       "url": "https://news.cnyes.com/news/id/6701927",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:45:23",
       "published_ts": "2026-12-22T22:45:23+08:00",
       "ai_points": [
@@ -10249,7 +10298,7 @@
       "article_id": "6701928",
       "title": "盤中速報 - 萊迪思半導體(LSCC-US)大跌5.04%，報180.5美元",
       "url": "https://news.cnyes.com/news/id/6701928",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:45:31",
       "published_ts": "2026-12-22T22:45:31+08:00",
       "ai_points": [
@@ -10285,7 +10334,7 @@
       "article_id": "6701930",
       "title": "盤中速報 - 英特爾(INTC-US)大跌5.09%，報56.19美元",
       "url": "https://news.cnyes.com/news/id/6701930",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:46:06",
       "published_ts": "2026-12-22T22:46:06+08:00",
       "ai_points": [
@@ -10321,7 +10370,7 @@
       "article_id": "6701931",
       "title": "盤中速報 - Cadence設計系統(CDNS-US)大跌5.01%，報306.27美元",
       "url": "https://news.cnyes.com/news/id/6701931",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:53:02",
       "published_ts": "2026-12-22T22:53:02+08:00",
       "ai_points": [
@@ -10357,7 +10406,7 @@
       "article_id": "6701932",
       "title": "盤中速報 - 新思科技(SNPS-US)大跌5.02%，報448.86美元",
       "url": "https://news.cnyes.com/news/id/6701932",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 22:54:54",
       "published_ts": "2026-12-22T22:54:54+08:00",
       "ai_points": [
@@ -10393,7 +10442,7 @@
       "article_id": "6701948",
       "title": "盤中速報 - 恩智浦半導體(NXPI-US)大跌5.04%，報258.62美元",
       "url": "https://news.cnyes.com/news/id/6701948",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 23:15:05",
       "published_ts": "2026-12-22T23:15:05+08:00",
       "ai_points": [
@@ -10429,7 +10478,7 @@
       "article_id": "6701951",
       "title": "盤中速報 - 格羅方德(GFS-US)大跌5.04%，報37.4美元",
       "url": "https://news.cnyes.com/news/id/6701951",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 23:15:42",
       "published_ts": "2026-12-22T23:15:42+08:00",
       "ai_points": [
@@ -10465,7 +10514,7 @@
       "article_id": "6701953",
       "title": "盤中速報 - 博通(AVGO-US)大跌5.03%，報379.69美元",
       "url": "https://news.cnyes.com/news/id/6701953",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 23:22:04",
       "published_ts": "2026-12-22T23:22:04+08:00",
       "ai_points": [
@@ -10501,7 +10550,7 @@
       "article_id": "6701954",
       "title": "盤中速報 - 德州儀器(TXN-US)大跌5.03%，報284美元",
       "url": "https://news.cnyes.com/news/id/6701954",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-22 23:28:16",
       "published_ts": "2026-12-22T23:28:16+08:00",
       "ai_points": [
@@ -10537,7 +10586,7 @@
       "article_id": "6702207",
       "title": "盤中速報 - 集中市場加權指數下跌-853.2點至38667.49點，跌幅2.16%",
       "url": "https://news.cnyes.com/news/id/6702207",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-23 09:00:11",
       "published_ts": "2026-12-23T09:00:11+08:00",
       "ai_points": [
@@ -10581,7 +10630,7 @@
       "article_id": "6702248",
       "title": "盤中速報 - 櫃買市場加權指數下跌-6.11點至297.9點，跌幅2.01%",
       "url": "https://news.cnyes.com/news/id/6702248",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-23 09:26:22",
       "published_ts": "2026-12-23T09:26:22+08:00",
       "ai_points": [
@@ -10623,7 +10672,7 @@
       "article_id": "6702281",
       "title": "盤中速報 - 櫃買市場加權指數下跌-9.19點至294.82點，跌幅3.02%",
       "url": "https://news.cnyes.com/news/id/6702281",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-23 09:35:01",
       "published_ts": "2026-12-23T09:35:01+08:00",
       "ai_points": [
@@ -10691,7 +10740,7 @@
       "article_id": "6702350",
       "title": "盤中速報 - 櫃買市場加權指數下跌-12.15點至291.86點，跌幅4%",
       "url": "https://news.cnyes.com/news/id/6702350",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-23 10:14:22",
       "published_ts": "2026-12-23T10:14:22+08:00",
       "ai_points": [
@@ -10731,7 +10780,7 @@
       "article_id": "6702372",
       "title": "盤中速報 - 集中市場加權指數下跌-1180.56點至37486.93點，跌幅3.05%",
       "url": "https://news.cnyes.com/news/id/6702372",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-23 10:22:48",
       "published_ts": "2026-12-23T10:22:48+08:00",
       "ai_points": [
@@ -11591,7 +11640,7 @@
       "article_id": "6702164",
       "title": "澤倫斯基：烏克蘭國產彈道飛彈首次成功打擊俄軍事目標",
       "url": "https://news.cnyes.com/news/id/6702164",
-      "category": "wd_stock",
+      "category": "國際政經",
       "published": "2026-12-23 11:15:30",
       "published_ts": "2026-12-23T11:15:30+08:00",
       "ai_points": [
@@ -11863,6 +11912,277 @@
   ],
   "earnings": [
     {
+      "title": "【森鉅法說會重點內容備忘錄】未來展望趨勢 20261222 【森鉅法說會重點內容備忘錄】未來展望趨勢 20261222",
+      "symbol": "8942",
+      "name": "",
+      "event_date": "2026-12-22",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 營運財務概況 ：森鉅（ 8942 ）2026 前三季合併營業收入為 21.93 億 元，營業毛利為 3.78 億 元，平均毛利率為 17.2%。",
+        "財務表現 2026 前三季關鍵財務指標 ： 營業收入： 21.93 億 元。",
+        "展望與指引 營運目標預測 ：隨著北美半掛車客戶拉貨動能自 2026 年 10 月逐步回暖，管理階層預期 2027 年整體營收將顯著優於 2026 年，力求回升至 2024 年水準。"
+      ],
+      "summary": "營運摘要 營運財務概況 ：森鉅（ 8942 ）2026 前三季合併營業收入為 21.93 億 元，營業毛利為 3.78 億 元，平均毛利率為 17.2%",
+      "sentiment": "利多",
+      "impact": "利多",
+      "signal": "",
+      "judgement": "",
+      "sectors": [],
+      "highlights": [
+        "21.93 億",
+        "3.78 億",
+        "17.2%",
+        "8942",
+        "營收",
+        "指引",
+        "回升"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-8942-2026-12-22"
+    },
+    {
+      "title": "【東聯法說會重點內容備忘錄】未來展望趨勢 20261222 【東聯法說會重點內容備忘錄】未來展望趨勢 20261222",
+      "symbol": "1710",
+      "name": "",
+      "event_date": "2026-12-22",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 營運與獲利走勢 ： 1710 2026 前三季兩岸合併營收達 182.3 億元 ，歸屬東聯合併損益為 1.8 億元 ，EPS 為 0.20 元 。",
+        "財務表現 關鍵財務數據 ： 2026 前三季營收 ： 182.3 億元 。",
+        "展望與指引 產能開工率與檢修規劃 ： 台灣林園廠 ：開工率約 70% - 80%。"
+      ],
+      "summary": "營運摘要 營運與獲利走勢 ： 1710 2026 前三季兩岸合併營收達 182.3 億元 ，歸屬東聯合併損益為 1.8 億元 ，EPS 為 0.20 元 。",
+      "sentiment": "利多",
+      "impact": "利多",
+      "signal": "",
+      "judgement": "",
+      "sectors": [],
+      "highlights": [
+        "182.3 億元",
+        "1.8 億元",
+        "0.20 元",
+        "1710",
+        "70%",
+        "80%",
+        "EPS",
+        "營收",
+        "指引",
+        "獲利"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-1710-2026-12-22"
+    },
+    {
+      "title": "【恒耀國際法說會重點內容備忘錄】未來展望趨勢 20261222 【恒耀國際法說會重點內容備忘錄】未來展望趨勢 20261222",
+      "symbol": "8349",
+      "name": "",
+      "event_date": "2026-12-22",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 營收與獲利表現 ：恒耀國際 ( 8349 ) 2026Q3 合併營收達 NT$ 3,181 百萬 (QoQ +5% )，毛利率為 19.5% (QoQ -194 bp )…",
+        "財務表現 2026Q3 財務數據 ： 營業收入 ： NT$ 3,181 百萬 (QoQ +5% )。",
+        "展望與指引 越南廠營收與損益兩平目標 ： 越南廠一期單月產能設計為 2,000 噸 ，平均產品單價達 5 美元/kg (高於台灣廠平均出口單價之 4 美元/kg ，主因產品多屬智慧汽車新規格)…"
+      ],
+      "summary": "營運摘要 營收與獲利表現 ：恒耀國際 ( 8349 ) 2026Q3 合併營收達 NT$ 3,181 百萬 (QoQ +5% )，毛利率為 19.5% (QoQ -194 bp )，單季歸屬母公司業主淨利為 NT$ 99 百萬 (QoQ -5% )，單季 EPS 為 0.49 元 。",
+      "sentiment": "利多",
+      "impact": "利多",
+      "signal": "",
+      "judgement": "",
+      "sectors": [],
+      "highlights": [
+        "-194 bp",
+        "19.5%",
+        "5 美元",
+        "4 美元",
+        "8349",
+        "+5%",
+        "營收",
+        "指引",
+        "獲利"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-8349-2026-12-22"
+    },
+    {
+      "title": "【隆銘綠能法說會重點內容備忘錄】未來展望趨勢 20261222 【隆銘綠能法說會重點內容備忘錄】未來展望趨勢 20261222",
+      "symbol": "3018",
+      "name": "",
+      "event_date": "2026-12-22",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 營運現況與財務趨勢 ：隆銘綠能（ 3018 ） 2026 前三季 合併營收為新臺幣 2.33 億元 （ 233,402 仟元 ）…",
+        "財務表現 關鍵財務指標 ： 營收與獲利 ： 2026 前三季 ：營業收入為 2.33 億元 ，歸屬於母公司淨損為 1.82 億元 ，每股盈餘（EPS）為 -2.42 元 。",
+        "展望與指引 營造景氣評估 ：引述台灣經濟研究院報告，2027 年度中央政府公共建設預算持續擴張，加上科技業廠房陸續進入施工高峰期，營造業景氣整體維持明朗且偏向樂觀。"
+      ],
+      "summary": "營運摘要 營運現況與財務趨勢 ：隆銘綠能（ 3018 ） 2026 前三季 合併營收為新臺幣 2.33 億元 （ 233,402 仟元 ），歸屬於母公司淨損為新臺幣 1.82 億元 （ -182,452 仟元 ），每股盈餘（EPS）為 -2.42 元 。",
+      "sentiment": "利空",
+      "impact": "利空",
+      "signal": "",
+      "judgement": "",
+      "sectors": [
+        "綠能／重電",
+        "總體經濟"
+      ],
+      "highlights": [
+        "2.33 億元",
+        "1.82 億元",
+        "-2.42 元",
+        "3018",
+        "EPS",
+        "營收",
+        "指引",
+        "獲利",
+        "樂觀",
+        "綠能"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-3018-2026-12-22"
+    },
+    {
+      "title": "【地心引力法說會重點內容備忘錄】未來展望趨勢 20261222 【地心引力法說會重點內容備忘錄】未來展望趨勢 20261222",
+      "symbol": "3629",
+      "name": "",
+      "event_date": "2026-12-22",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 營運成果與獲利表現 ：地心引力 ( 3629 ) 2026 前三季 合併營收為 2,908 萬元 （ 29,080 千元 ）…",
+        "財務表現 關鍵財務數據與損益比較 ： 2026 前三季 合併營收： 2,908 萬元 （年增 2,721 萬元 ）。",
+        "展望與指引 獲利轉正挑戰與營運重點 ：公司 2026 年 營收與毛利顯著回升，且虧損大幅縮小，但現階段毛利規模仍不足以完全支應營業費用。"
+      ],
+      "summary": "營運摘要 營運成果與獲利表現 ：地心引力 ( 3629 ) 2026 前三季 合併營收為 2,908 萬元 （ 29,080 千元 ），相較 2025 年同期的 187 萬元 大幅增加 2,721 萬元 ，已超越 2025 年全年營收 1,520 萬元 。",
+      "sentiment": "混合",
+      "impact": "混合",
+      "signal": "",
+      "judgement": "",
+      "sectors": [],
+      "highlights": [
+        "2,908 萬元",
+        "2,721 萬元",
+        "3629",
+        "營收",
+        "指引",
+        "獲利",
+        "回升",
+        "虧損"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-3629-2026-12-22"
+    },
+    {
+      "title": "【擎亞法說會重點內容備忘錄】未來展望趨勢 20261222 【擎亞法說會重點內容備忘錄】未來展望趨勢 20261222",
+      "symbol": "8096",
+      "name": "",
+      "event_date": "2026-12-22",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 營運概況與獲利走勢 ： 8096 2025 年度毛利率為 3.62% 、營業利益率為 1.30% 、稅後淨利率為 0.38% 。",
+        "財務表現 關鍵獲利指標 ： 2025 年度 ：毛利率 3.62% 、營業利益率 1.30% 、稅後淨利率 0.38% 。",
+        "展望與指引 毛利率指引 ：預期 2027 年度全年度毛利率將落在 3.5% 至 4.0% 之間，季度波動將較 2026 年平緩。"
+      ],
+      "summary": "營運摘要 營運概況與獲利走勢 ： 8096 2025 年度毛利率為 3.62% 、營業利益率為 1.30% 、稅後淨利率為 0.38% 。",
+      "sentiment": "利多",
+      "impact": "利多",
+      "signal": "",
+      "judgement": "",
+      "sectors": [],
+      "highlights": [
+        "3.62%",
+        "1.30%",
+        "0.38%",
+        "3.5%",
+        "4.0%",
+        "8096",
+        "指引",
+        "獲利"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-8096-2026-12-22"
+    },
+    {
+      "title": "【華宏法說會重點內容備忘錄】未來展望趨勢 20261222 【華宏法說會重點內容備忘錄】未來展望趨勢 20261222",
+      "symbol": "8240",
+      "name": "",
+      "event_date": "2026-12-22",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 營運成果與獲利表現 ：華宏（ 8240 ） 2026 前三季 合併營收為 49.02 億元 （4,901,843 千元），較 2025 年同期衰退 10.0%。",
+        "財務表現 2026 前三季財務數據 ： 營業收入淨額 ： 49.02 億元 （4,901,843 千元），YoY -10.0% 。",
+        "展望與指引 2026Q4 營運指引 ：記憶體漲價與缺貨問題仍持續壓抑消費性電子與光學材料市場，管理團隊對 2026Q4 營運抱持審慎看待 。"
+      ],
+      "summary": "營運摘要 營運成果與獲利表現 ：華宏（ 8240 ） 2026 前三季 合併營收為 49.02 億元 （4,901,843 千元），較 2025 年同期衰退 10.0%",
+      "sentiment": "混合",
+      "impact": "混合",
+      "signal": "",
+      "judgement": "",
+      "sectors": [
+        "記憶體"
+      ],
+      "highlights": [
+        "49.02 億元",
+        "-10.0%",
+        "10.0%",
+        "8240",
+        "記憶體",
+        "營收",
+        "指引",
+        "獲利",
+        "衰退"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-8240-2026-12-22"
+    },
+    {
+      "title": "【福邦證法說會重點內容備忘錄】未來展望趨勢 20261222 【福邦證法說會重點內容備忘錄】未來展望趨勢 20261222",
+      "symbol": "6026",
+      "name": "",
+      "event_date": "2026-12-22",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 福邦證 ( 6026 ) 於 2026 年 12 月 22 日召開法人說明會，說明 2026 年營運成果與未來展望。",
+        "財務表現 ： 營業收入為 11.89 億元 （1,189,720 仟元）。",
+        "展望與指引 2027 年大盤與指數指引 ： 台股預估落在 33,000 ~ 48,000 點 震盪打底。",
+        "Q&A 重點 Q1：總經理對於近期 AI 產業震盪與明年台股指數 33,000 ~ 48,000 點的推估基礎為何？"
+      ],
+      "summary": "營運摘要 福邦證 ( 6026 ) 於 2026 年 12 月 22 日召開法人說明會，說明 2026 年營運成果與未來展望。",
+      "sentiment": "混合",
+      "impact": "混合",
+      "signal": "",
+      "judgement": "",
+      "sectors": [
+        "AI／伺服器"
+      ],
+      "highlights": [
+        "11.89 億元",
+        "48,000 點",
+        "6026",
+        "指引",
+        "AI"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-6026-2026-12-22"
+    },
+    {
+      "title": "【瑞宇法說會重點內容備忘錄】未來展望趨勢 20261221 【瑞宇法說會重點內容備忘錄】未來展望趨勢 20261221",
+      "symbol": "6842",
+      "name": "",
+      "event_date": "2026-12-21",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 公司背景與上市進度 ：瑞宇國際( 6842 ) 成立於 2005 年，原名「宇元素」，2025 年初更名為瑞宇國際 (Nexora)，以 FPGA 為核心技術開發硬體與應用…",
+        "財務表現 年度財務指標 ： 2024 年 ：營收 5.24 億元 ，毛利率 30.0%，稅後淨利 0.14 億元，EPS 0.63 元 。",
+        "展望與指引 財務指引 ：毛利率預期維持 5 成以上。"
+      ],
+      "summary": "營運摘要 公司背景與上市進度 ：瑞宇國際( 6842 ) 成立於 2005 年，原名「宇元素」，2025 年初更名為瑞宇國際 (Nexora)，以 FPGA 為核心技術開發硬體與應用，實收資本額 2.4 億元 、員工 70 人，研發人員占 5 成以上。",
+      "sentiment": "混合",
+      "impact": "混合",
+      "signal": "",
+      "judgement": "",
+      "sectors": [],
+      "highlights": [
+        "5.24 億元",
+        "0.14 億元",
+        "0.63 元",
+        "30.0%",
+        "6842",
+        "EPS",
+        "營收",
+        "指引"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-6842-2026-12-21"
+    },
+    {
       "title": "【中探針法說會重點內容備忘錄】未來展望趨勢 20261221 【中探針法說會重點內容備忘錄】未來展望趨勢 20261221",
       "symbol": "6217",
       "name": "",
@@ -11923,6 +12243,35 @@
         "獲利"
       ],
       "source_url": "https://blog.fugle.tw/post/earnings-call-3379-2026-12-21"
+    },
+    {
+      "title": "【秋雨法說會重點內容備忘錄】未來展望趨勢 20261222 【秋雨法說會重點內容備忘錄】未來展望趨勢 20261222",
+      "symbol": "9929",
+      "name": "",
+      "event_date": "2026-12-22",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 公司背景與轉型歷程 ：秋雨創新( 9929 ) 成立於 1946 年，為臺灣第一家股票上市之印刷企業，至今已有 80 年歷史，實收資本額為 10.13 億元 。",
+        "財務表現 2026 前三季關鍵財務指標 ： 營業收入 ： 5.34 億元 （534 百萬元），較去年同期 4.73 億元成長 12.9% （增加 6,100 萬元）。",
+        "展望與指引 三階段營運進程規劃 ： 築基階段（廣告先行） ：健全代理商分銷通路與委刊標準流程，完成合作夥伴場域對接，並推進氣味優化與彩色電子紙之先期驗證。"
+      ],
+      "summary": "營運摘要 公司背景與轉型歷程 ：秋雨創新( 9929 ) 成立於 1946 年，為臺灣第一家股票上市之印刷企業，至今已有 80 年歷史，實收資本額為 10.13 億元 。",
+      "sentiment": "混合",
+      "impact": "混合",
+      "signal": "",
+      "judgement": "",
+      "sectors": [],
+      "highlights": [
+        "10.13 億元",
+        "6,100 萬元",
+        "5.34 億元",
+        "4.73 億元",
+        "12.9%",
+        "9929",
+        "指引",
+        "成長"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-9929-2026-12-22"
     },
     {
       "title": "【達爾膚法說會重點內容備忘錄】未來展望趨勢 20261221 【達爾膚法說會重點內容備忘錄】未來展望趨勢 20261221",
@@ -12202,6 +12551,30 @@
         "獲利"
       ],
       "source_url": "https://blog.fugle.tw/post/earnings-call-4503-2026-12-21"
+    },
+    {
+      "title": "【鑫創法說會重點內容備忘錄】未來展望趨勢 20261222 【鑫創法說會重點內容備忘錄】未來展望趨勢 20261222",
+      "symbol": "3259",
+      "name": "",
+      "event_date": "2026-12-22",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 營收趨勢與展望 ：2026 年因第四季有部分交易擴張，預期加上 2026Q4 營收後，全年整體營收水準將與 2025 年 相當接近。",
+        "財務表現 營運財務概況 ： 法說會呈現截至 2026 前三季 之資產負債表及綜合損益表。",
+        "展望與指引 短期展望（2026Q4 - 2027Q1） ： 2026Q4 營收在擴張交易帶動下，全年營收可望拉平至接近 2025 年 水準。"
+      ],
+      "summary": "營運摘要 營收趨勢與展望 ：2026 年因第四季有部分交易擴張，預期加上 2026Q4 營收後，全年整體營收水準將與 2025 年 相當接近。",
+      "sentiment": "利多",
+      "impact": "利多",
+      "signal": "",
+      "judgement": "",
+      "sectors": [],
+      "highlights": [
+        "法說",
+        "營收",
+        "指引"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-3259-2026-12-22"
     }
   ]
 }
