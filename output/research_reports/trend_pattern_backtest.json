@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
   "report_type": "trend_pattern_window_stats",
-  "generated_at": "2026-12-22T19:03:16+08:00",
+  "generated_at": "2026-12-23T19:03:06+08:00",
   "offset_trading_days": 40,
   "window_trading_days": 40,
-  "window_start": "2026-08-26",
-  "window_end": "2026-10-27",
+  "window_start": "2026-08-27",
+  "window_end": "2026-10-28",
   "symbols": 177,
   "all": {
     "count": 177,
-    "avg_return_pct": 1.02,
-    "median_return_pct": -1.21,
-    "up_count": 81,
-    "up_avg_pct": 14.23,
-    "down_count": 96,
-    "down_avg_pct": -10.11
+    "avg_return_pct": 2.24,
+    "median_return_pct": 0.0,
+    "up_count": 88,
+    "up_avg_pct": 14.42,
+    "down_count": 89,
+    "down_avg_pct": -9.81
   },
   "min_samples": 5,
   "best_classification": "多頭延續／持續創高",
@@ -22,450 +22,472 @@
   "by_classification": [
     {
       "classification": "多頭延續／持續創高",
-      "count": 7,
-      "avg_return_pct": 35.42,
-      "median_return_pct": 34.48,
-      "up_count": 7,
-      "up_avg_pct": 35.42,
+      "count": 13,
+      "avg_return_pct": 23.35,
+      "median_return_pct": 20.31,
+      "up_count": 13,
+      "up_avg_pct": 23.35,
       "down_count": 0,
       "down_avg_pct": null,
-      "avg_max_drawdown_pct": -14.4,
+      "avg_max_drawdown_pct": -13.29,
       "enough_samples": true,
       "best": [
-        "南亞（1303）+57.8%",
-        "聯茂（6213）+40.8%",
-        "華新科（2492）+39.0%"
+        "南亞（1303）+54.1%",
+        "華新科（2492）+47.7%",
+        "金山電（8042）+38.9%"
       ],
       "worst": [
-        "嘉澤（3533）+19.9%",
-        "富喬（1815）+26.7%",
-        "系統電（5309）+29.3%"
-      ]
-    },
-    {
-      "classification": "整理待突破",
-      "count": 36,
-      "avg_return_pct": 7.56,
-      "median_return_pct": 4.59,
-      "up_count": 25,
-      "up_avg_pct": 12.04,
-      "down_count": 11,
-      "down_avg_pct": -2.6,
-      "avg_max_drawdown_pct": -15.33,
-      "enough_samples": true,
-      "best": [
-        "光頡（3624）+50.9%",
-        "嘉晶（3016）+42.6%",
-        "營邦（3693）+26.1%"
-      ],
-      "worst": [
-        "新普（6121）-5.8%",
-        "加百裕（3323）-4.1%",
-        "鈺邦（6449）-4.0%"
+        "十銓（4967）+2.6%",
+        "迎廣（6117）+7.5%",
+        "台玻（1802）+9.9%"
       ]
     },
     {
       "classification": "底部反轉候選",
-      "count": 46,
-      "avg_return_pct": 3.15,
-      "median_return_pct": -0.6,
+      "count": 44,
+      "avg_return_pct": 4.2,
+      "median_return_pct": -0.64,
       "up_count": 22,
-      "up_avg_pct": 14.96,
-      "down_count": 24,
-      "down_avg_pct": -7.68,
-      "avg_max_drawdown_pct": -16.95,
+      "up_avg_pct": 14.98,
+      "down_count": 22,
+      "down_avg_pct": -6.59,
+      "avg_max_drawdown_pct": -17.83,
       "enough_samples": true,
       "best": [
-        "精材（3374）+49.0%",
-        "穩懋（3105）+29.6%",
-        "雙鴻（3324）+25.4%"
+        "宏致（3605）+53.1%",
+        "精材（3374）+49.9%",
+        "穩懋（3105）+33.3%"
       ],
       "worst": [
-        "穎崴（6515）-23.7%",
-        "旺宏（2337）-15.6%",
-        "南亞科（2408）-13.5%"
+        "東典光電（6588）-20.8%",
+        "亞翔（6139）-13.3%",
+        "正崴（2392）-12.4%"
+      ]
+    },
+    {
+      "classification": "整理待突破",
+      "count": 48,
+      "avg_return_pct": 3.02,
+      "median_return_pct": 0.72,
+      "up_count": 25,
+      "up_avg_pct": 11.93,
+      "down_count": 23,
+      "down_avg_pct": -6.67,
+      "avg_max_drawdown_pct": -17.34,
+      "enough_samples": true,
+      "best": [
+        "光頡（3624）+50.8%",
+        "嘉晶（3016）+36.8%",
+        "精測（6510）+22.1%"
+      ],
+      "worst": [
+        "聯亞（3081）-20.7%",
+        "宇瞻（8271）-17.1%",
+        "台光電（2383）-14.4%"
       ]
     },
     {
       "classification": "高檔轉弱／反轉警示",
-      "count": 40,
-      "avg_return_pct": -2.59,
-      "median_return_pct": -4.0,
-      "up_count": 16,
-      "up_avg_pct": 9.51,
-      "down_count": 24,
-      "down_avg_pct": -10.65,
-      "avg_max_drawdown_pct": -19.84,
+      "count": 42,
+      "avg_return_pct": 1.4,
+      "median_return_pct": 1.36,
+      "up_count": 23,
+      "up_avg_pct": 11.33,
+      "down_count": 19,
+      "down_avg_pct": -10.62,
+      "avg_max_drawdown_pct": -18.51,
       "enough_samples": true,
       "best": [
-        "宏致（3605）+33.9%",
-        "正文（4906）+17.5%",
-        "力致（3483）+17.4%"
+        "雙鴻（3324）+33.5%",
+        "創意（3443）+33.4%",
+        "富喬（1815）+28.6%"
       ],
       "worst": [
-        "川湖（2059）-31.1%",
-        "上詮（3363）-19.8%",
-        "聯鈞（3450）-19.5%"
+        "川湖（2059）-29.8%",
+        "聯鈞（3450）-23.1%",
+        "上詮（3363）-18.0%"
       ]
     },
     {
       "classification": "下降趨勢／弱勢整理",
-      "count": 48,
-      "avg_return_pct": -7.92,
-      "median_return_pct": -11.8,
-      "up_count": 11,
-      "up_avg_pct": 11.1,
-      "down_count": 37,
-      "down_avg_pct": -13.58,
-      "avg_max_drawdown_pct": -21.86,
+      "count": 30,
+      "avg_return_pct": -9.87,
+      "median_return_pct": -12.64,
+      "up_count": 5,
+      "up_avg_pct": 15.39,
+      "down_count": 25,
+      "down_avg_pct": -14.92,
+      "avg_max_drawdown_pct": -23.83,
       "enough_samples": true,
       "best": [
-        "創意（3443）+33.4%",
-        "統新（6426）+24.1%",
-        "矽格（6257）+16.9%"
+        "信昌電（6173）+29.2%",
+        "營邦（3693）+21.8%",
+        "統新（6426）+20.4%"
       ],
       "worst": [
-        "波若威（3163）-30.1%",
-        "南俊國際（6584）-27.5%",
-        "印能科技（7734）-22.7%"
+        "波若威（3163）-26.8%",
+        "南俊國際（6584）-26.6%",
+        "印能科技（7734）-23.4%"
       ]
     }
   ],
   "by_pattern": [
     {
       "pattern_name": "上升趨勢",
-      "count": 7,
-      "avg_return_pct": 35.42,
-      "median_return_pct": 34.48,
-      "up_count": 7,
-      "up_avg_pct": 35.42,
+      "count": 12,
+      "avg_return_pct": 27.59,
+      "median_return_pct": 25.41,
+      "up_count": 12,
+      "up_avg_pct": 27.59,
       "down_count": 0,
       "down_avg_pct": null,
-      "avg_max_drawdown_pct": -14.4,
+      "avg_max_drawdown_pct": -13.55,
       "enough_samples": true,
       "best": [
-        "南亞（1303）+57.8%",
-        "聯茂（6213）+40.8%",
-        "華新科（2492）+39.0%"
+        "南亞（1303）+54.1%",
+        "華新科（2492）+47.7%",
+        "金山電（8042）+38.9%"
       ],
       "worst": [
-        "嘉澤（3533）+19.9%",
-        "富喬（1815）+26.7%",
-        "系統電（5309）+29.3%"
+        "迎廣（6117）+7.5%",
+        "台玻（1802）+9.9%",
+        "景碩（3189）+17.5%"
+      ]
+    },
+    {
+      "pattern_name": "對稱三角形",
+      "count": 2,
+      "avg_return_pct": 12.32,
+      "median_return_pct": 12.32,
+      "up_count": 2,
+      "up_avg_pct": 12.32,
+      "down_count": 0,
+      "down_avg_pct": null,
+      "avg_max_drawdown_pct": -21.64,
+      "enough_samples": false,
+      "best": [
+        "統新（6426）+20.4%",
+        "M31（6643）+4.3%"
+      ],
+      "worst": [
+        "M31（6643）+4.3%",
+        "統新（6426）+20.4%"
+      ]
+    },
+    {
+      "pattern_name": "上升三角形",
+      "count": 3,
+      "avg_return_pct": 11.56,
+      "median_return_pct": 16.22,
+      "up_count": 3,
+      "up_avg_pct": 11.56,
+      "down_count": 0,
+      "down_avg_pct": null,
+      "avg_max_drawdown_pct": -12.89,
+      "enough_samples": false,
+      "best": [
+        "智原（3035）+16.6%",
+        "明泰（3380）+16.2%",
+        "漢唐（2404）+1.9%"
+      ],
+      "worst": [
+        "漢唐（2404）+1.9%",
+        "明泰（3380）+16.2%",
+        "智原（3035）+16.6%"
+      ]
+    },
+    {
+      "pattern_name": "多頭旗形",
+      "count": 2,
+      "avg_return_pct": 10.34,
+      "median_return_pct": 10.34,
+      "up_count": 2,
+      "up_avg_pct": 10.34,
+      "down_count": 0,
+      "down_avg_pct": null,
+      "avg_max_drawdown_pct": -12.62,
+      "enough_samples": false,
+      "best": [
+        "精成科（6191）+10.5%",
+        "世界（5347）+10.2%"
+      ],
+      "worst": [
+        "世界（5347）+10.2%",
+        "精成科（6191）+10.5%"
       ]
     },
     {
       "pattern_name": "下降三角形",
       "count": 1,
-      "avg_return_pct": 14.58,
-      "median_return_pct": 14.58,
+      "avg_return_pct": 10.17,
+      "median_return_pct": 10.17,
       "up_count": 1,
-      "up_avg_pct": 14.58,
+      "up_avg_pct": 10.17,
       "down_count": 0,
       "down_avg_pct": null,
       "avg_max_drawdown_pct": -24.81,
       "enough_samples": false,
       "best": [
-        "力旺（3529）+14.6%"
+        "力旺（3529）+10.2%"
       ],
       "worst": [
-        "力旺（3529）+14.6%"
+        "力旺（3529）+10.2%"
       ]
     },
     {
-      "pattern_name": "上升三角形",
-      "count": 5,
-      "avg_return_pct": 14.33,
-      "median_return_pct": 11.34,
-      "up_count": 5,
-      "up_avg_pct": 14.33,
-      "down_count": 0,
-      "down_avg_pct": null,
-      "avg_max_drawdown_pct": -15.2,
-      "enough_samples": true,
-      "best": [
-        "創意（3443）+33.4%",
-        "明泰（3380）+18.0%",
-        "智原（3035）+11.3%"
-      ],
-      "worst": [
-        "詮欣（6205）+2.8%",
-        "晶心科（6533）+6.2%",
-        "智原（3035）+11.3%"
-      ]
-    },
-    {
-      "pattern_name": "圓底",
+      "pattern_name": "倒頭肩突破",
       "count": 1,
-      "avg_return_pct": 12.41,
-      "median_return_pct": 12.41,
+      "avg_return_pct": 9.11,
+      "median_return_pct": 9.11,
       "up_count": 1,
-      "up_avg_pct": 12.41,
+      "up_avg_pct": 9.11,
       "down_count": 0,
       "down_avg_pct": null,
-      "avg_max_drawdown_pct": -8.65,
+      "avg_max_drawdown_pct": -27.15,
       "enough_samples": false,
       "best": [
-        "台玻（1802）+12.4%"
+        "晶心科（6533）+9.1%"
       ],
       "worst": [
-        "台玻（1802）+12.4%"
-      ]
-    },
-    {
-      "pattern_name": "對稱三角形",
-      "count": 3,
-      "avg_return_pct": 9.37,
-      "median_return_pct": 2.77,
-      "up_count": 3,
-      "up_avg_pct": 9.37,
-      "down_count": 0,
-      "down_avg_pct": null,
-      "avg_max_drawdown_pct": -22.01,
-      "enough_samples": false,
-      "best": [
-        "統新（6426）+24.1%",
-        "M31（6643）+2.8%",
-        "鈦昇（8027）+1.2%"
-      ],
-      "worst": [
-        "鈦昇（8027）+1.2%",
-        "M31（6643）+2.8%",
-        "統新（6426）+24.1%"
-      ]
-    },
-    {
-      "pattern_name": "雙底突破",
-      "count": 2,
-      "avg_return_pct": 6.13,
-      "median_return_pct": 6.13,
-      "up_count": 1,
-      "up_avg_pct": 18.24,
-      "down_count": 1,
-      "down_avg_pct": -5.98,
-      "avg_max_drawdown_pct": -12.86,
-      "enough_samples": false,
-      "best": [
-        "和碩（4938）+18.2%",
-        "旭隼（6409）-6.0%"
-      ],
-      "worst": [
-        "旭隼（6409）-6.0%",
-        "和碩（4938）+18.2%"
+        "晶心科（6533）+9.1%"
       ]
     },
     {
       "pattern_name": "雙底",
-      "count": 30,
-      "avg_return_pct": 5.97,
+      "count": 26,
+      "avg_return_pct": 7.8,
       "median_return_pct": 1.29,
-      "up_count": 16,
-      "up_avg_pct": 15.92,
-      "down_count": 14,
-      "down_avg_pct": -5.41,
-      "avg_max_drawdown_pct": -14.57,
+      "up_count": 15,
+      "up_avg_pct": 17.44,
+      "down_count": 11,
+      "down_avg_pct": -5.35,
+      "avg_max_drawdown_pct": -15.37,
       "enough_samples": true,
       "best": [
-        "精材（3374）+49.0%",
-        "穩懋（3105）+29.6%",
-        "雙鴻（3324）+25.4%"
+        "宏致（3605）+53.1%",
+        "精材（3374）+49.9%",
+        "穩懋（3105）+33.3%"
       ],
       "worst": [
-        "正崴（2392）-12.5%",
-        "鈺創（5351）-8.2%",
-        "優群（3217）-8.1%"
+        "正崴（2392）-12.4%",
+        "旭隼（6409）-9.4%",
+        "康舒（6282）-9.2%"
       ]
     },
     {
       "pattern_name": "雙頂",
-      "count": 11,
-      "avg_return_pct": 5.72,
-      "median_return_pct": 9.68,
-      "up_count": 8,
-      "up_avg_pct": 10.02,
-      "down_count": 3,
-      "down_avg_pct": -5.74,
-      "avg_max_drawdown_pct": -16.09,
+      "count": 20,
+      "avg_return_pct": 6.65,
+      "median_return_pct": 2.81,
+      "up_count": 14,
+      "up_avg_pct": 11.71,
+      "down_count": 6,
+      "down_avg_pct": -5.16,
+      "avg_max_drawdown_pct": -16.35,
       "enough_samples": true,
       "best": [
-        "正文（4906）+17.5%",
-        "力致（3483）+17.4%",
-        "金像電（2368）+11.2%"
+        "雙鴻（3324）+33.5%",
+        "創意（3443）+33.4%",
+        "禾伸堂（3026）+22.3%"
       ],
       "worst": [
-        "世芯-KY（3661）-8.9%",
-        "環宇-KY（4991）-6.4%",
-        "穎漢（4562）-1.9%"
+        "鴻勁（7769）-12.2%",
+        "環宇-KY（4991）-9.8%",
+        "世芯-KY（3661）-3.3%"
       ]
     },
     {
-      "pattern_name": "倒頭肩",
-      "count": 1,
-      "avg_return_pct": 5.65,
-      "median_return_pct": 5.65,
-      "up_count": 1,
-      "up_avg_pct": 5.65,
-      "down_count": 0,
-      "down_avg_pct": null,
-      "avg_max_drawdown_pct": -10.54,
+      "pattern_name": "雙底突破",
+      "count": 4,
+      "avg_return_pct": 5.84,
+      "median_return_pct": 4.87,
+      "up_count": 2,
+      "up_avg_pct": 16.58,
+      "down_count": 2,
+      "down_avg_pct": -4.91,
+      "avg_max_drawdown_pct": -10.26,
       "enough_samples": false,
       "best": [
-        "祥碩（5269）+5.7%"
+        "和碩（4938）+20.9%",
+        "全球傳動（4540）+12.2%",
+        "創見（2451）-2.5%"
       ],
       "worst": [
-        "祥碩（5269）+5.7%"
-      ]
-    },
-    {
-      "pattern_name": "箱型整理",
-      "count": 46,
-      "avg_return_pct": 4.45,
-      "median_return_pct": 1.62,
-      "up_count": 26,
-      "up_avg_pct": 12.74,
-      "down_count": 20,
-      "down_avg_pct": -6.32,
-      "avg_max_drawdown_pct": -17.58,
-      "enough_samples": true,
-      "best": [
-        "光頡（3624）+50.9%",
-        "嘉晶（3016）+42.6%",
-        "營邦（3693）+26.1%"
-      ],
-      "worst": [
-        "貿聯-KY（3665）-16.4%",
-        "台光電（2383）-14.7%",
-        "台燿（6274）-13.8%"
+        "仁寶（2324）-7.3%",
+        "創見（2451）-2.5%",
+        "全球傳動（4540）+12.2%"
       ]
     },
     {
       "pattern_name": "頭肩頂",
-      "count": 2,
-      "avg_return_pct": 4.1,
-      "median_return_pct": 4.1,
-      "up_count": 2,
-      "up_avg_pct": 4.1,
+      "count": 3,
+      "avg_return_pct": 5.37,
+      "median_return_pct": 3.53,
+      "up_count": 3,
+      "up_avg_pct": 5.37,
       "down_count": 0,
       "down_avg_pct": null,
-      "avg_max_drawdown_pct": -10.5,
+      "avg_max_drawdown_pct": -20.17,
       "enough_samples": false,
       "best": [
-        "泰碩（3338）+5.3%",
-        "技嘉（2376）+2.9%"
+        "信驊（5274）+10.2%",
+        "泰碩（3338）+3.5%",
+        "金居（8358）+2.3%"
       ],
       "worst": [
-        "技嘉（2376）+2.9%",
-        "泰碩（3338）+5.3%"
+        "金居（8358）+2.3%",
+        "泰碩（3338）+3.5%",
+        "信驊（5274）+10.2%"
       ]
     },
     {
-      "pattern_name": "頭肩頂跌破",
-      "count": 4,
-      "avg_return_pct": 0.24,
-      "median_return_pct": 1.01,
-      "up_count": 2,
-      "up_avg_pct": 5.0,
-      "down_count": 2,
-      "down_avg_pct": -4.53,
-      "avg_max_drawdown_pct": -24.97,
-      "enough_samples": false,
+      "pattern_name": "箱型整理",
+      "count": 50,
+      "avg_return_pct": 2.58,
+      "median_return_pct": -0.5,
+      "up_count": 24,
+      "up_avg_pct": 12.95,
+      "down_count": 26,
+      "down_avg_pct": -6.99,
+      "avg_max_drawdown_pct": -18.51,
+      "enough_samples": true,
       "best": [
-        "聯發科（2454）+6.0%",
-        "信驊（5274）+4.0%",
-        "金居（8358）-2.0%"
+        "光頡（3624）+50.8%",
+        "嘉晶（3016）+36.8%",
+        "信昌電（6173）+29.2%"
       ],
       "worst": [
-        "愛普*（6531）-7.1%",
-        "金居（8358）-2.0%",
-        "信驊（5274）+4.0%"
+        "聯亞（3081）-20.7%",
+        "宇瞻（8271）-17.1%",
+        "台光電（2383）-14.4%"
       ]
     },
     {
       "pattern_name": "杯柄",
-      "count": 5,
-      "avg_return_pct": -1.5,
-      "median_return_pct": -1.14,
+      "count": 4,
+      "avg_return_pct": 0.48,
+      "median_return_pct": 1.25,
       "up_count": 2,
-      "up_avg_pct": 0.88,
-      "down_count": 3,
-      "down_avg_pct": -3.09,
-      "avg_max_drawdown_pct": -16.54,
-      "enough_samples": true,
+      "up_avg_pct": 3.85,
+      "down_count": 2,
+      "down_avg_pct": -2.9,
+      "avg_max_drawdown_pct": -17.38,
+      "enough_samples": false,
       "best": [
-        "萬潤（6187）+1.2%",
-        "燿華（2367）+0.6%",
-        "福懋科（8131）-1.1%"
+        "鈺邦（6449）+4.2%",
+        "萬潤（6187）+3.5%",
+        "福懋科（8131）-1.0%"
       ],
       "worst": [
-        "加百裕（3323）-4.1%",
-        "鈺邦（6449）-4.0%",
-        "福懋科（8131）-1.1%"
+        "加百裕（3323）-4.8%",
+        "福懋科（8131）-1.0%",
+        "萬潤（6187）+3.5%"
+      ]
+    },
+    {
+      "pattern_name": "倒頭肩",
+      "count": 2,
+      "avg_return_pct": 0.42,
+      "median_return_pct": 0.42,
+      "up_count": 1,
+      "up_avg_pct": 2.25,
+      "down_count": 1,
+      "down_avg_pct": -1.42,
+      "avg_max_drawdown_pct": -16.09,
+      "enough_samples": false,
+      "best": [
+        "鈦昇（8027）+2.2%",
+        "宜特（3289）-1.4%"
+      ],
+      "worst": [
+        "宜特（3289）-1.4%",
+        "鈦昇（8027）+2.2%"
+      ]
+    },
+    {
+      "pattern_name": "頭肩頂跌破",
+      "count": 2,
+      "avg_return_pct": -0.31,
+      "median_return_pct": -0.31,
+      "up_count": 1,
+      "up_avg_pct": 7.35,
+      "down_count": 1,
+      "down_avg_pct": -7.97,
+      "avg_max_drawdown_pct": -24.86,
+      "enough_samples": false,
+      "best": [
+        "聯發科（2454）+7.3%",
+        "愛普*（6531）-8.0%"
+      ],
+      "worst": [
+        "愛普*（6531）-8.0%",
+        "聯發科（2454）+7.3%"
       ]
     },
     {
       "pattern_name": "下降楔形",
-      "count": 5,
-      "avg_return_pct": -5.61,
-      "median_return_pct": -4.92,
+      "count": 3,
+      "avg_return_pct": -2.51,
+      "median_return_pct": 6.23,
       "up_count": 2,
-      "up_avg_pct": 6.91,
-      "down_count": 3,
-      "down_avg_pct": -13.96,
-      "avg_max_drawdown_pct": -28.35,
-      "enough_samples": true,
+      "up_avg_pct": 6.64,
+      "down_count": 1,
+      "down_avg_pct": -20.81,
+      "avg_max_drawdown_pct": -28.15,
+      "enough_samples": false,
       "best": [
-        "萊德光電-KY（7717）+11.2%",
-        "雍智科技（6683）+2.6%",
-        "上銀（2049）-4.9%"
+        "雍智科技（6683）+7.0%",
+        "萊德光電-KY（7717）+6.2%",
+        "東典光電（6588）-20.8%"
       ],
       "worst": [
-        "穎崴（6515）-23.7%",
-        "東典光電（6588）-13.3%",
-        "上銀（2049）-4.9%"
+        "東典光電（6588）-20.8%",
+        "萊德光電-KY（7717）+6.2%",
+        "雍智科技（6683）+7.0%"
       ]
     },
     {
       "pattern_name": "雙頂跌破",
-      "count": 25,
-      "avg_return_pct": -7.84,
-      "median_return_pct": -7.83,
-      "up_count": 4,
-      "up_avg_pct": 13.45,
-      "down_count": 21,
-      "down_avg_pct": -11.9,
-      "avg_max_drawdown_pct": -21.77,
+      "count": 20,
+      "avg_return_pct": -8.82,
+      "median_return_pct": -8.29,
+      "up_count": 3,
+      "up_avg_pct": 7.5,
+      "down_count": 17,
+      "down_avg_pct": -11.7,
+      "avg_max_drawdown_pct": -22.45,
       "enough_samples": true,
       "best": [
-        "宏致（3605）+33.9%",
-        "全新（2455）+11.1%",
-        "建準（2421）+6.9%"
+        "全新（2455）+19.6%",
+        "建準（2421）+2.0%",
+        "華通（2313）+0.9%"
       ],
       "worst": [
-        "川湖（2059）-31.1%",
-        "上詮（3363）-19.8%",
-        "聯鈞（3450）-19.5%"
+        "川湖（2059）-29.8%",
+        "聯鈞（3450）-23.1%",
+        "上詮（3363）-18.0%"
       ]
     },
     {
       "pattern_name": "下降趨勢",
-      "count": 29,
-      "avg_return_pct": -15.02,
-      "median_return_pct": -14.57,
+      "count": 22,
+      "avg_return_pct": -16.23,
+      "median_return_pct": -16.48,
       "up_count": 0,
       "up_avg_pct": null,
-      "down_count": 29,
-      "down_avg_pct": -15.02,
-      "avg_max_drawdown_pct": -22.42,
+      "down_count": 22,
+      "down_avg_pct": -16.23,
+      "avg_max_drawdown_pct": -23.71,
       "enough_samples": true,
       "best": [
-        "順達（3211）-1.2%",
-        "全漢（3015）-5.7%",
-        "晶豪科（3006）-7.2%"
+        "全漢（3015）-6.2%",
+        "順達（3211）-7.4%",
+        "群電（6412）-10.8%"
       ],
       "worst": [
-        "波若威（3163）-30.1%",
-        "南俊國際（6584）-27.5%",
-        "印能科技（7734）-22.7%"
+        "波若威（3163）-26.8%",
+        "南俊國際（6584）-26.6%",
+        "印能科技（7734）-23.4%"
       ]
     }
   ],
@@ -475,19 +497,29 @@
       "name": "南亞",
       "classification": "多頭延續／持續創高",
       "pattern_name": "上升趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 57.82,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 54.11,
       "max_drawdown_pct": -15.19
+    },
+    {
+      "symbol": "3605",
+      "name": "宏致",
+      "classification": "底部反轉候選",
+      "pattern_name": "雙底",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 53.12,
+      "max_drawdown_pct": -17.63
     },
     {
       "symbol": "3624",
       "name": "光頡",
       "classification": "整理待突破",
       "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 50.86,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 50.77,
       "max_drawdown_pct": -24.57
     },
     {
@@ -495,39 +527,19 @@
       "name": "精材",
       "classification": "底部反轉候選",
       "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 49.04,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 49.93,
       "max_drawdown_pct": -16.29
-    },
-    {
-      "symbol": "3016",
-      "name": "嘉晶",
-      "classification": "整理待突破",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 42.56,
-      "max_drawdown_pct": -29.23
-    },
-    {
-      "symbol": "6213",
-      "name": "聯茂",
-      "classification": "多頭延續／持續創高",
-      "pattern_name": "上升趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 40.75,
-      "max_drawdown_pct": -15.09
     },
     {
       "symbol": "2492",
       "name": "華新科",
       "classification": "多頭延續／持續創高",
       "pattern_name": "上升趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 38.99,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 47.68,
       "max_drawdown_pct": -14.95
     },
     {
@@ -535,28 +547,48 @@
       "name": "金山電",
       "classification": "多頭延續／持續創高",
       "pattern_name": "上升趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 34.48,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 38.89,
       "max_drawdown_pct": -17.09
     },
     {
-      "symbol": "3605",
-      "name": "宏致",
+      "symbol": "3016",
+      "name": "嘉晶",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 36.76,
+      "max_drawdown_pct": -29.23
+    },
+    {
+      "symbol": "3324",
+      "name": "雙鴻",
       "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 33.91,
-      "max_drawdown_pct": -17.63
+      "pattern_name": "雙頂",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 33.49,
+      "max_drawdown_pct": -21.93
+    },
+    {
+      "symbol": "6213",
+      "name": "聯茂",
+      "classification": "多頭延續／持續創高",
+      "pattern_name": "上升趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 33.45,
+      "max_drawdown_pct": -15.09
     },
     {
       "symbol": "3443",
       "name": "創意",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "上升三角形",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
       "window_return_pct": 33.39,
       "max_drawdown_pct": -13.6
     },
@@ -565,709 +597,759 @@
       "name": "穩懋",
       "classification": "底部反轉候選",
       "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 29.55,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 33.33,
       "max_drawdown_pct": -22.76
-    },
-    {
-      "symbol": "5309",
-      "name": "系統電",
-      "classification": "多頭延續／持續創高",
-      "pattern_name": "上升趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 29.31,
-      "max_drawdown_pct": -10.05
-    },
-    {
-      "symbol": "1815",
-      "name": "富喬",
-      "classification": "多頭延續／持續創高",
-      "pattern_name": "上升趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 26.67,
-      "max_drawdown_pct": -14.94
-    },
-    {
-      "symbol": "3693",
-      "name": "營邦",
-      "classification": "整理待突破",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 26.05,
-      "max_drawdown_pct": -14.19
-    },
-    {
-      "symbol": "3324",
-      "name": "雙鴻",
-      "classification": "底部反轉候選",
-      "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 25.35,
-      "max_drawdown_pct": -21.93
-    },
-    {
-      "symbol": "6173",
-      "name": "信昌電",
-      "classification": "底部反轉候選",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-17",
-      "window_end": "2026-10-27",
-      "window_return_pct": 24.25,
-      "max_drawdown_pct": -22.55
-    },
-    {
-      "symbol": "6426",
-      "name": "統新",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "對稱三角形",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 24.15,
-      "max_drawdown_pct": -20.05
-    },
-    {
-      "symbol": "6196",
-      "name": "帆宣",
-      "classification": "整理待突破",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 22.43,
-      "max_drawdown_pct": -13.99
-    },
-    {
-      "symbol": "6805",
-      "name": "富世達",
-      "classification": "底部反轉候選",
-      "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 21.95,
-      "max_drawdown_pct": -18.65
-    },
-    {
-      "symbol": "4908",
-      "name": "前鼎",
-      "classification": "底部反轉候選",
-      "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 21.91,
-      "max_drawdown_pct": -22.44
     },
     {
       "symbol": "8996",
       "name": "高力",
       "classification": "底部反轉候選",
       "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 20.58,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 32.64,
       "max_drawdown_pct": -14.83
     },
     {
-      "symbol": "3533",
-      "name": "嘉澤",
+      "symbol": "5309",
+      "name": "系統電",
       "classification": "多頭延續／持續創高",
       "pattern_name": "上升趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 19.94,
-      "max_drawdown_pct": -13.47
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 29.51,
+      "max_drawdown_pct": -10.05
+    },
+    {
+      "symbol": "6173",
+      "name": "信昌電",
+      "classification": "下降趨勢／弱勢整理",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-18",
+      "window_end": "2026-10-28",
+      "window_return_pct": 29.25,
+      "max_drawdown_pct": -22.55
+    },
+    {
+      "symbol": "1815",
+      "name": "富喬",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "上升趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 28.62,
+      "max_drawdown_pct": -14.94
+    },
+    {
+      "symbol": "3026",
+      "name": "禾伸堂",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 22.31,
+      "max_drawdown_pct": -19.5
+    },
+    {
+      "symbol": "3483",
+      "name": "力致",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "上升趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 22.21,
+      "max_drawdown_pct": -11.83
+    },
+    {
+      "symbol": "6510",
+      "name": "精測",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 22.14,
+      "max_drawdown_pct": -21.49
+    },
+    {
+      "symbol": "3693",
+      "name": "營邦",
+      "classification": "下降趨勢／弱勢整理",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 21.82,
+      "max_drawdown_pct": -14.19
+    },
+    {
+      "symbol": "6805",
+      "name": "富世達",
+      "classification": "底部反轉候選",
+      "pattern_name": "雙底",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 21.48,
+      "max_drawdown_pct": -18.65
+    },
+    {
+      "symbol": "4958",
+      "name": "臻鼎-KY",
+      "classification": "多頭延續／持續創高",
+      "pattern_name": "上升趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 21.41,
+      "max_drawdown_pct": -13.46
     },
     {
       "symbol": "4938",
       "name": "和碩",
       "classification": "底部反轉候選",
       "pattern_name": "雙底突破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 18.24,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 20.94,
       "max_drawdown_pct": -7.44
     },
     {
-      "symbol": "3380",
-      "name": "明泰",
-      "classification": "整理待突破",
-      "pattern_name": "上升三角形",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 17.98,
-      "max_drawdown_pct": -8.6
-    },
-    {
-      "symbol": "4906",
-      "name": "正文",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 17.51,
-      "max_drawdown_pct": -9.48
-    },
-    {
-      "symbol": "3483",
-      "name": "力致",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 17.43,
-      "max_drawdown_pct": -11.83
-    },
-    {
-      "symbol": "4958",
-      "name": "臻鼎-KY",
-      "classification": "整理待突破",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 17.12,
-      "max_drawdown_pct": -13.46
-    },
-    {
-      "symbol": "6257",
-      "name": "矽格",
+      "symbol": "6426",
+      "name": "統新",
       "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 16.88,
-      "max_drawdown_pct": -19.16
+      "pattern_name": "對稱三角形",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 20.37,
+      "max_drawdown_pct": -20.05
     },
     {
-      "symbol": "3264",
-      "name": "欣銓",
-      "classification": "底部反轉候選",
-      "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 16.43,
-      "max_drawdown_pct": -14.96
-    },
-    {
-      "symbol": "3715",
-      "name": "定穎投控",
-      "classification": "底部反轉候選",
-      "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 14.61,
-      "max_drawdown_pct": -12.22
-    },
-    {
-      "symbol": "3529",
-      "name": "力旺",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "下降三角形",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 14.58,
-      "max_drawdown_pct": -24.81
-    },
-    {
-      "symbol": "3044",
-      "name": "健鼎",
-      "classification": "整理待突破",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 12.74,
-      "max_drawdown_pct": -13.43
-    },
-    {
-      "symbol": "3189",
-      "name": "景碩",
-      "classification": "整理待突破",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 12.69,
-      "max_drawdown_pct": -15.21
-    },
-    {
-      "symbol": "3653",
-      "name": "健策",
-      "classification": "整理待突破",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 12.58,
-      "max_drawdown_pct": -18.67
-    },
-    {
-      "symbol": "3026",
-      "name": "禾伸堂",
-      "classification": "底部反轉候選",
-      "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 12.42,
-      "max_drawdown_pct": -19.5
-    },
-    {
-      "symbol": "1802",
-      "name": "台玻",
-      "classification": "底部反轉候選",
-      "pattern_name": "圓底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 12.41,
-      "max_drawdown_pct": -8.65
-    },
-    {
-      "symbol": "2449",
-      "name": "京元電子",
-      "classification": "底部反轉候選",
-      "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 12.32,
-      "max_drawdown_pct": -18.14
-    },
-    {
-      "symbol": "3035",
-      "name": "智原",
-      "classification": "整理待突破",
-      "pattern_name": "上升三角形",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 11.34,
-      "max_drawdown_pct": -11.34
-    },
-    {
-      "symbol": "2368",
-      "name": "金像電",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 11.23,
-      "max_drawdown_pct": -22.45
-    },
-    {
-      "symbol": "4576",
-      "name": "大銀微系統",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 11.17,
-      "max_drawdown_pct": -17.81
-    },
-    {
-      "symbol": "7717",
-      "name": "萊德光電-KY",
-      "classification": "底部反轉候選",
-      "pattern_name": "下降楔形",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 11.17,
-      "max_drawdown_pct": -27.96
+      "symbol": "3533",
+      "name": "嘉澤",
+      "classification": "多頭延續／持續創高",
+      "pattern_name": "上升趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 20.31,
+      "max_drawdown_pct": -13.47
     },
     {
       "symbol": "2455",
       "name": "全新",
       "classification": "高檔轉弱／反轉警示",
       "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 11.08,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 19.63,
       "max_drawdown_pct": -23.1
     },
     {
-      "symbol": "5340",
-      "name": "建榮",
+      "symbol": "6196",
+      "name": "帆宣",
       "classification": "整理待突破",
       "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 10.78,
-      "max_drawdown_pct": -12.51
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 18.4,
+      "max_drawdown_pct": -13.99
     },
     {
-      "symbol": "1597",
-      "name": "直得",
+      "symbol": "3189",
+      "name": "景碩",
+      "classification": "多頭延續／持續創高",
+      "pattern_name": "上升趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 17.48,
+      "max_drawdown_pct": -15.21
+    },
+    {
+      "symbol": "3711",
+      "name": "日月光投控",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 17.4,
+      "max_drawdown_pct": -14.57
+    },
+    {
+      "symbol": "3715",
+      "name": "定穎投控",
+      "classification": "底部反轉候選",
+      "pattern_name": "雙底",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 17.11,
+      "max_drawdown_pct": -12.22
+    },
+    {
+      "symbol": "3035",
+      "name": "智原",
+      "classification": "整理待突破",
+      "pattern_name": "上升三角形",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 16.62,
+      "max_drawdown_pct": -11.34
+    },
+    {
+      "symbol": "3380",
+      "name": "明泰",
+      "classification": "整理待突破",
+      "pattern_name": "上升三角形",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 16.22,
+      "max_drawdown_pct": -8.6
+    },
+    {
+      "symbol": "4908",
+      "name": "前鼎",
+      "classification": "底部反轉候選",
+      "pattern_name": "雙底",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 16.01,
+      "max_drawdown_pct": -22.44
+    },
+    {
+      "symbol": "6257",
+      "name": "矽格",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 14.71,
+      "max_drawdown_pct": -19.16
+    },
+    {
+      "symbol": "2368",
+      "name": "金像電",
       "classification": "高檔轉弱／反轉警示",
       "pattern_name": "雙頂",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 10.77,
-      "max_drawdown_pct": -15.89
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 13.94,
+      "max_drawdown_pct": -22.45
+    },
+    {
+      "symbol": "2449",
+      "name": "京元電子",
+      "classification": "底部反轉候選",
+      "pattern_name": "雙底",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 13.73,
+      "max_drawdown_pct": -18.14
     },
     {
       "symbol": "3707",
       "name": "漢磊",
       "classification": "整理待突破",
       "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 10.16,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 13.21,
       "max_drawdown_pct": -24.03
     },
     {
-      "symbol": "3711",
-      "name": "日月光投控",
-      "classification": "下降趨勢／弱勢整理",
+      "symbol": "3044",
+      "name": "健鼎",
+      "classification": "整理待突破",
       "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 10.15,
-      "max_drawdown_pct": -14.57
-    },
-    {
-      "symbol": "4977",
-      "name": "眾達-KY",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 9.68,
-      "max_drawdown_pct": -13.61
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 13.1,
+      "max_drawdown_pct": -13.43
     },
     {
       "symbol": "4540",
       "name": "全球傳動",
       "classification": "底部反轉候選",
-      "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 9.43,
+      "pattern_name": "雙底突破",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 12.22,
       "max_drawdown_pct": -8.31
     },
     {
-      "symbol": "3013",
-      "name": "晟銘電",
-      "classification": "整理待突破",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 8.64,
-      "max_drawdown_pct": -9.19
+      "symbol": "4576",
+      "name": "大銀微系統",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 12.07,
+      "max_drawdown_pct": -17.81
     },
     {
-      "symbol": "6510",
-      "name": "精測",
-      "classification": "下降趨勢／弱勢整理",
+      "symbol": "3653",
+      "name": "健策",
+      "classification": "整理待突破",
       "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 8.58,
-      "max_drawdown_pct": -21.49
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 11.35,
+      "max_drawdown_pct": -18.67
+    },
+    {
+      "symbol": "4906",
+      "name": "正文",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 11.13,
+      "max_drawdown_pct": -9.48
+    },
+    {
+      "symbol": "1597",
+      "name": "直得",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 10.78,
+      "max_drawdown_pct": -15.89
     },
     {
       "symbol": "6191",
       "name": "精成科",
-      "classification": "整理待突破",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 8.41,
+      "classification": "多頭延續／持續創高",
+      "pattern_name": "多頭旗形",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 10.48,
       "max_drawdown_pct": -9.02
+    },
+    {
+      "symbol": "5274",
+      "name": "信驊",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "頭肩頂",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 10.23,
+      "max_drawdown_pct": -23.94
+    },
+    {
+      "symbol": "5347",
+      "name": "世界",
+      "classification": "多頭延續／持續創高",
+      "pattern_name": "多頭旗形",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 10.2,
+      "max_drawdown_pct": -16.23
+    },
+    {
+      "symbol": "3529",
+      "name": "力旺",
+      "classification": "底部反轉候選",
+      "pattern_name": "下降三角形",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 10.17,
+      "max_drawdown_pct": -24.81
     },
     {
       "symbol": "8046",
       "name": "南電",
       "classification": "整理待突破",
       "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 8.19,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 10.17,
       "max_drawdown_pct": -20.85
     },
     {
-      "symbol": "5347",
-      "name": "世界",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 7.31,
-      "max_drawdown_pct": -16.23
+      "symbol": "1802",
+      "name": "台玻",
+      "classification": "多頭延續／持續創高",
+      "pattern_name": "上升趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 9.88,
+      "max_drawdown_pct": -8.65
     },
     {
-      "symbol": "2421",
-      "name": "建準",
+      "symbol": "4977",
+      "name": "眾達-KY",
       "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 6.94,
-      "max_drawdown_pct": -14.21
+      "pattern_name": "雙頂",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 9.68,
+      "max_drawdown_pct": -13.61
     },
     {
-      "symbol": "3231",
-      "name": "緯創",
+      "symbol": "5340",
+      "name": "建榮",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 9.53,
+      "max_drawdown_pct": -12.51
+    },
+    {
+      "symbol": "3264",
+      "name": "欣銓",
       "classification": "底部反轉候選",
       "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 6.72,
-      "max_drawdown_pct": -11.11
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 9.2,
+      "max_drawdown_pct": -16.37
     },
     {
       "symbol": "6533",
       "name": "晶心科",
-      "classification": "整理待突破",
-      "pattern_name": "上升三角形",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 6.16,
+      "classification": "底部反轉候選",
+      "pattern_name": "倒頭肩突破",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 9.11,
       "max_drawdown_pct": -27.15
-    },
-    {
-      "symbol": "3017",
-      "name": "奇鋐",
-      "classification": "底部反轉候選",
-      "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 6.1,
-      "max_drawdown_pct": -16.28
-    },
-    {
-      "symbol": "2454",
-      "name": "聯發科",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "頭肩頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 6.02,
-      "max_drawdown_pct": -25.07
-    },
-    {
-      "symbol": "5475",
-      "name": "德宏",
-      "classification": "底部反轉候選",
-      "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 5.78,
-      "max_drawdown_pct": -19.91
-    },
-    {
-      "symbol": "5269",
-      "name": "祥碩",
-      "classification": "底部反轉候選",
-      "pattern_name": "倒頭肩",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 5.65,
-      "max_drawdown_pct": -10.54
-    },
-    {
-      "symbol": "3338",
-      "name": "泰碩",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "頭肩頂",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 5.32,
-      "max_drawdown_pct": -10.33
-    },
-    {
-      "symbol": "6691",
-      "name": "洋基工程",
-      "classification": "整理待突破",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 5.19,
-      "max_drawdown_pct": -18.39
-    },
-    {
-      "symbol": "6197",
-      "name": "佳必琪",
-      "classification": "整理待突破",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 4.68,
-      "max_drawdown_pct": -19.85
     },
     {
       "symbol": "8086",
       "name": "宏捷科",
       "classification": "整理待突破",
       "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 4.51,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 8.38,
       "max_drawdown_pct": -22.73
     },
     {
-      "symbol": "5274",
-      "name": "信驊",
+      "symbol": "6117",
+      "name": "迎廣",
+      "classification": "多頭延續／持續創高",
+      "pattern_name": "上升趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 7.53,
+      "max_drawdown_pct": -12.7
+    },
+    {
+      "symbol": "2454",
+      "name": "聯發科",
       "classification": "高檔轉弱／反轉警示",
       "pattern_name": "頭肩頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 3.99,
-      "max_drawdown_pct": -23.94
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 7.35,
+      "max_drawdown_pct": -25.07
     },
     {
-      "symbol": "2376",
-      "name": "技嘉",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "頭肩頂",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 2.88,
-      "max_drawdown_pct": -10.68
-    },
-    {
-      "symbol": "6643",
-      "name": "M31",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "對稱三角形",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 2.77,
-      "max_drawdown_pct": -23.24
-    },
-    {
-      "symbol": "6205",
-      "name": "詮欣",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "上升三角形",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 2.76,
-      "max_drawdown_pct": -15.33
+      "symbol": "3013",
+      "name": "晟銘電",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 7.33,
+      "max_drawdown_pct": -9.19
     },
     {
       "symbol": "6683",
       "name": "雍智科技",
       "classification": "底部反轉候選",
       "pattern_name": "下降楔形",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 2.65,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 7.05,
       "max_drawdown_pct": -30.75
     },
     {
-      "symbol": "2395",
-      "name": "研華",
-      "classification": "底部反轉候選",
-      "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 2.54,
-      "max_drawdown_pct": -9.46
-    },
-    {
-      "symbol": "6117",
-      "name": "迎廣",
-      "classification": "整理待突破",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 2.54,
-      "max_drawdown_pct": -12.7
-    },
-    {
-      "symbol": "6230",
-      "name": "尼得科超眾",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 1.88,
-      "max_drawdown_pct": -7.3
-    },
-    {
-      "symbol": "2317",
-      "name": "鴻海",
-      "classification": "整理待突破",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 1.85,
-      "max_drawdown_pct": -6.45
-    },
-    {
-      "symbol": "6613",
-      "name": "朋億*",
+      "symbol": "3231",
+      "name": "緯創",
       "classification": "高檔轉弱／反轉警示",
       "pattern_name": "雙頂",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 1.41,
-      "max_drawdown_pct": -13.79
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 6.87,
+      "max_drawdown_pct": -11.11
     },
     {
-      "symbol": "2404",
-      "name": "漢唐",
+      "symbol": "7717",
+      "name": "萊德光電-KY",
+      "classification": "底部反轉候選",
+      "pattern_name": "下降楔形",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 6.23,
+      "max_drawdown_pct": -27.96
+    },
+    {
+      "symbol": "6197",
+      "name": "佳必琪",
       "classification": "整理待突破",
       "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 1.4,
-      "max_drawdown_pct": -18.73
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 5.86,
+      "max_drawdown_pct": -19.85
+    },
+    {
+      "symbol": "6691",
+      "name": "洋基工程",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 5.6,
+      "max_drawdown_pct": -18.39
+    },
+    {
+      "symbol": "6290",
+      "name": "良維",
+      "classification": "底部反轉候選",
+      "pattern_name": "雙底",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 5.39,
+      "max_drawdown_pct": -18.32
+    },
+    {
+      "symbol": "6643",
+      "name": "M31",
+      "classification": "整理待突破",
+      "pattern_name": "對稱三角形",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 4.27,
+      "max_drawdown_pct": -23.24
+    },
+    {
+      "symbol": "6449",
+      "name": "鈺邦",
+      "classification": "整理待突破",
+      "pattern_name": "杯柄",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 4.25,
+      "max_drawdown_pct": -20.66
+    },
+    {
+      "symbol": "5475",
+      "name": "德宏",
+      "classification": "底部反轉候選",
+      "pattern_name": "雙底",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 4.14,
+      "max_drawdown_pct": -19.91
+    },
+    {
+      "symbol": "2303",
+      "name": "聯電",
+      "classification": "下降趨勢／弱勢整理",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 3.64,
+      "max_drawdown_pct": -24.15
+    },
+    {
+      "symbol": "3338",
+      "name": "泰碩",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "頭肩頂",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 3.53,
+      "max_drawdown_pct": -10.33
     },
     {
       "symbol": "6187",
       "name": "萬潤",
       "classification": "整理待突破",
       "pattern_name": "杯柄",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 1.18,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 3.46,
       "max_drawdown_pct": -24.78
+    },
+    {
+      "symbol": "5269",
+      "name": "祥碩",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 3.44,
+      "max_drawdown_pct": -10.54
+    },
+    {
+      "symbol": "2376",
+      "name": "技嘉",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 3.13,
+      "max_drawdown_pct": -10.68
+    },
+    {
+      "symbol": "2360",
+      "name": "致茂",
+      "classification": "底部反轉候選",
+      "pattern_name": "雙底",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 2.78,
+      "max_drawdown_pct": -19.88
+    },
+    {
+      "symbol": "4967",
+      "name": "十銓",
+      "classification": "多頭延續／持續創高",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 2.57,
+      "max_drawdown_pct": -11.72
+    },
+    {
+      "symbol": "6205",
+      "name": "詮欣",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 2.49,
+      "max_drawdown_pct": -15.33
+    },
+    {
+      "symbol": "8358",
+      "name": "金居",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "頭肩頂",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 2.34,
+      "max_drawdown_pct": -26.23
     },
     {
       "symbol": "8027",
       "name": "鈦昇",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "對稱三角形",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 1.18,
+      "classification": "底部反轉候選",
+      "pattern_name": "倒頭肩",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 2.25,
       "max_drawdown_pct": -22.75
+    },
+    {
+      "symbol": "2317",
+      "name": "鴻海",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 2.03,
+      "max_drawdown_pct": -6.45
+    },
+    {
+      "symbol": "2421",
+      "name": "建準",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂跌破",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 1.98,
+      "max_drawdown_pct": -14.21
+    },
+    {
+      "symbol": "3017",
+      "name": "奇鋐",
+      "classification": "底部反轉候選",
+      "pattern_name": "雙底",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 1.9,
+      "max_drawdown_pct": -16.28
     },
     {
       "symbol": "6770",
       "name": "力積電",
       "classification": "高檔轉弱／反轉警示",
       "pattern_name": "雙頂",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 0.92,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 1.9,
       "max_drawdown_pct": -16.21
+    },
+    {
+      "symbol": "2327",
+      "name": "國巨",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 1.86,
+      "max_drawdown_pct": -21.64
+    },
+    {
+      "symbol": "2404",
+      "name": "漢唐",
+      "classification": "下降趨勢／弱勢整理",
+      "pattern_name": "上升三角形",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 1.85,
+      "max_drawdown_pct": -18.73
+    },
+    {
+      "symbol": "6223",
+      "name": "旺矽",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 1.49,
+      "max_drawdown_pct": -21.86
     },
     {
       "symbol": "2367",
       "name": "燿華",
-      "classification": "整理待突破",
-      "pattern_name": "杯柄",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 0.58,
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 1.23,
       "max_drawdown_pct": -13.17
     },
     {
-      "symbol": "3491",
-      "name": "昇達科",
-      "classification": "下降趨勢／弱勢整理",
+      "symbol": "2313",
+      "name": "華通",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂跌破",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 0.9,
+      "max_drawdown_pct": -14.29
+    },
+    {
+      "symbol": "3006",
+      "name": "晶豪科",
+      "classification": "整理待突破",
       "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 0.39,
-      "max_drawdown_pct": -25.66
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 0.73,
+      "max_drawdown_pct": -26.6
     },
     {
       "symbol": "2330",
       "name": "台積電",
       "classification": "整理待突破",
       "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 0.29,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 0.71,
       "max_drawdown_pct": -7.74
     },
     {
@@ -1275,479 +1357,399 @@
       "name": "神達",
       "classification": "底部反轉候選",
       "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": 0.05,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 0.68,
       "max_drawdown_pct": -7.77
     },
     {
-      "symbol": "6290",
-      "name": "良維",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -0.21,
-      "max_drawdown_pct": -18.32
-    },
-    {
-      "symbol": "1609",
-      "name": "大亞",
-      "classification": "整理待突破",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -0.27,
-      "max_drawdown_pct": -6.29
-    },
-    {
-      "symbol": "2382",
-      "name": "廣達",
-      "classification": "整理待突破",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -0.3,
-      "max_drawdown_pct": -9.5
-    },
-    {
-      "symbol": "2360",
-      "name": "致茂",
+      "symbol": "2395",
+      "name": "研華",
       "classification": "底部反轉候選",
       "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -0.51,
-      "max_drawdown_pct": -19.88
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 0.15,
+      "max_drawdown_pct": -9.46
+    },
+    {
+      "symbol": "6230",
+      "name": "尼得科超眾",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": 0.0,
+      "max_drawdown_pct": -7.3
+    },
+    {
+      "symbol": "3491",
+      "name": "昇達科",
+      "classification": "下降趨勢／弱勢整理",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -0.37,
+      "max_drawdown_pct": -25.66
     },
     {
       "symbol": "3596",
       "name": "智易",
       "classification": "整理待突破",
       "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
       "window_return_pct": -0.63,
       "max_drawdown_pct": -5.88
     },
     {
-      "symbol": "2313",
-      "name": "華通",
-      "classification": "底部反轉候選",
-      "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -0.69,
-      "max_drawdown_pct": -14.29
+      "symbol": "2382",
+      "name": "廣達",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -0.75,
+      "max_drawdown_pct": -9.5
     },
     {
       "symbol": "8131",
       "name": "福懋科",
       "classification": "整理待突破",
       "pattern_name": "杯柄",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -1.14,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -0.96,
       "max_drawdown_pct": -11.0
-    },
-    {
-      "symbol": "3211",
-      "name": "順達",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -1.21,
-      "max_drawdown_pct": -21.18
     },
     {
       "symbol": "3289",
       "name": "宜特",
       "classification": "底部反轉候選",
-      "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -1.85,
+      "pattern_name": "倒頭肩",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -1.42,
       "max_drawdown_pct": -9.44
     },
     {
-      "symbol": "4562",
-      "name": "穎漢",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -1.94,
-      "max_drawdown_pct": -9.92
-    },
-    {
-      "symbol": "8358",
-      "name": "金居",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "頭肩頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -1.98,
-      "max_drawdown_pct": -26.23
-    },
-    {
-      "symbol": "2303",
-      "name": "聯電",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -2.0,
-      "max_drawdown_pct": -24.15
-    },
-    {
-      "symbol": "6285",
-      "name": "啟碁",
-      "classification": "整理待突破",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -2.36,
-      "max_drawdown_pct": -13.47
-    },
-    {
-      "symbol": "1514",
-      "name": "亞力",
+      "symbol": "3090",
+      "name": "日電貿",
       "classification": "底部反轉候選",
       "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -2.49,
-      "max_drawdown_pct": -6.67
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -1.51,
+      "max_drawdown_pct": -16.62
     },
     {
       "symbol": "1504",
       "name": "東元",
       "classification": "底部反轉候選",
       "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -2.54,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -1.68,
       "max_drawdown_pct": -7.07
-    },
-    {
-      "symbol": "4967",
-      "name": "十銓",
-      "classification": "整理待突破",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -3.12,
-      "max_drawdown_pct": -11.72
-    },
-    {
-      "symbol": "3037",
-      "name": "欣興",
-      "classification": "整理待突破",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -3.2,
-      "max_drawdown_pct": -23.56
-    },
-    {
-      "symbol": "2356",
-      "name": "英業達",
-      "classification": "整理待突破",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -3.67,
-      "max_drawdown_pct": -15.11
-    },
-    {
-      "symbol": "1513",
-      "name": "中興電",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -3.93,
-      "max_drawdown_pct": -6.74
     },
     {
       "symbol": "5443",
       "name": "均豪",
       "classification": "高檔轉弱／反轉警示",
       "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -4.0,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -1.9,
       "max_drawdown_pct": -18.0
     },
     {
-      "symbol": "1503",
-      "name": "士電",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -4.01,
-      "max_drawdown_pct": -10.12
-    },
-    {
-      "symbol": "6449",
-      "name": "鈺邦",
+      "symbol": "1609",
+      "name": "大亞",
       "classification": "整理待突破",
-      "pattern_name": "杯柄",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -4.02,
-      "max_drawdown_pct": -20.66
-    },
-    {
-      "symbol": "3323",
-      "name": "加百裕",
-      "classification": "整理待突破",
-      "pattern_name": "杯柄",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -4.1,
-      "max_drawdown_pct": -13.07
-    },
-    {
-      "symbol": "5388",
-      "name": "中磊",
-      "classification": "底部反轉候選",
-      "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -4.15,
-      "max_drawdown_pct": -8.39
-    },
-    {
-      "symbol": "2327",
-      "name": "國巨",
-      "classification": "下降趨勢／弱勢整理",
       "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -4.23,
-      "max_drawdown_pct": -21.64
-    },
-    {
-      "symbol": "6830",
-      "name": "汎銓",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -4.48,
-      "max_drawdown_pct": -24.08
-    },
-    {
-      "symbol": "6640",
-      "name": "均華",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -4.49,
-      "max_drawdown_pct": -28.77
-    },
-    {
-      "symbol": "2049",
-      "name": "上銀",
-      "classification": "底部反轉候選",
-      "pattern_name": "下降楔形",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -4.92,
-      "max_drawdown_pct": -19.3
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -1.97,
+      "max_drawdown_pct": -6.29
     },
     {
       "symbol": "2478",
       "name": "大毅",
-      "classification": "下降趨勢／弱勢整理",
+      "classification": "整理待突破",
       "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -4.98,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -2.05,
       "max_drawdown_pct": -19.37
     },
     {
-      "symbol": "3015",
-      "name": "全漢",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -5.66,
-      "max_drawdown_pct": -9.42
-    },
-    {
-      "symbol": "6121",
-      "name": "新普",
-      "classification": "整理待突破",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -5.78,
-      "max_drawdown_pct": -11.74
+      "symbol": "6285",
+      "name": "啟碁",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂跌破",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -2.27,
+      "max_drawdown_pct": -13.47
     },
     {
       "symbol": "2451",
       "name": "創見",
       "classification": "底部反轉候選",
-      "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -5.85,
+      "pattern_name": "雙底突破",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -2.49,
       "max_drawdown_pct": -10.63
     },
     {
-      "symbol": "6215",
-      "name": "和椿",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -5.89,
-      "max_drawdown_pct": -11.24
+      "symbol": "6613",
+      "name": "朋億*",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -2.5,
+      "max_drawdown_pct": -13.79
     },
     {
-      "symbol": "6409",
-      "name": "旭隼",
-      "classification": "底部反轉候選",
-      "pattern_name": "雙底突破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -5.98,
-      "max_drawdown_pct": -18.28
-    },
-    {
-      "symbol": "4966",
-      "name": "譜瑞-KY",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -6.12,
-      "max_drawdown_pct": -13.22
-    },
-    {
-      "symbol": "4991",
-      "name": "環宇-KY",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -6.4,
-      "max_drawdown_pct": -23.71
-    },
-    {
-      "symbol": "6282",
-      "name": "康舒",
+      "symbol": "5351",
+      "name": "鈺創",
       "classification": "底部反轉候選",
       "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -6.48,
-      "max_drawdown_pct": -9.96
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -2.56,
+      "max_drawdown_pct": -16.32
     },
     {
-      "symbol": "6239",
-      "name": "力成",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -6.95,
-      "max_drawdown_pct": -20.13
-    },
-    {
-      "symbol": "6531",
-      "name": "愛普*",
+      "symbol": "6640",
+      "name": "均華",
       "classification": "底部反轉候選",
-      "pattern_name": "頭肩頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -7.08,
-      "max_drawdown_pct": -24.64
+      "pattern_name": "雙頂跌破",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -2.59,
+      "max_drawdown_pct": -28.77
+    },
+    {
+      "symbol": "2049",
+      "name": "上銀",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -2.69,
+      "max_drawdown_pct": -19.3
+    },
+    {
+      "symbol": "4562",
+      "name": "穎漢",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -2.85,
+      "max_drawdown_pct": -9.92
+    },
+    {
+      "symbol": "3357",
+      "name": "臺慶科",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -2.86,
+      "max_drawdown_pct": -14.79
+    },
+    {
+      "symbol": "3661",
+      "name": "世芯-KY",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -3.29,
+      "max_drawdown_pct": -22.32
+    },
+    {
+      "symbol": "1514",
+      "name": "亞力",
+      "classification": "底部反轉候選",
+      "pattern_name": "雙底",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -3.53,
+      "max_drawdown_pct": -6.67
     },
     {
       "symbol": "3234",
       "name": "光環",
       "classification": "底部反轉候選",
       "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -7.12,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -3.6,
       "max_drawdown_pct": -22.51
     },
     {
-      "symbol": "3006",
-      "name": "晶豪科",
+      "symbol": "6830",
+      "name": "汎銓",
       "classification": "底部反轉候選",
-      "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -7.22,
-      "max_drawdown_pct": -26.6
+      "pattern_name": "雙頂跌破",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -3.61,
+      "max_drawdown_pct": -24.08
     },
     {
       "symbol": "2375",
       "name": "凱美",
       "classification": "底部反轉候選",
       "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -7.35,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -3.63,
       "max_drawdown_pct": -16.85
     },
     {
-      "symbol": "3526",
-      "name": "凡甲",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -7.55,
-      "max_drawdown_pct": -10.14
+      "symbol": "8299",
+      "name": "群聯",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -4.0,
+      "max_drawdown_pct": -17.38
     },
     {
-      "symbol": "3357",
-      "name": "臺慶科",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -7.64,
-      "max_drawdown_pct": -14.79
+      "symbol": "5388",
+      "name": "中磊",
+      "classification": "底部反轉候選",
+      "pattern_name": "雙底",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -4.01,
+      "max_drawdown_pct": -8.39
+    },
+    {
+      "symbol": "1513",
+      "name": "中興電",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -4.22,
+      "max_drawdown_pct": -6.74
+    },
+    {
+      "symbol": "6121",
+      "name": "新普",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -4.38,
+      "max_drawdown_pct": -11.74
+    },
+    {
+      "symbol": "2356",
+      "name": "英業達",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -4.49,
+      "max_drawdown_pct": -15.11
     },
     {
       "symbol": "2472",
       "name": "立隆電",
-      "classification": "下降趨勢／弱勢整理",
+      "classification": "整理待突破",
       "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -7.8,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -4.58,
       "max_drawdown_pct": -17.62
     },
     {
-      "symbol": "3090",
-      "name": "日電貿",
+      "symbol": "6239",
+      "name": "力成",
+      "classification": "底部反轉候選",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -4.72,
+      "max_drawdown_pct": -20.13
+    },
+    {
+      "symbol": "3323",
+      "name": "加百裕",
+      "classification": "整理待突破",
+      "pattern_name": "杯柄",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -4.84,
+      "max_drawdown_pct": -13.07
+    },
+    {
+      "symbol": "3037",
+      "name": "欣興",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -5.17,
+      "max_drawdown_pct": -23.56
+    },
+    {
+      "symbol": "2344",
+      "name": "華邦電",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -5.23,
+      "max_drawdown_pct": -18.88
+    },
+    {
+      "symbol": "1503",
+      "name": "士電",
       "classification": "高檔轉弱／反轉警示",
       "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -7.83,
-      "max_drawdown_pct": -16.62
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -5.45,
+      "max_drawdown_pct": -10.12
+    },
+    {
+      "symbol": "6215",
+      "name": "和椿",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂跌破",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -5.6,
+      "max_drawdown_pct": -11.24
+    },
+    {
+      "symbol": "3015",
+      "name": "全漢",
+      "classification": "下降趨勢／弱勢整理",
+      "pattern_name": "下降趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -6.15,
+      "max_drawdown_pct": -9.42
     },
     {
       "symbol": "2324",
       "name": "仁寶",
       "classification": "底部反轉候選",
-      "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -7.84,
+      "pattern_name": "雙底突破",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -7.33,
       "max_drawdown_pct": -14.66
     },
     {
@@ -1755,469 +1757,489 @@
       "name": "優群",
       "classification": "底部反轉候選",
       "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -8.12,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -7.33,
       "max_drawdown_pct": -9.78
     },
     {
-      "symbol": "5351",
-      "name": "鈺創",
-      "classification": "底部反轉候選",
-      "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -8.23,
-      "max_drawdown_pct": -16.32
-    },
-    {
-      "symbol": "8299",
-      "name": "群聯",
-      "classification": "底部反轉候選",
-      "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -8.39,
-      "max_drawdown_pct": -17.38
-    },
-    {
-      "symbol": "3661",
-      "name": "世芯-KY",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -8.87,
-      "max_drawdown_pct": -22.32
-    },
-    {
-      "symbol": "2344",
-      "name": "華邦電",
-      "classification": "底部反轉候選",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -8.94,
-      "max_drawdown_pct": -18.88
-    },
-    {
-      "symbol": "6669",
-      "name": "緯穎",
+      "symbol": "3211",
+      "name": "順達",
       "classification": "下降趨勢／弱勢整理",
       "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -9.68,
-      "max_drawdown_pct": -29.64
-    },
-    {
-      "symbol": "3131",
-      "name": "弘塑",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -10.84,
-      "max_drawdown_pct": -24.67
-    },
-    {
-      "symbol": "2308",
-      "name": "台達電",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -11.7,
-      "max_drawdown_pct": -26.34
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -7.42,
+      "max_drawdown_pct": -21.18
     },
     {
       "symbol": "5536",
       "name": "聖暉*",
       "classification": "下降趨勢／弱勢整理",
       "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -11.72,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -7.73,
       "max_drawdown_pct": -27.94
-    },
-    {
-      "symbol": "8374",
-      "name": "羅昇",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -11.74,
-      "max_drawdown_pct": -15.26
-    },
-    {
-      "symbol": "3023",
-      "name": "信邦",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -11.86,
-      "max_drawdown_pct": -16.91
-    },
-    {
-      "symbol": "6412",
-      "name": "群電",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -11.86,
-      "max_drawdown_pct": -13.64
-    },
-    {
-      "symbol": "4585",
-      "name": "達明",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -12.33,
-      "max_drawdown_pct": -13.2
-    },
-    {
-      "symbol": "6139",
-      "name": "亞翔",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -12.49,
-      "max_drawdown_pct": -19.5
-    },
-    {
-      "symbol": "2392",
-      "name": "正崴",
-      "classification": "底部反轉候選",
-      "pattern_name": "雙底",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -12.53,
-      "max_drawdown_pct": -16.18
-    },
-    {
-      "symbol": "2345",
-      "name": "智邦",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -13.3,
-      "max_drawdown_pct": -20.18
-    },
-    {
-      "symbol": "6588",
-      "name": "東典光電",
-      "classification": "底部反轉候選",
-      "pattern_name": "下降楔形",
-      "window_start": "2026-08-25",
-      "window_end": "2026-10-22",
-      "window_return_pct": -13.3,
-      "max_drawdown_pct": -25.74
-    },
-    {
-      "symbol": "3587",
-      "name": "閎康",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -13.32,
-      "max_drawdown_pct": -18.3
-    },
-    {
-      "symbol": "8155",
-      "name": "博智",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -13.43,
-      "max_drawdown_pct": -24.6
     },
     {
       "symbol": "2408",
       "name": "南亞科",
       "classification": "底部反轉候選",
       "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -13.53,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -7.74,
       "max_drawdown_pct": -23.76
     },
     {
-      "symbol": "6274",
-      "name": "台燿",
-      "classification": "下降趨勢／弱勢整理",
+      "symbol": "6531",
+      "name": "愛普*",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "頭肩頂跌破",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -7.97,
+      "max_drawdown_pct": -24.64
+    },
+    {
+      "symbol": "3260",
+      "name": "威剛",
+      "classification": "整理待突破",
       "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -13.8,
-      "max_drawdown_pct": -28.09
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -8.46,
+      "max_drawdown_pct": -17.4
     },
     {
-      "symbol": "6442",
-      "name": "光聖",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -14.02,
-      "max_drawdown_pct": -23.97
-    },
-    {
-      "symbol": "6223",
-      "name": "旺矽",
+      "symbol": "4966",
+      "name": "譜瑞-KY",
       "classification": "高檔轉弱／反轉警示",
       "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -14.46,
-      "max_drawdown_pct": -21.86
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -8.85,
+      "max_drawdown_pct": -13.22
     },
     {
-      "symbol": "3583",
-      "name": "辛耘",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -14.57,
-      "max_drawdown_pct": -23.42
-    },
-    {
-      "symbol": "2301",
-      "name": "光寶科",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -14.7,
-      "max_drawdown_pct": -20.47
-    },
-    {
-      "symbol": "2383",
-      "name": "台光電",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -14.72,
-      "max_drawdown_pct": -22.76
-    },
-    {
-      "symbol": "2467",
-      "name": "志聖",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -15.14,
-      "max_drawdown_pct": -27.56
-    },
-    {
-      "symbol": "3081",
-      "name": "聯亞",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -15.54,
-      "max_drawdown_pct": -32.72
-    },
-    {
-      "symbol": "2337",
-      "name": "旺宏",
+      "symbol": "6282",
+      "name": "康舒",
       "classification": "底部反轉候選",
-      "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -15.57,
-      "max_drawdown_pct": -21.96
+      "pattern_name": "雙底",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -9.16,
+      "max_drawdown_pct": -9.96
     },
     {
-      "symbol": "4583",
-      "name": "台灣精銳",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -15.83,
-      "max_drawdown_pct": -19.44
-    },
-    {
-      "symbol": "7769",
-      "name": "鴻勁",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -16.1,
-      "max_drawdown_pct": -26.4
-    },
-    {
-      "symbol": "2359",
-      "name": "所羅門",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -16.21,
-      "max_drawdown_pct": -22.03
+      "symbol": "6409",
+      "name": "旭隼",
+      "classification": "底部反轉候選",
+      "pattern_name": "雙底",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -9.42,
+      "max_drawdown_pct": -18.28
     },
     {
       "symbol": "3665",
       "name": "貿聯-KY",
       "classification": "下降趨勢／弱勢整理",
       "pattern_name": "箱型整理",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -16.39,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -9.73,
       "max_drawdown_pct": -33.14
+    },
+    {
+      "symbol": "4991",
+      "name": "環宇-KY",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -9.81,
+      "max_drawdown_pct": -23.71
+    },
+    {
+      "symbol": "4971",
+      "name": "IET-KY",
+      "classification": "底部反轉候選",
+      "pattern_name": "雙頂跌破",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -9.96,
+      "max_drawdown_pct": -32.74
+    },
+    {
+      "symbol": "6274",
+      "name": "台燿",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -10.13,
+      "max_drawdown_pct": -28.09
+    },
+    {
+      "symbol": "6412",
+      "name": "群電",
+      "classification": "下降趨勢／弱勢整理",
+      "pattern_name": "下降趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -10.77,
+      "max_drawdown_pct": -13.64
+    },
+    {
+      "symbol": "3587",
+      "name": "閎康",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -11.15,
+      "max_drawdown_pct": -18.3
+    },
+    {
+      "symbol": "8374",
+      "name": "羅昇",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -11.38,
+      "max_drawdown_pct": -15.26
+    },
+    {
+      "symbol": "2308",
+      "name": "台達電",
+      "classification": "下降趨勢／弱勢整理",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -11.43,
+      "max_drawdown_pct": -26.34
+    },
+    {
+      "symbol": "4585",
+      "name": "達明",
+      "classification": "下降趨勢／弱勢整理",
+      "pattern_name": "下降趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -11.46,
+      "max_drawdown_pct": -13.2
+    },
+    {
+      "symbol": "2345",
+      "name": "智邦",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -11.68,
+      "max_drawdown_pct": -20.18
+    },
+    {
+      "symbol": "3526",
+      "name": "凡甲",
+      "classification": "下降趨勢／弱勢整理",
+      "pattern_name": "下降趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -12.14,
+      "max_drawdown_pct": -13.99
+    },
+    {
+      "symbol": "7769",
+      "name": "鴻勁",
+      "classification": "底部反轉候選",
+      "pattern_name": "雙頂",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -12.15,
+      "max_drawdown_pct": -26.4
+    },
+    {
+      "symbol": "2392",
+      "name": "正崴",
+      "classification": "底部反轉候選",
+      "pattern_name": "雙底",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -12.4,
+      "max_drawdown_pct": -16.18
+    },
+    {
+      "symbol": "3023",
+      "name": "信邦",
+      "classification": "下降趨勢／弱勢整理",
+      "pattern_name": "下降趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -12.56,
+      "max_drawdown_pct": -19.12
+    },
+    {
+      "symbol": "6442",
+      "name": "光聖",
+      "classification": "下降趨勢／弱勢整理",
+      "pattern_name": "下降趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -12.73,
+      "max_drawdown_pct": -23.97
+    },
+    {
+      "symbol": "6139",
+      "name": "亞翔",
+      "classification": "底部反轉候選",
+      "pattern_name": "下降趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -13.29,
+      "max_drawdown_pct": -19.5
+    },
+    {
+      "symbol": "4583",
+      "name": "台灣精銳",
+      "classification": "下降趨勢／弱勢整理",
+      "pattern_name": "下降趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -13.82,
+      "max_drawdown_pct": -19.44
+    },
+    {
+      "symbol": "6669",
+      "name": "緯穎",
+      "classification": "下降趨勢／弱勢整理",
+      "pattern_name": "下降趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -14.27,
+      "max_drawdown_pct": -29.64
+    },
+    {
+      "symbol": "2383",
+      "name": "台光電",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -14.37,
+      "max_drawdown_pct": -22.76
+    },
+    {
+      "symbol": "2301",
+      "name": "光寶科",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂跌破",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -14.82,
+      "max_drawdown_pct": -20.47
+    },
+    {
+      "symbol": "2467",
+      "name": "志聖",
+      "classification": "下降趨勢／弱勢整理",
+      "pattern_name": "下降趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -15.96,
+      "max_drawdown_pct": -27.56
     },
     {
       "symbol": "4931",
       "name": "新盛力",
       "classification": "高檔轉弱／反轉警示",
       "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -17.14,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -16.05,
       "max_drawdown_pct": -26.61
     },
     {
-      "symbol": "3260",
-      "name": "威剛",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -17.27,
-      "max_drawdown_pct": -17.9
+      "symbol": "3131",
+      "name": "弘塑",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂跌破",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -16.3,
+      "max_drawdown_pct": -24.67
     },
     {
-      "symbol": "6451",
-      "name": "訊芯-KY",
+      "symbol": "2359",
+      "name": "所羅門",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂跌破",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -16.38,
+      "max_drawdown_pct": -22.03
+    },
+    {
+      "symbol": "8155",
+      "name": "博智",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂跌破",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -16.55,
+      "max_drawdown_pct": -24.6
+    },
+    {
+      "symbol": "3583",
+      "name": "辛耘",
       "classification": "下降趨勢／弱勢整理",
       "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -17.73,
-      "max_drawdown_pct": -30.4
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -17.0,
+      "max_drawdown_pct": -23.42
+    },
+    {
+      "symbol": "8271",
+      "name": "宇瞻",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -17.1,
+      "max_drawdown_pct": -24.36
     },
     {
       "symbol": "1519",
       "name": "華城",
       "classification": "下降趨勢／弱勢整理",
       "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -18.41,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -17.43,
       "max_drawdown_pct": -24.03
     },
     {
-      "symbol": "4971",
-      "name": "IET-KY",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -18.41,
-      "max_drawdown_pct": -32.74
-    },
-    {
-      "symbol": "3450",
-      "name": "聯鈞",
-      "classification": "高檔轉弱／反轉警示",
-      "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -19.51,
-      "max_drawdown_pct": -34.37
-    },
-    {
-      "symbol": "8210",
-      "name": "勤誠",
+      "symbol": "2337",
+      "name": "旺宏",
       "classification": "下降趨勢／弱勢整理",
       "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -19.69,
-      "max_drawdown_pct": -22.83
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -17.53,
+      "max_drawdown_pct": -21.96
     },
     {
       "symbol": "3363",
       "name": "上詮",
       "classification": "高檔轉弱／反轉警示",
       "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -19.82,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -18.0,
       "max_drawdown_pct": -36.45
     },
     {
-      "symbol": "8271",
-      "name": "宇瞻",
+      "symbol": "6515",
+      "name": "穎崴",
       "classification": "下降趨勢／弱勢整理",
       "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -20.65,
-      "max_drawdown_pct": -24.36
-    },
-    {
-      "symbol": "1590",
-      "name": "亞德客-KY",
-      "classification": "下降趨勢／弱勢整理",
-      "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -21.92,
-      "max_drawdown_pct": -25.68
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -18.09,
+      "max_drawdown_pct": -37.99
     },
     {
       "symbol": "4979",
       "name": "華星光",
       "classification": "下降趨勢／弱勢整理",
       "pattern_name": "下降趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -18.31,
+      "max_drawdown_pct": -28.46
+    },
+    {
+      "symbol": "6451",
+      "name": "訊芯-KY",
+      "classification": "下降趨勢／弱勢整理",
+      "pattern_name": "下降趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -19.03,
+      "max_drawdown_pct": -30.4
+    },
+    {
+      "symbol": "8210",
+      "name": "勤誠",
+      "classification": "下降趨勢／弱勢整理",
+      "pattern_name": "下降趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -19.82,
+      "max_drawdown_pct": -22.83
+    },
+    {
+      "symbol": "3081",
+      "name": "聯亞",
+      "classification": "整理待突破",
+      "pattern_name": "箱型整理",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -20.74,
+      "max_drawdown_pct": -32.72
+    },
+    {
+      "symbol": "6588",
+      "name": "東典光電",
+      "classification": "底部反轉候選",
+      "pattern_name": "下降楔形",
       "window_start": "2026-08-26",
       "window_end": "2026-10-27",
-      "window_return_pct": -22.21,
-      "max_drawdown_pct": -28.46
+      "window_return_pct": -20.81,
+      "max_drawdown_pct": -25.74
+    },
+    {
+      "symbol": "1590",
+      "name": "亞德客-KY",
+      "classification": "下降趨勢／弱勢整理",
+      "pattern_name": "下降趨勢",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -22.45,
+      "max_drawdown_pct": -25.68
+    },
+    {
+      "symbol": "3450",
+      "name": "聯鈞",
+      "classification": "高檔轉弱／反轉警示",
+      "pattern_name": "雙頂跌破",
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -23.08,
+      "max_drawdown_pct": -34.37
     },
     {
       "symbol": "7734",
       "name": "印能科技",
       "classification": "下降趨勢／弱勢整理",
       "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -22.66,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -23.39,
       "max_drawdown_pct": -28.55
-    },
-    {
-      "symbol": "6515",
-      "name": "穎崴",
-      "classification": "底部反轉候選",
-      "pattern_name": "下降楔形",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -23.66,
-      "max_drawdown_pct": -37.99
     },
     {
       "symbol": "6584",
       "name": "南俊國際",
       "classification": "下降趨勢／弱勢整理",
       "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -27.49,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -26.61,
       "max_drawdown_pct": -36.85
     },
     {
@@ -2225,9 +2247,9 @@
       "name": "波若威",
       "classification": "下降趨勢／弱勢整理",
       "pattern_name": "下降趨勢",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -30.13,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -26.77,
       "max_drawdown_pct": -30.76
     },
     {
@@ -2235,9 +2257,9 @@
       "name": "川湖",
       "classification": "高檔轉弱／反轉警示",
       "pattern_name": "雙頂跌破",
-      "window_start": "2026-08-26",
-      "window_end": "2026-10-27",
-      "window_return_pct": -31.08,
+      "window_start": "2026-08-27",
+      "window_end": "2026-10-28",
+      "window_return_pct": -29.8,
       "max_drawdown_pct": -32.78
     }
   ],
