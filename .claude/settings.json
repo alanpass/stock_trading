@@ -1,3 +1,32 @@
 {
-  "enabledMcpjsonServers": ["tw-stock-research"]
+  "enabledMcpjsonServers": ["tw-stock-research"],
+  "extraKnownMarketplaces": {
+    "claude-for-financial-services": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/financial-services"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "equity-research@claude-for-financial-services": true,
+    "financial-analysis@claude-for-financial-services": true,
+    "earnings-reviewer@claude-for-financial-services": false,
+    "market-researcher@claude-for-financial-services": false,
+    "investment-banking@claude-for-financial-services": false,
+    "private-equity@claude-for-financial-services": false,
+    "fund-admin@claude-for-financial-services": false,
+    "operations@claude-for-financial-services": false,
+    "pitch-agent@claude-for-financial-services": false,
+    "meeting-prep-agent@claude-for-financial-services": false,
+    "model-builder@claude-for-financial-services": false,
+    "gl-reconciler@claude-for-financial-services": false,
+    "kyc-screener@claude-for-financial-services": false,
+    "valuation-reviewer@claude-for-financial-services": false,
+    "month-end-closer@claude-for-financial-services": false,
+    "statement-auditor@claude-for-financial-services": false,
+    "lseg@claude-for-financial-services": false,
+    "sp-global@claude-for-financial-services": false,
+    "claude-for-msft-365-install@claude-for-financial-services": false
+  }
 }
