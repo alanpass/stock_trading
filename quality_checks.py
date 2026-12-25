@@ -85,6 +85,75 @@ def quality_gate(check: dict, write_status_fn=None) -> int | None:
 
 
 # ----------------------------------------------------------------------------
+# 研究包的月營收／財報配對
+# ----------------------------------------------------------------------------
+CODE_KEYS = ("公司代號", "SecuritiesCompanyCode", "證券代號", "股票代號", "公司代碼")
+NAME_KEYS = ("公司名稱", "CompanyName")
+REVENUE_VALUE_KEYS = ("營業收入-當月營收", "營業收入-上月營收", "營業收入-去年當月營收")
+YOY_TOLERANCE = 0.1    # 年增率與用原始營收重算的結果最多差幾個百分點
+YOY_EXTREME = 300.0    # 年增率絕對值達到這個數就提醒人工確認（世芯、南亞科等曾真的超過，所以只列警告）
+
+
+def _row_value(row: dict[str, Any], keys: tuple[str, ...]) -> str:
+    """取出資料列中第一個有值的欄位文字。"""
+    return next((str(row[k]).strip() for k in keys if str(row.get(k) or "").strip()), "")
+
+
+def _number(value: Any) -> float | None:
+    """把含逗號的數字文字轉成浮點數。"""
+    return _to_float(str(value if value is not None else "").replace(",", ""))
+
+
+def check_revenue_snapshots(package: dict[str, Any]) -> dict[str, Any]:
+    """檢查研究包的月營收與財報是否配到正確公司、年增率是否合理。
+
+    錯誤：原始資料列的公司代號不符、營收值等於股票代號、年增率與原始營收重算不符。
+    警告：年增率幅度極大但算得回來、缺少月營收。
+    """
+    errors: list[str] = []
+    warnings: list[str] = []
+    snapshots = [x for x in package.get("financial_snapshots") or [] if isinstance(x, dict)]
+    for x in snapshots:
+        sym = clean_symbol(x.get("symbol"))
+        rev = x.get("raw_revenue") or {}
+        for label, row in (("月營收", rev), ("財報", x.get("raw_financial") or {})):
+            code = _row_value(row, CODE_KEYS)
+            if row and clean_symbol(code) != sym:
+                errors.append(f"{sym} 的{label}配到別家公司：{_row_value(row, NAME_KEYS)}（{code or '無代號'}）")
+
+        values = {k: _number(rev.get(k)) for k in REVENUE_VALUE_KEYS}
+        values["latest_month_revenue"] = _number(x.get("latest_month_revenue"))
+        same = [k for k, v in values.items() if v is not None and sym.isdigit() and v == float(sym)]
+        if same:
+            errors.append(f"{sym} 的營收值等於股票代號，疑似配對錯誤：{'、'.join(same)}")
+
+        yoy = _to_float(x.get("revenue_yoy"))
+        current, last_year = values[REVENUE_VALUE_KEYS[0]], values[REVENUE_VALUE_KEYS[2]]
+        if yoy is None:
+            if not last_year:
+                warnings.append(f"{sym} 沒有月營收年增率")
+            else:
+                errors.append(f"{sym} 有去年同月營收，卻沒有年增率")
+            continue
+        if current is not None and last_year:
+            expected = (current - last_year) / abs(last_year) * 100
+            if abs(expected - yoy) > YOY_TOLERANCE:
+                errors.append(f"{sym} 的營收年增率 {yoy:+.2f}% 與原始營收重算的 {expected:+.2f}% 不符")
+                continue
+        if abs(yoy) >= YOY_EXTREME:
+            warnings.append(f"{sym} 的營收年增率 {yoy:+.2f}% 幅度極大，引用前請再確認")
+
+    fundamentals = package.get("fundamentals")
+    for sym, item in (fundamentals if isinstance(fundamentals, dict) else {}).items():
+        rows = item.get("rows") if isinstance(item, dict) else None
+        wrong = [f"{_row_value(r, NAME_KEYS)}（{_row_value(r, CODE_KEYS)}）" for r in rows or []
+                 if isinstance(r, dict) and clean_symbol(_row_value(r, CODE_KEYS)) != clean_symbol(sym)]
+        if wrong:
+            errors.append(f"{sym} 的 fundamentals 混入別家公司：{'、'.join(wrong)}")
+    return _result(errors, warnings, snapshots=len(snapshots))
+
+
+# ----------------------------------------------------------------------------
 # 盤後研究
 # ----------------------------------------------------------------------------
 def validate_afterclose(report_date: str) -> dict[str, Any]:
@@ -102,8 +171,9 @@ def validate_afterclose(report_date: str) -> dict[str, Any]:
     if not isinstance(notes, dict):
         return _result(["agent_notes.json 必須是 JSON 物件"], [])
 
-    errors: list[str] = []
-    warnings: list[str] = []
+    revenue_check = check_revenue_snapshots(package)
+    errors: list[str] = [f"研究包資料錯誤（要重跑 --prepare，不是改筆記）：{e}" for e in revenue_check["errors"]]
+    warnings: list[str] = list(revenue_check["warnings"])
     if not str(notes.get("overview", "")).strip():
         errors.append("缺少 overview（今日盤後總結）")
     research = [n for n in notes.get("research_notes") or [] if isinstance(n, dict)]

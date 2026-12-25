@@ -39,7 +39,7 @@ from stock_api import INDUSTRIES, INDUSTRY_OVERRIDES, clean_symbol
 
 from agent_research_assistant import ResearchToolbox, _merge_cnyes_digest, _normalize as _normalize_agent_notes
 from ai_backend import AGENT_LABEL, AGENT_MODEL, AGENT_STATUS, is_agent_status
-from quality_checks import quality_gate, validate_afterclose
+from quality_checks import check_revenue_snapshots, quality_gate, validate_afterclose
 
 try:
     from cnyes_news_crawler import CnyesNewsCrawler
@@ -862,6 +862,13 @@ def build_research_package(now: pd.Timestamp, watchlist: list[str]) -> tuple[dic
     report["official_data_recovery"] = official_diag
     write_log(today, "OFFICIAL_COUNTS=" + json.dumps(report["official_sources"], ensure_ascii=False))
     write_log(today, f"FINANCIAL_SNAPSHOTS={len(report.get('financial_snapshots', []) or [])}")
+    # 月營收／財報配對檢查：結果寫進研究包與 brief，有錯誤時 --finalize 會拒絕寄信。
+    revenue_check = check_revenue_snapshots(report)
+    report["revenue_data_check"] = revenue_check
+    for err in revenue_check["errors"]:
+        write_log(today, f"REVENUE_CHECK_ERROR={err}")
+    for warn in revenue_check["warnings"]:
+        write_log(today, f"REVENUE_CHECK_WARNING={warn}")
     if official_diag.get("errors"):
         for err in official_diag["errors"][:8]:
             write_log(today, f"OFFICIAL_WARNING={err}")
@@ -1060,6 +1067,11 @@ def build_brief(report: dict[str, Any]) -> str:
         f = fin.get(s, {})
         name = m.get("name") or f.get("name") or (profiles.get(s, {}) or {}).get("name") or s
         lines.append(f"- {name}（{s}）今日 {_fmt_pct(m.get('today_change_percent'))}｜營收 {f.get('revenue_period','—')} YoY {_fmt_pct(f.get('revenue_yoy'))}｜EPS {f.get('eps','—')}（{f.get('income_period','—')}）")
+    check = report.get("revenue_data_check") or {}
+    if check.get("errors") or check.get("warnings"):
+        lines += ["", "## 營收／財報資料檢查",
+                  *[f"- 錯誤（不可引用）：{e}" for e in check.get("errors", [])],
+                  *[f"- 警告：{w}" for w in check.get("warnings", [])]]
     lines += ["", "## 近期法說會"]
     for x in (report.get("earnings_calls", []) or [])[:15]:
         if isinstance(x, dict) and not x.get("error"):

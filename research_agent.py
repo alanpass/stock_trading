@@ -142,6 +142,9 @@ INDUSTRY_CHAIN_SOURCES = {
     "26": "https://ic.tpex.org.tw/introduce.php",
 }
 
+# 官方表格的公司代號欄名（小寫）；TPEx 財報用英文欄名 SecuritiesCompanyCode。
+SYMBOL_COLUMNS = {"公司代號", "證券代號", "股票代號", "公司代碼", "code", "symbol", "securitiescompanycode"}
+
 
 @dataclass
 class NewsItem:
@@ -329,19 +332,19 @@ class ResearchAgent:
 
     @staticmethod
     def _pick_symbol_row(df: pd.DataFrame, symbol: str) -> pd.DataFrame:
-        """從表格找出該股票的資料列：先比對代號欄，再掃描全文。"""
+        """從表格找出該股票的資料列：只用公司代號欄精確比對，找不到就回傳空表。
+
+        不可退回全文或數值比對：營收、業外收支等數字可能剛好等於別檔股票的代號。
+        """
         if df is None or df.empty:
             return pd.DataFrame()
         symbol = clean_symbol(symbol)
-        # 優先使用代號欄位，找不到時才掃描字串。
         for col in df.columns:
-            c = str(col).strip().lower()
-            if c in {"公司代號", "證券代號", "code", "symbol", "公司代碼"}:
+            if str(col).strip().lower() in SYMBOL_COLUMNS:
                 m = df[col].astype(str).map(clean_symbol) == symbol
                 if m.any():
                     return df.loc[m].copy()
-        text = df.astype(str).agg(" ".join, axis=1)
-        return df.loc[text.str.contains(rf"(?<!\d){re.escape(symbol)}(?!\d)", regex=True, na=False)].copy()
+        return pd.DataFrame()
 
     @staticmethod
     def _numeric_field(row: dict[str, Any], keywords: list[str]) -> float:
@@ -374,6 +377,7 @@ class ResearchAgent:
                 hit = self._pick_symbol_row(df, symbol)
                 if not hit.empty:
                     rev_parts.extend(hit.to_dict("records")[-3:])
+                    break
             rev = rev_parts[-1] if rev_parts else {}
             revenue = self._numeric_field(inc, ["營業收入", "營業收入淨額", "OperatingRevenue"])
             gross_profit = self._numeric_field(inc, ["營業毛利", "營業毛利（損）", "GrossProfit"])
@@ -729,16 +733,11 @@ class ResearchAgent:
 
     # ---------------------------- fundamentals / market evidence ----------------------------
     def _select_symbol_revenue(self, symbol: str, twse_df: pd.DataFrame, tpex_df: pd.DataFrame) -> dict[str, Any]:
-        """從上市櫃營收表找出該股票最近的資料。"""
+        """從上市櫃營收表找出該股票最近的資料（公司代號精確比對）。"""
         symbol = clean_symbol(symbol)
         frames = []
         for df, market in [(twse_df, "TWSE"), (tpex_df, "TPEx")]:
-            if df is None or df.empty:
-                continue
-            tmp = df.copy()
-            text = tmp.astype(str).agg(" ".join, axis=1)
-            mask = text.str.contains(re.escape(symbol), na=False)
-            hit = tmp.loc[mask].tail(3)
+            hit = self._pick_symbol_row(df, symbol).tail(3)
             if not hit.empty:
                 frames.append((market, hit))
         out = {"symbol": symbol, "found": False, "rows": []}

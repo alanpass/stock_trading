@@ -13,7 +13,8 @@ python swing_engine.py signal [--dry-run] [--out DIR]   # 收盤後 17:30 之後
 python swing_engine.py execute                           # 開盤後 09:05 之後：以今天開盤價成交待執行委託
 python swing_engine.py status
 
-狀態寫在 output/swing/：state.json、trades.csv、nav.csv（格式與 v1 相同，trading-review/perf_summary.py 可直接讀）。
+狀態寫在 output/swing/：state.json、trades.csv、nav.csv（trading-review/perf_summary.py 可直接讀）。
+距上次換股的天數依 market_calendar 交易日曆計算，漏跑 signal 不影響；nav.csv 的 source 欄區分「即時」與「事後補算」。
 """
 from __future__ import annotations
 
@@ -34,6 +35,7 @@ if hasattr(sys.stdout, "reconfigure"):
 
 import universe_backtest as ub  # noqa: E402
 from daytrade_engine import eligibility, tick_size, to_tick  # noqa: E402
+from market_calendar import is_twse_trading_day  # noqa: E402
 from stock_api import FugleClient  # noqa: E402
 
 CAPITAL = 300_000
@@ -90,6 +92,17 @@ def _append_csv(out: Path, name: str, row: dict) -> None:
         if new:
             w.writeheader()
         w.writerow(row)
+
+
+def trading_days_since(start: str | None, end: date) -> int | None:
+    """依交易日曆計算 start（不含）到 end（含）之間的交易日數；start 為空時回傳 None。
+
+    不用「每跑一次加 1」：電腦沒開或排程漏跑時，換股才不會跟著延後。
+    """
+    if not start:
+        return None
+    first = date.fromisoformat(start)
+    return sum(is_twse_trading_day(first + timedelta(days=i), BASE) for i in range(1, (end - first).days + 1))
 
 
 # ---------------------------------------------------------------- 資料
@@ -288,11 +301,11 @@ def signal(dry_run: bool = False, out: Path = OUT) -> int:
         return 0
     mv = sum(p["last"] * p["shares"] for p in st["positions"].values())
     st["nav"] = round(st["cash"] + mv)
-    if st["days_since_rebalance"] is not None and not dry_run:
-        st["days_since_rebalance"] += 1
+    st["days_since_rebalance"] = trading_days_since(st.get("last_rebalance"), latest.date())
     if not dry_run:
         _append_csv(out, "nav.csv", {"date": str(today), "nav": st["nav"], "cash": round(st["cash"]),
-                                     "positions": len(st["positions"]), "return_pct": round((st["nav"] / st["capital"] - 1) * 100, 2)})
+                                     "positions": len(st["positions"]), "return_pct": round((st["nav"] / st["capital"] - 1) * 100, 2),
+                                     "source": "即時"})
     due = st["days_since_rebalance"] is None or st["days_since_rebalance"] >= STRATEGY["hold"] or dry_run
     msg = (f"{today} 淨值 {st['nav']:,}（{(st['nav'] / st['capital'] - 1) * 100:+.2f}%），現金 {st['cash']:,.0f}，"
            f"持股 {len(st['positions'])} 檔｜策略 {STRATEGY['name']}（{STRATEGY['status']}）")
@@ -409,7 +422,7 @@ def status(out: Path = OUT) -> int:
     print(f"策略 {STRATEGY['name']}（{STRATEGY['status']}）")
     print(f"本金 {st['capital']:,}，淨值 {st['nav']:,}（{(st['nav'] / st['capital'] - 1) * 100:+.2f}%），現金 {st['cash']:,.0f}，"
           f"累計股利 {st.get('dividends', 0):,.0f}")
-    print(f"上次換股 {st.get('last_rebalance')}，之後已過 {st.get('days_since_rebalance')} 個交易日")
+    print(f"上次換股 {st.get('last_rebalance')}，之後已過 {trading_days_since(st.get('last_rebalance'), date.today())} 個交易日")
     for s, p in st["positions"].items():
         print(f"  {s}{p.get('name', '')} {p['shares']} 股，成本 {p['avg']}，最新 {p['last']}，停損 {p.get('stop')}，"
               f"損益 {p['last'] * p['shares'] - p['cost_total'] + p.get('dividends', 0):+,.0f}")

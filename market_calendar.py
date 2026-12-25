@@ -21,6 +21,7 @@ import requests
 
 TWSE_HOLIDAY_URL = "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json"
 TAIPEI_TZ = ZoneInfo("Asia/Taipei")
+TRADING_DAY_NAMES = ("開始交易", "恢復交易", "最後交易日")   # 官方表中名稱含這些字的日期其實有開盤
 
 # 2026 官方日曆的安全 fallback；若官方 API 暫時不可用，至少不會把已知休市日誤判成交易日。
 # 程式啟動後仍會優先抓取官方資料並快取。
@@ -84,15 +85,19 @@ def _parse_rows(payload) -> dict[str, str]:
         d = f"{int(m.group(1)):04d}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
         name = str(values[1]).strip() if len(values) >= 2 else ""
         note = str(values[2]).strip() if len(values) >= 3 else ""
-        # 「開始交易日」明確視為交易日，其餘資料列按官方名稱/說明判定為休市。
-        if "開始交易" in name or "恢復交易" in name:
+        # 「開始交易日」「最後交易日」都是交易日，其餘資料列按官方名稱/說明判定為休市。
+        if any(k in name for k in TRADING_DAY_NAMES):
             continue
         out[d] = name or note or "市場休市"
     return out
 
 
 def _with_known(closed: dict[str, str], year: int) -> dict[str, str]:
-    """官方假日表不含臨時休市（例如 2026-10-23 當天沒有開盤），補上本檔已知的休市日。"""
+    """官方假日表不含臨時休市（例如 2026-10-23 當天沒有開盤），補上本檔已知的休市日。
+
+    舊快取可能把「農曆春節前最後交易日」這類交易日存成休市，讀取時一併剔除。
+    """
+    closed = {d: name for d, name in closed.items() if not any(k in name for k in TRADING_DAY_NAMES)}
     if year == 2026:
         return {**KNOWN_TWSE_CLOSED_2026, **closed}
     return closed
