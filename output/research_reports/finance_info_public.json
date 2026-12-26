@@ -3,8 +3,8 @@
   "report_type": "finance_info_public",
   "report_date": "2026-12-26",
   "updated_at": "2026-12-26T20:10:27+08:00",
-  "finished_at": "2026-12-26T20:10:33+08:00",
-  "published_at": "2026-12-26T20:10:34+08:00",
+  "finished_at": "2026-12-26T20:10:59+08:00",
+  "published_at": "2026-12-26T20:11:01+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -580,7 +580,7 @@
     "source_method": "api",
     "reused_from_previous_run": 4,
     "window_start": "2026-12-25T00:00:00+08:00",
-    "window_end": "2026-12-26T20:10:32.531035+08:00"
+    "window_end": "2026-12-26T20:10:32.479022+08:00"
   },
   "agent_stats": {
     "input": 58,
@@ -593,7 +593,7 @@
       "seconds": 0.1
     }
   },
-  "errors_count": 0,
+  "errors_count": 1,
   "news": [
     {
       "article_id": "6705440",
