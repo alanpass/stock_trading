@@ -2,9 +2,9 @@
   "schema_version": 1,
   "report_type": "finance_info_public",
   "report_date": "2026-12-28",
-  "updated_at": "2026-12-28T17:48:29+08:00",
-  "finished_at": "2026-12-28T17:48:37+08:00",
-  "published_at": "2026-12-28T17:48:37+08:00",
+  "updated_at": "2026-12-28T17:52:25+08:00",
+  "finished_at": "2026-12-28T17:52:30+08:00",
+  "published_at": "2026-12-28T17:52:31+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -18,7 +18,7 @@
   "news_count": 119,
   "earnings_count": 10,
   "news_digest": {
-    "generated_at": "2026-12-28T17:48:29+08:00",
+    "generated_at": "2026-12-28T17:52:25+08:00",
     "headline": "最近 2 天共整理 119 則財經新聞：利多 48、利空 32、中性 27、混合 12；討論度最高的產業：AI／伺服器、半導體、地緣／政策。",
     "stats": {
       "total": 119,
@@ -303,7 +303,7 @@
     }
   },
   "earnings_digest": {
-    "generated_at": "2026-12-28T17:48:29+08:00",
+    "generated_at": "2026-12-28T17:52:25+08:00",
     "days": 5,
     "total": 10,
     "利多": 1,
@@ -532,9 +532,9 @@
       "future": 3
     },
     "source_method": "api",
-    "reused_from_previous_run": 0,
+    "reused_from_previous_run": 5,
     "window_start": "2026-12-27T00:00:00+08:00",
-    "window_end": "2026-12-28T17:48:36.680294+08:00"
+    "window_end": "2026-12-28T17:52:30.515570+08:00"
   },
   "agent_stats": {
     "input": 119,
@@ -1533,7 +1533,7 @@
       "article_id": "6706361",
       "title": "鉅亨速報 - Factset 最新調查：長榮(2603-TW)目標價調升至280.5元，幅度約5.85%",
       "url": "https://news.cnyes.com/news/id/6706361",
-      "category": "anue_live",
+      "category": "台股",
       "published": "2026-12-28 12:10:21",
       "published_ts": "2026-12-28T12:10:21+08:00",
       "ai_points": [
@@ -2507,7 +2507,7 @@
       "article_id": "6706500",
       "title": "台股量縮震盪逾千點 外資小買14億、三大法人買超26.31億元",
       "url": "https://news.cnyes.com/news/id/6706500",
-      "category": "tw_stock",
+      "category": "台股新聞",
       "published": "2026-12-28 15:02:04",
       "published_ts": "2026-12-28T15:02:04+08:00",
       "ai_points": [
@@ -4199,7 +4199,7 @@
       "article_id": "6706169",
       "title": "盤中速報 - 櫃買市場加權指數下跌-5.84點至284.38點，跌幅2.01%",
       "url": "https://news.cnyes.com/news/id/6706169",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-28 09:23:21",
       "published_ts": "2026-12-28T09:23:21+08:00",
       "ai_points": [
@@ -4241,7 +4241,7 @@
       "article_id": "6706178",
       "title": "盤中速報 - 櫃買市場加權指數下跌-8.7點至281.52點，跌幅3%",
       "url": "https://news.cnyes.com/news/id/6706178",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-28 09:27:41",
       "published_ts": "2026-12-28T09:27:41+08:00",
       "ai_points": [
@@ -4283,7 +4283,7 @@
       "article_id": "6706179",
       "title": "盤中速報 - 集中市場加權指數下跌-778.25點至37261.77點，跌幅2.05%",
       "url": "https://news.cnyes.com/news/id/6706179",
-      "category": "anue_live",
+      "category": "台股新聞",
       "published": "2026-12-28 09:27:58",
       "published_ts": "2026-12-28T09:27:58+08:00",
       "ai_points": [
