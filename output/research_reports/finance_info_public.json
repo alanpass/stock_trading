@@ -2,9 +2,9 @@
   "schema_version": 1,
   "report_type": "finance_info_public",
   "report_date": "2026-12-28",
-  "updated_at": "2026-12-28T17:52:25+08:00",
-  "finished_at": "2026-12-28T17:52:30+08:00",
-  "published_at": "2026-12-28T17:52:31+08:00",
+  "updated_at": "2026-12-28T18:00:03+08:00",
+  "finished_at": "2026-12-28T18:00:21+08:00",
+  "published_at": "2026-12-28T18:00:21+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -15,16 +15,16 @@
     "23:00"
   ],
   "stale": false,
-  "news_count": 119,
+  "news_count": 120,
   "earnings_count": 10,
   "news_digest": {
-    "generated_at": "2026-12-28T17:52:25+08:00",
-    "headline": "最近 2 天共整理 119 則財經新聞：利多 48、利空 32、中性 27、混合 12；討論度最高的產業：AI／伺服器、半導體、地緣／政策。",
+    "generated_at": "2026-12-28T18:00:03+08:00",
+    "headline": "最近 2 天共整理 120 則財經新聞：利多 48、利空 32、中性 28、混合 12；討論度最高的產業：AI／伺服器、半導體、地緣／政策。",
     "stats": {
-      "total": 119,
+      "total": 120,
       "利多": 48,
       "利空": 32,
-      "中性": 27,
+      "中性": 28,
       "混合": 12
     },
     "key_points": [
@@ -226,14 +226,14 @@
     "sector_heat": [
       {
         "sector": "AI／伺服器",
-        "count": 74,
+        "count": 75,
         "利多": 36,
         "利空": 15,
         "tone": "偏多"
       },
       {
         "sector": "半導體",
-        "count": 42,
+        "count": 43,
         "利多": 22,
         "利空": 8,
         "tone": "偏多"
@@ -303,7 +303,7 @@
     }
   },
   "earnings_digest": {
-    "generated_at": "2026-12-28T17:52:25+08:00",
+    "generated_at": "2026-12-28T18:00:03+08:00",
     "days": 5,
     "total": 10,
     "利多": 1,
@@ -523,10 +523,10 @@
   },
   "crawl": {
     "ok": true,
-    "article_count": 119,
+    "article_count": 120,
     "per_category_count": {
-      "headline": 110,
-      "tw_stock": 60,
+      "headline": 111,
+      "tw_stock": 61,
       "wd_stock": 52,
       "forex": 4,
       "future": 3
@@ -534,11 +534,11 @@
     "source_method": "api",
     "reused_from_previous_run": 5,
     "window_start": "2026-12-27T00:00:00+08:00",
-    "window_end": "2026-12-28T17:52:30.515570+08:00"
+    "window_end": "2026-12-28T18:00:09.872360+08:00"
   },
   "agent_stats": {
-    "input": 119,
-    "after_dedupe": 119,
+    "input": 120,
+    "after_dedupe": 120,
     "ai_cached": 0,
     "seconds": 0.2,
     "earnings": {
@@ -547,7 +547,7 @@
       "seconds": 0.0
     }
   },
-  "errors_count": 0,
+  "errors_count": 1,
   "news": [
     {
       "article_id": "6705606",
@@ -2979,6 +2979,36 @@
       "highlights": [
         "1000億元",
         "260億元"
+      ],
+      "why": "",
+      "importance": 6.0,
+      "ai_source": "rule",
+      "source": "鉅亨網"
+    },
+    {
+      "article_id": "6706723",
+      "title": "仁寶與台大成立聯合研發中心 深化量子關鍵技術布局",
+      "url": "https://news.cnyes.com/news/id/6706723",
+      "category": "台股新聞",
+      "published": "2026-12-28 17:58:53",
+      "published_ts": "2026-12-28T17:58:53+08:00",
+      "ai_points": [
+        "仁寶與台大電資學院成立「仁寶台大聯合研發中心」，聚焦量子計算、量子通訊、cryo-CMOS與HPC-AI-QPU異質混合運算。",
+        "仁寶(2324-TW)今(28)日宣布，與台灣大學電機資訊學院成立「仁寶台大聯合研發中心」，攜手深化量子科技的軟硬體雙軌並進布局，雙方聚焦量子計算與量子通訊系統、關鍵控制模組開發…",
+        "仁寶表示，未來該聯合中心除作為仁寶核心技術研發與高階人才培育基地外，也將與台灣整體量子國家隊研發能量互補，並以開放架構積極對接國際QPU大廠、量子控制系統夥伴及軟體生態系…"
+      ],
+      "summary": "仁寶與台大電資學院成立「仁寶台大聯合研發中心」，聚焦量子計算、量子通訊、cryo-CMOS與HPC-AI-QPU異質混合運算。；仁寶(2324-TW)今(28)日宣布，與台灣大學電機資訊學院成立「仁寶台大聯合研發中心」，攜手深化量子科技的軟硬體雙軌並進布局，雙方聚焦量子計算與量子通訊系統、關鍵控制模組開發…；仁寶表示，未來該聯合中心除作為仁寶核心技術研發與高階人才培育基地外，也將與台灣整體量子國家隊研發能量互補，並以開放架構積極對接國際QPU大廠、量子控制系統夥伴及軟體生態系…",
+      "sentiment": "中性",
+      "sectors": [
+        "AI／伺服器",
+        "半導體"
+      ],
+      "stocks": [
+        "2324"
+      ],
+      "highlights": [
+        "2324",
+        "AI"
       ],
       "why": "",
       "importance": 6.0,
