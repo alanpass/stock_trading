@@ -2,9 +2,9 @@
   "schema_version": 1,
   "report_type": "finance_info_public",
   "report_date": "2026-12-31",
-  "updated_at": "2026-12-31T19:01:42+08:00",
-  "finished_at": "2026-12-31T19:01:57+08:00",
-  "published_at": "2026-12-31T19:01:58+08:00",
+  "updated_at": "2026-12-31T19:05:40+08:00",
+  "finished_at": "2026-12-31T19:05:53+08:00",
+  "published_at": "2026-12-31T19:05:54+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -18,7 +18,7 @@
   "news_count": 326,
   "earnings_count": 33,
   "news_digest": {
-    "generated_at": "2026-12-31T19:01:42+08:00",
+    "generated_at": "2026-12-31T19:05:40+08:00",
     "headline": "最近 2 天共整理 326 則財經新聞：利多 137、利空 81、中性 57、混合 51；討論度最高的產業：AI／伺服器、半導體、地緣／政策。",
     "stats": {
       "total": 326,
@@ -302,7 +302,7 @@
     }
   },
   "earnings_digest": {
-    "generated_at": "2026-12-31T19:01:42+08:00",
+    "generated_at": "2026-12-31T19:05:40+08:00",
     "days": 5,
     "total": 33,
     "利多": 11,
@@ -567,15 +567,15 @@
       "future": 34
     },
     "source_method": "api",
-    "reused_from_previous_run": 9,
+    "reused_from_previous_run": 21,
     "window_start": "2026-12-30T00:00:00+08:00",
-    "window_end": "2026-12-31T19:01:57.148793+08:00"
+    "window_end": "2026-12-31T19:05:53.138780+08:00"
   },
   "agent_stats": {
     "input": 326,
     "after_dedupe": 326,
     "ai_cached": 19,
-    "seconds": 0.5,
+    "seconds": 0.6,
     "earnings": {
       "total": 33,
       "ai_cached": 0,
@@ -1756,7 +1756,7 @@
       "article_id": "6710516",
       "title": "鉅亨速報 - Factset 最新調查：頎邦(6147-TW)目標價調降至270元，幅度約10%",
       "url": "https://news.cnyes.com/news/id/6710516",
-      "category": "anue_live",
+      "category": "台股",
       "published": "2026-12-31 18:10:34",
       "published_ts": "2026-12-31T18:10:34+08:00",
       "ai_points": [
@@ -2780,7 +2780,7 @@
       "article_id": "6710019",
       "title": "還有職缺嗎？長榮給出年終獎金18個月 員工又被百萬獎金砸醒",
       "url": "https://news.cnyes.com/news/id/6710019",
-      "category": "tw_stock",
+      "category": "台股新聞",
       "published": "2026-12-31 10:12:25",
       "published_ts": "2026-12-31T10:12:25+08:00",
       "ai_points": [
@@ -5023,7 +5023,7 @@
       "article_id": "6710227",
       "title": "台股2026封關收黑 外資續砍214億、投信翻空 三大法人賣超214.15億元",
       "url": "https://news.cnyes.com/news/id/6710227",
-      "category": "tw_stock",
+      "category": "專家觀點",
       "published": "2026-12-31 14:59:50",
       "published_ts": "2026-12-31T14:59:50+08:00",
       "ai_points": [
@@ -6218,7 +6218,7 @@
       "article_id": "6709576",
       "title": "鉅亨速報 - Factset 最新調查：新應材(4749-TW)目標價調降至918元，幅度約3.37%",
       "url": "https://news.cnyes.com/news/id/6709576",
-      "category": "anue_live",
+      "category": "台股",
       "published": "2026-12-30 22:10:35",
       "published_ts": "2026-12-30T22:10:35+08:00",
       "ai_points": [
@@ -8974,7 +8974,7 @@
       "article_id": "6709713",
       "title": "盤中速報 - 道瓊指數大跌1%，報49953.32點",
       "url": "https://news.cnyes.com/news/id/6709713",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-31 03:09:04",
       "published_ts": "2026-12-31T03:09:04+08:00",
       "ai_points": [
@@ -10140,7 +10140,7 @@
       "article_id": "6709592",
       "title": "盤中速報 - 亞培(ABT-US)大漲5.05%，報112.38美元",
       "url": "https://news.cnyes.com/news/id/6709592",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-30 22:47:33",
       "published_ts": "2026-12-30T22:47:33+08:00",
       "ai_points": [
@@ -10176,7 +10176,7 @@
       "article_id": "6709593",
       "title": "盤中速報 - Zscaler公司(ZS-US)大漲5.01%，報308.42美元",
       "url": "https://news.cnyes.com/news/id/6709593",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-30 22:50:20",
       "published_ts": "2026-12-30T22:50:20+08:00",
       "ai_points": [
@@ -10212,7 +10212,7 @@
       "article_id": "6709594",
       "title": "盤中速報 - Crowdstrike控股(CRWD-US)大漲5.2%，報276.82美元",
       "url": "https://news.cnyes.com/news/id/6709594",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-30 22:51:00",
       "published_ts": "2026-12-30T22:51:00+08:00",
       "ai_points": [
@@ -10248,7 +10248,7 @@
       "article_id": "6709595",
       "title": "盤中速報 - 莫德納(MRNA-US)大漲5.43%，報264.63美元",
       "url": "https://news.cnyes.com/news/id/6709595",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-30 22:59:01",
       "published_ts": "2026-12-30T22:59:01+08:00",
       "ai_points": [
@@ -10284,7 +10284,7 @@
       "article_id": "6709596",
       "title": "盤中速報 - Palo Alto Networks Inc(PANW-US)大漲5.05%，報533.37美元",
       "url": "https://news.cnyes.com/news/id/6709596",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-30 22:59:09",
       "published_ts": "2026-12-30T22:59:09+08:00",
       "ai_points": [
@@ -10320,7 +10320,7 @@
       "article_id": "6709607",
       "title": "盤中速報 - 數據狗(DDOG-US)大漲5.05%，報204.88美元",
       "url": "https://news.cnyes.com/news/id/6709607",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-30 23:05:18",
       "published_ts": "2026-12-30T23:05:18+08:00",
       "ai_points": [
@@ -10356,7 +10356,7 @@
       "article_id": "6709667",
       "title": "盤中速報 - 防特網(FTNT-US)大漲5.02%，報218.46美元",
       "url": "https://news.cnyes.com/news/id/6709667",
-      "category": "anue_live",
+      "category": "美股",
       "published": "2026-12-31 00:16:53",
       "published_ts": "2026-12-31T00:16:53+08:00",
       "ai_points": [
