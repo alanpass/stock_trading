@@ -3,8 +3,8 @@
   "report_type": "finance_info_public",
   "report_date": "2026-12-31",
   "updated_at": "2026-12-31T19:05:40+08:00",
-  "finished_at": "2026-12-31T19:05:53+08:00",
-  "published_at": "2026-12-31T19:05:54+08:00",
+  "finished_at": "2026-12-31T19:06:28+08:00",
+  "published_at": "2026-12-31T19:06:28+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -16,7 +16,7 @@
   ],
   "stale": false,
   "news_count": 326,
-  "earnings_count": 33,
+  "earnings_count": 36,
   "news_digest": {
     "generated_at": "2026-12-31T19:05:40+08:00",
     "headline": "最近 2 天共整理 326 則財經新聞：利多 137、利空 81、中性 57、混合 51；討論度最高的產業：AI／伺服器、半導體、地緣／政策。",
@@ -304,19 +304,19 @@
   "earnings_digest": {
     "generated_at": "2026-12-31T19:05:40+08:00",
     "days": 5,
-    "total": 33,
+    "total": 36,
     "利多": 11,
     "利空": 5,
     "中性": 1,
-    "混合": 16,
+    "混合": 19,
     "stats": {
-      "total": 33,
+      "total": 36,
       "利多": 11,
       "利空": 5,
       "中性": 1,
-      "混合": 16
+      "混合": 19
     },
-    "headline": "最近 5 天共 33 場法說會備忘錄：利多 11、利空 5、中性 1、混合 16；集中產業：AI／伺服器、營建／資產、生技醫療。",
+    "headline": "最近 5 天共 36 場法說會備忘錄：利多 11、利空 5、中性 1、混合 19；集中產業：AI／伺服器、營建／資產、生技醫療。",
     "key_points": [
       {
         "title": "4175",
@@ -509,6 +509,13 @@
         "tone": "中性"
       },
       {
+        "sector": "匯率",
+        "count": 4,
+        "利多": 2,
+        "利空": 1,
+        "tone": "偏多"
+      },
+      {
         "sector": "半導體",
         "count": 4,
         "利多": 1,
@@ -527,13 +534,6 @@
         "count": 4,
         "利多": 2,
         "利空": 0,
-        "tone": "偏多"
-      },
-      {
-        "sector": "匯率",
-        "count": 3,
-        "利多": 2,
-        "利空": 1,
         "tone": "偏多"
       },
       {
@@ -569,20 +569,20 @@
     "source_method": "api",
     "reused_from_previous_run": 21,
     "window_start": "2026-12-30T00:00:00+08:00",
-    "window_end": "2026-12-31T19:05:53.138780+08:00"
+    "window_end": "2026-12-31T19:05:53.212562+08:00"
   },
   "agent_stats": {
     "input": 326,
     "after_dedupe": 326,
     "ai_cached": 19,
-    "seconds": 0.6,
+    "seconds": 0.5,
     "earnings": {
-      "total": 33,
+      "total": 36,
       "ai_cached": 0,
       "seconds": 0.0
     }
   },
-  "errors_count": 0,
+  "errors_count": 3,
   "news": [
     {
       "article_id": "6709348",
@@ -11942,6 +11942,34 @@
       "source_url": "https://blog.fugle.tw/post/earnings-call-9960-2026-12-29"
     },
     {
+      "title": "【六福法說會重點內容備忘錄】未來展望趨勢 20261231 【六福法說會重點內容備忘錄】未來展望趨勢 20261231",
+      "symbol": "2705",
+      "name": "",
+      "event_date": "2026-12-31",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 公司基本資料 ：六福開發股份有限公司（ 2705 ，Leofoo Tourism Group）成立於 1968 年，實收資本額為 19.1 億元 ，由董事長莊豐如、集團總經理賴振融領導…",
+        "財務表現 綜合損益關鍵指標（2026Q3 vs 2025Q3，單位：新台幣千元，以下括號為占營業收入百分比） ：註：簡報表頭將差異欄標示為 QoQ，惟所列比較期間為 2026Q3 與 2025Q3…",
+        "展望與指引 財務預測與短期展望 ： 2026Q4 展望 ：管理層指出 2026 年 10 月及 11 月營收 均明顯優於 2025 年同期…"
+      ],
+      "summary": "營運摘要 公司基本資料 ：六福開發股份有限公司（ 2705 ，Leofoo Tourism Group）成立於 1968 年，實收資本額為 19.1 億元 ，由董事長莊豐如、集團總經理賴振融領導，員工人數約 806 人 ，品牌精神為「Doing Good. Better. 實踐美好．只為更好」。",
+      "sentiment": "混合",
+      "impact": "混合",
+      "signal": "",
+      "judgement": "",
+      "sectors": [
+        "匯率"
+      ],
+      "highlights": [
+        "19.1 億元",
+        "2705",
+        "新台幣",
+        "營收",
+        "指引"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-2705-2026-12-31"
+    },
+    {
       "title": "【詮欣法說會重點內容備忘錄】未來展望趨勢 20261230 【詮欣法說會重點內容備忘錄】未來展望趨勢 20261230",
       "symbol": "6205",
       "name": "",
@@ -12252,6 +12280,28 @@
       "source_url": "https://blog.fugle.tw/post/earnings-call-4924-2026-12-29"
     },
     {
+      "title": "【大略-KY 法說會重點內容備忘錄】未來展望趨勢 20261231 【大略-KY 法說會重點內容備忘錄】未來展望趨勢 20261231",
+      "symbol": "4804",
+      "name": "",
+      "event_date": "2026-12-31",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 營運與獲利概況 ： 4804 2026 前三季合併營業收入為 1,766 千元 ，營業毛利 162 千元 （毛利率約 9% ），營業損失 51,125 千元 …"
+      ],
+      "summary": "營運摘要 營運與獲利概況 ： 4804 2026 前三季合併營業收入為 1,766 千元 ，營業毛利 162 千元 （毛利率約 9% ），營業損失 51,125 千元 ，歸屬於母公司業主之淨損 50,191 千元 ，基本每股盈餘（ EPS ）為 -0.70 元 。",
+      "sentiment": "混合",
+      "impact": "混合",
+      "signal": "",
+      "judgement": "",
+      "sectors": [],
+      "highlights": [
+        "4804",
+        "9%",
+        "獲利"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-4804-2026-12-31"
+    },
+    {
       "title": "【尚立法說會重點內容備忘錄】未來展望趨勢 20261230 【尚立法說會重點內容備忘錄】未來展望趨勢 20261230",
       "symbol": "3360",
       "name": "",
@@ -12486,6 +12536,26 @@
         "19%"
       ],
       "source_url": "https://blog.fugle.tw/post/earnings-call-1558-2026-12-28"
+    },
+    {
+      "title": "【偉聯法說會重點內容備忘錄】未來展望趨勢 20261231 【偉聯法說會重點內容備忘錄】未來展望趨勢 20261231",
+      "symbol": "9912",
+      "name": "",
+      "event_date": "2026-12-31",
+      "published_at": "",
+      "ai_points": [
+        "營運摘要 公司基本概況 ：偉聯科技股份有限公司 (Associated Industries China, Inc. / AIC，股票代號 9912 ) 成立於 1978 年 …"
+      ],
+      "summary": "營運摘要 公司基本概況 ：偉聯科技股份有限公司 (Associated Industries China, Inc. / AIC，股票代號 9912 ) 成立於 1978 年 、 1992 年 於台灣證券交易所上市， 1999 年 創立自有品牌 AG Neovo",
+      "sentiment": "混合",
+      "impact": "混合",
+      "signal": "",
+      "judgement": "",
+      "sectors": [],
+      "highlights": [
+        "9912"
+      ],
+      "source_url": "https://blog.fugle.tw/post/earnings-call-9912-2026-12-31"
     },
     {
       "title": "【巨虹法說會重點內容備忘錄】未來展望趨勢 20261228 【巨虹法說會重點內容備忘錄】未來展望趨勢 20261228",
