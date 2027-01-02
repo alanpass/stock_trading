@@ -2,9 +2,9 @@
   "schema_version": 1,
   "report_type": "finance_info_public",
   "report_date": "2027-01-02",
-  "updated_at": "2027-01-02T11:31:42+08:00",
-  "finished_at": "2027-01-02T11:31:50+08:00",
-  "published_at": "2027-01-02T11:31:50+08:00",
+  "updated_at": "2027-01-02T11:35:37+08:00",
+  "finished_at": "2027-01-02T11:35:41+08:00",
+  "published_at": "2027-01-02T11:35:42+08:00",
   "lookback_days": 2,
   "schedule": [
     "08:10",
@@ -18,7 +18,7 @@
   "news_count": 81,
   "earnings_count": 26,
   "news_digest": {
-    "generated_at": "2027-01-02T11:31:42+08:00",
+    "generated_at": "2027-01-02T11:35:37+08:00",
     "headline": "最近 2 天共整理 81 則財經新聞：利多 17、利空 23、中性 22、混合 19；討論度最高的產業：AI／伺服器、地緣／政策、半導體。",
     "stats": {
       "total": 81,
@@ -319,7 +319,7 @@
     "agent_generated_at": "2027-01-01T23:54:02+08:00"
   },
   "earnings_digest": {
-    "generated_at": "2027-01-02T11:31:42+08:00",
+    "generated_at": "2027-01-02T11:35:37+08:00",
     "days": 5,
     "total": 26,
     "利多": 8,
@@ -596,9 +596,9 @@
       "future": 15
     },
     "source_method": "api",
-    "reused_from_previous_run": 2,
+    "reused_from_previous_run": 3,
     "window_start": "2027-01-01T00:00:00+08:00",
-    "window_end": "2027-01-02T11:31:50.061916+08:00"
+    "window_end": "2027-01-02T11:35:41.563466+08:00"
   },
   "agent_stats": {
     "input": 81,
@@ -2519,7 +2519,7 @@
       "article_id": "6711615",
       "title": "美國對伊朗使用「炸彈之母」美軍十年來首次動用",
       "url": "https://news.cnyes.com/news/id/6711615",
-      "category": "wd_stock",
+      "category": "國際政經",
       "published": "2027-01-02 10:04:09",
       "published_ts": "2027-01-02T10:04:09+08:00",
       "ai_points": [
